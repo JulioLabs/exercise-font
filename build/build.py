@@ -135,6 +135,8 @@ def build():
         "  display: inline-block; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale;",
         "}",
         ".sx-flip { transform: scaleX(-1); }",
+        "/* inside running text: match capital height and centre on the line */",
+        ".sx-text { font-size: 1.35em; line-height: 0; vertical-align: -0.24em; }",
     ]
     for gid, cp in live.items():
         css.append(f".sx-{gid}::before {{ content: \"\\{cp:x}\"; }}")

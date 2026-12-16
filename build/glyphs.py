@@ -39,14 +39,14 @@ def bench_press():
 
 @glyph("back-squat")
 def back_squat():
-    # bottom of the squat (front view): thighs level, knees out, bar across the shoulders
+    # bottom of the squat (front view): thighs level, knees out, bar resting
+    # across the shoulders below the head; arms are left out so it stays clean small
     hip = (12.0, FLOOR - SHIN - 0.6)
     s = (12.0, hip[1] - TORSO)
-    y = s[1] + 0.2
-    f, j = figure(hip, front=True,
-                  arms=(("to", (8.6, y), 1), ("to", (15.4, y), -1)),
-                  legs=(("to", (9.6, FLOOR), -1), ("to", (14.4, FLOOR), 1)))
-    return f + barbell((12.0, y), half=7.4, plate_h=3.6)
+    y = s[1] + 0.5
+    f, j = figure(hip, front=True, arms=None,
+                  legs=(("to", (9.4, FLOOR), -1), ("to", (14.6, FLOOR), 1)))
+    return f + barbell((12.0, y), half=7.4, plate_h=4.4)
 
 
 @glyph("deadlift")
@@ -164,3 +164,86 @@ def warrior_2():
                   arms=((180, 180), (0, 0)),
                   legs=((0, -90), ("to", (hip[0] - 6.0, FLOOR), 1)))
     return f
+
+
+# ---- fallbacks -------------------------------------------------------------
+
+@glyph("category-strength")
+def category_strength():
+    # a heavy barbell: two plates a side
+    y = 12.0
+    return [("line", [(3.0, y), (21.0, y)]),
+            ("line", [(6.0, y - 4.6), (6.0, y + 4.6)]), ("line", [(18.0, y - 4.6), (18.0, y + 4.6)]),
+            ("line", [(9.0, y - 3.0), (9.0, y + 3.0)]), ("line", [(15.0, y - 3.0), (15.0, y + 3.0)])]
+
+
+@glyph("category-cardio")
+def category_cardio():
+    # a heart with a pulse line through it
+    from math import sin, cos, pi
+    pts = []
+    for i in range(73):
+        t = 2 * pi * i / 72
+        x = 16 * sin(t) ** 3
+        y = 13 * cos(t) - 5 * cos(2 * t) - 2 * cos(3 * t) - cos(4 * t)
+        pts.append((12 + x * 0.55, 11.6 - y * 0.55))
+    pulse = [(3.0, 12.6), (7.6, 12.6), (9.4, 9.0), (11.6, 16.0), (13.6, 10.4), (14.8, 12.6), (21.0, 12.6)]
+    return [("line", pts)] + [("line", pulse)]
+
+
+@glyph("category-yoga")
+def category_yoga():
+    # seated cross-legged, hands resting on the knees (front view)
+    hip = (12.0, 16.2)
+    knees = [(6.0, 18.4), (18.0, 18.4)]
+    f, j = figure(hip, front=True,
+                  arms=(("to", (6.6, 16.6), 1), ("to", (17.4, 16.6), -1)),
+                  legs=())
+    legs = [("line", [hip, knees[0], (13.8, 20.4)]), ("line", [hip, knees[1], (10.2, 20.4)])]
+    return f + legs
+
+
+@glyph("category-mobility")
+def category_mobility():
+    # standing side bend, arms reaching up and over (front view)
+    hip = (12.0, FLOOR - THIGH - SHIN + 0.6)
+    f, j = figure(hip, front=True, torso=88, bend=58,
+                  arms=((102, 18), (-62, -78)),
+                  legs=((-112, -100), (-68, -80)))
+    return f
+
+
+@glyph("category-sport")
+def category_sport():
+    # a ball with two seams
+    c, r = (12.0, 12.0), 8.6
+    return [("ring", c, r), ("arc", (2.6, 12.0), 6.4, -52, 52), ("arc", (21.4, 12.0), 6.4, 128, 232)]
+
+
+@glyph("category-dance")
+def category_dance():
+    # one arm up, one out, a leg kicked to the side (front view)
+    hip = (11.0, FLOOR - THIGH - SHIN + 0.4)
+    f, j = figure(hip, front=True, torso=96,
+                  arms=((140, 100), (10, -30)),
+                  legs=(("to", (10.0, FLOOR), -1), (-30, -10)))
+    return f
+
+
+@glyph("category-other")
+def category_other():
+    # a star jump: arms and legs spread (front view)
+    hip = (12.0, 14.4)
+    f, j = figure(hip, front=True,
+                  arms=((140, 135), (40, 45)),
+                  legs=((-115, -112), (-65, -68)))
+    return f
+
+
+@glyph("custom-exercise")
+def custom_exercise():
+    # a standing figure with a plus: "your own exercise"
+    hip = (9.0, FLOOR - THIGH - SHIN)
+    f, j = figure(hip, arms=((-62, -30),), legs=((-95, -90), (-85, -90)))
+    plus = [("line", [(17.0, 4.6), (17.0, 11.4)]), ("line", [(13.6, 8.0), (20.4, 8.0)])]
+    return f + plus

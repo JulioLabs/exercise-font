@@ -71,7 +71,7 @@ def figure(hip, torso=90, arms=((-90, -90), (-90, -90)), legs=((-90, -90), (-90,
               "elbows": [], "knees": []}
     roots = [shoulder, shoulder]
     if front:
-        roots = [step(shoulder, torso + 90, SHOULDER), step(shoulder, torso - 90, SHOULDER)]
+        roots = [step(shoulder, neck_dir + 90, SHOULDER), step(shoulder, neck_dir - 90, SHOULDER)]
         els.append(("line", roots))
     for root, limb in zip(roots, arms or ()):
         if limb is None:

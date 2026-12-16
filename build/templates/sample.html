@@ -7,6 +7,7 @@
 <!-- In a real page you would link the generated stylesheet instead:
      <link rel="stylesheet" href="sayso-exercises.css">
      Here it is inlined (with the font embedded) so this file opens from disk. -->
+<!--ICONLINK-->
 <style>
 /*ICONCSS*/
 @font-face { font-family: "ArchivoCB"; src: url(data:font/woff2;base64,HEADFONT64) format("woff2"); }
@@ -15,7 +16,12 @@
 * { box-sizing: border-box; }
 body { margin: 0; background: #121418; color: var(--chalk); font: 15px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
 h1, h2, .cap { font-family: "ArchivoCB", Impact, sans-serif; word-spacing: .12em; text-transform: uppercase; font-weight: 900; letter-spacing: .01em; }
-.wrap { max-width: 1120px; margin: 0 auto; padding: 40px 24px 80px; display: grid; grid-template-columns: 390px 1fr; gap: 48px; align-items: start; }
+.wrap { max-width: 1120px; margin: 0 auto; padding: 24px 24px 80px; display: grid; grid-template-columns: minmax(0, 390px) minmax(0, 1fr); gap: 48px; align-items: start; }
+.side { min-width: 0; }
+.nav { max-width: 1120px; margin: 0 auto; padding: 20px 24px 0; display: flex; gap: 18px; align-items: baseline; flex-wrap: wrap; }
+.nav b { font-family: "ArchivoCB", sans-serif; font-size: 18px; text-transform: uppercase; letter-spacing: .01em; }
+.nav a { color: var(--muted); text-decoration: none; }
+.nav a:hover, .nav a[aria-current] { color: var(--lime); }
 .phone { background: var(--graphite); border-radius: 36px; border: 1px solid var(--line); padding: 26px 20px 30px; box-shadow: 0 30px 80px #0008; }
 .phone h1 { font-size: 30px; margin: 4px 0 2px; }
 .date { color: var(--muted); font-size: 13px; }
@@ -28,28 +34,31 @@ h1, h2, .cap { font-family: "ArchivoCB", Impact, sans-serif; word-spacing: .12em
 .ex .name { font-weight: 600; }
 .ex .sets { color: var(--muted); font-size: 13px; }
 .ex .vol { font-family: "ArchivoCB", sans-serif; font-size: 18px; }
-.k-strength { color: var(--strength); background: #E0393E1f; }
-.k-cardio { color: var(--cardio); background: #2F6FE026; }
-.k-yoga { color: var(--yoga); background: #1F9D5526; }
-.k-other { color: var(--plate); background: #D9D7CF1a; }
+.ex .badge { background: #2B3038; box-shadow: inset 0 -2px 0 currentColor; }
+.k-strength { color: var(--strength); } .k-cardio { color: var(--cardio); } .k-yoga { color: var(--yoga); } .k-other { color: var(--plate); }
 .said { margin-top: 18px; background: var(--panel); border-radius: 16px; padding: 12px 14px; color: var(--muted); font-size: 13px; }
 .said q { color: var(--chalk); }
 .side h2 { font-size: 22px; margin: 0 0 10px; }
 .side p { color: var(--muted); margin: 0 0 14px; }
 .inline { background: var(--panel); border-radius: 14px; padding: 16px 18px; margin-bottom: 26px; }
 .inline p { margin: 0; color: var(--chalk); }
-.inline .sx { color: var(--lime); vertical-align: -0.15em; }
-.light { background: #F2F1EC; color: #1C1F24; border-radius: 14px; padding: 18px; display: flex; gap: 18px; flex-wrap: wrap; margin-bottom: 26px; font-size: 32px; }
+.inline .sx { color: var(--lime); }
+.light { background: #F2F1EC; color: #1C1F24; border-radius: 14px; padding: 18px; display: grid; grid-template-columns: repeat(auto-fill, minmax(44px, 1fr)); gap: 14px 8px; justify-items: center; margin-bottom: 26px; font-size: 32px; }
 .light .sx:nth-child(3n+1) { color: #1C1F24; } .light .sx:nth-child(3n+2) { color: var(--strength); } .light .sx:nth-child(3n) { color: var(--cardio); }
+.code { position: relative; }
+.code button { position: absolute; top: 8px; right: 8px; background: #23272E; border: 1px solid var(--line); color: var(--muted); border-radius: 6px; padding: 3px 9px; font-size: 12px; cursor: pointer; }
+.code button:hover { color: var(--lime); }
 pre { background: #0d0f12; border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; overflow-x: auto; font-size: 12.5px; color: #d6d6cf; margin: 0 0 26px; }
 code { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
 .fb { display: grid; grid-template-columns: 1fr auto; gap: 6px 14px; align-items: center; background: var(--panel); border-radius: 14px; padding: 14px 18px; margin-bottom: 26px; }
 .fb code { color: var(--lime); font-size: 12.5px; }
 .fb .sx { font-size: 26px; }
-@media (max-width: 860px) { .wrap { grid-template-columns: 1fr; } }
+@media (max-width: 900px) { .wrap { grid-template-columns: minmax(0, 1fr); gap: 32px; } .phone { max-width: 420px; width: 100%; margin: 0 auto; } }
+@media (max-width: 480px) { .wrap { padding: 16px 12px 60px; } .phone { border-radius: 24px; padding: 20px 14px 22px; } .fb { grid-template-columns: minmax(0, 1fr) auto; } }
 </style>
 </head>
 <body>
+<nav class="nav"><b>Sayso Exercises</b><a href="SAMPLEHREF" aria-current="page">Usage</a><a href="explorer.html">Explorer</a><a href="https://github.com/JulioLabs/exercise-font">GitHub</a><a href="https://github.com/JulioLabs/exercise-font/releases/latest">Download</a></nav>
 <div class="wrap">
   <div class="phone">
     <div class="date">Wednesday 16 December · 07:12</div>
@@ -65,9 +74,10 @@ code { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
 
   <div class="side">
     <h2>Icons next to exercise names</h2>
-    <p>The phone on the left uses the font exactly as the app will: an icon per exercise, tinted with the activity colour. Names the catalog doesn't know go through the lookup order and land on a fallback.</p>
+    <p>The workout mock-up uses the font exactly as an app would: one icon per exercise, in the activity colour. Names the catalog doesn't know go through the lookup order and land on a fallback.</p>
 
-    <div class="inline"><p>Today: <i class="sx sx-back-squat"></i> squats, then <i class="sx sx-running"></i> a 5 km run and <i class="sx sx-downward-dog"></i> a short flow. Icons sit on the text baseline at any font size.</p></div>
+    <div class="inline"><p>Today: <i class="sx sx-text sx-back-squat"></i> squats, then <i class="sx sx-text sx-running"></i> a 5 km run and <i class="sx sx-text sx-downward-dog"></i> a short flow.</p></div>
+    <p>Add <code>sx-text</code> next to <code>sx</code> when an icon sits inside a sentence: it scales the glyph to match capital letters and centres it on the line.</p>
 
     <h2>Dark ink on paper</h2>
     <div class="light" id="light"></div>
@@ -77,19 +87,39 @@ code { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
     <div class="fb" id="fallbacks"></div>
 
     <h2>Web</h2>
-<pre><code>&lt;link rel="stylesheet" href="sayso-exercises.css"&gt;
+<div class="code"><button>copy</button><pre><code>&lt;link rel="stylesheet"
+  href="https://cdn.jsdelivr.net/gh/JulioLabs/exercise-font@v0.1.0/dist/sayso-exercises.css"&gt;
 
+&lt;!-- takes its colour and size from the text --&gt;
 &lt;i class="sx sx-bench-press"&gt;&lt;/i&gt;
-&lt;i class="sx sx-warrior-2 sx-flip"&gt;&lt;/i&gt;   &lt;!-- mirrored for the left side --&gt;</code></pre>
+
+&lt;!-- mirrored, for the other side of a pose --&gt;
+&lt;i class="sx sx-warrior-2 sx-flip"&gt;&lt;/i&gt;
+
+&lt;!-- inside a sentence --&gt;
+&lt;i class="sx sx-text sx-running"&gt;&lt;/i&gt;</code></pre></div>
 
     <h2>React Native (Expo)</h2>
-<pre><code>import { createIconSet } from '@expo/vector-icons';
+<div class="code"><button>copy</button><pre><code>import { createIconSet } from '@expo/vector-icons';
 import glyphMap from './glyphmap.json';
 
 export const ExerciseIcon = createIconSet(
   glyphMap, 'SaysoExercises', require('./sayso-exercises.ttf'));
 
-&lt;ExerciseIcon name="bench-press" size={24} color={kindColour} /&gt;</code></pre>
+&lt;ExerciseIcon name="bench-press" size={24} color={kindColour} /&gt;
+&lt;ExerciseIcon name="warrior-2" size={24}
+  style={{ transform: [{ scaleX: -1 }] }} /&gt;   // mirrored</code></pre></div>
+
+    <h2>Lookup order</h2>
+<div class="code"><button>copy</button><pre><code>// id → common-activity word → category fallback → custom-exercise
+const has = (n?: string) =&gt; !!n &amp;&amp; n in glyphMap;
+const WORDS = ['table-tennis', 'muay-thai', 'padel', 'boxing', 'tango' /* … */];
+
+export function exerciseIcon(ex: { id?: string; name: string; category: string }) {
+  const text = ` ${ex.name.toLowerCase()} `;
+  const word = WORDS.find(w =&gt; text.includes(` ${w.replace(/-/g, ' ')} `));
+  return [ex.id, word, `category-${ex.category}`, 'custom-exercise'].find(has);
+}</code></pre></div>
   </div>
 </div>
 
@@ -127,12 +157,18 @@ document.getElementById("workout").innerHTML = workout.map(([name, kind, sets, v
 
 document.getElementById("light").innerHTML = Object.keys(GLYPHMAP).map(id => `<i class="sx sx-${id}" title="${id}"></i>`).join("");
 
-const tries = [["Padel doubles", "sport"], ["Bachata night", "dance"], ["Couch to 5k", "cardio"], ["Grandma's garden", "other"], ["Flat bench", "strength"]];
+const tries = [["Flat bench", "strength"], ["Padel doubles", "sport"], ["Bachata night", "dance"], ["Couch to 5k", "cardio"], ["Morning stretch", "mobility"], ["Grandma's garden", "other"]];
 document.getElementById("fallbacks").innerHTML = tries.map(([n, c]) => {
   const id = iconFor(n, c);
   return `<div>“${n}” <span style="color:var(--muted)">(${c})</span> → <code>${id || "not drawn yet: stock icon"}</code></div>
     <div>${id ? `<i class="sx sx-${id}"></i>` : ""}</div>`;
 }).join("");
+
+document.querySelectorAll(".code button").forEach(b => b.addEventListener("click", () => {
+  navigator.clipboard.writeText(b.nextElementSibling.textContent).then(() => {
+    b.textContent = "copied"; setTimeout(() => (b.textContent = "copy"), 1200);
+  });
+}));
 </script>
 </body>
 </html>

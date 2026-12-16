@@ -56,12 +56,25 @@ def write(glyphmap):
         "/*COMMON*/null": json.dumps(COMMON),
         "/*GLYPHMAP*/null": json.dumps(glyphmap),
     }
-    for name in ("explorer.html", "sample.html"):
-        html = (TPL / name).read_text()
-        for k, v in subs.items():
-            html = html.replace(k, v)
-        (DIST / name).write_text(html)
-    print("wrote dist/explorer.html, dist/sample.html")
+    # dist/: self-contained copies (font inlined) that open anywhere, e.g. from the release zip
+    # demo/: the same pages using the real stylesheet, ../dist/sayso-exercises.css
+    demo = ROOT / "demo"
+    demo.mkdir(exist_ok=True)
+    targets = [
+        (DIST, {"explorer.html": "explorer.html", "sample.html": "sample.html"}, True),
+        (demo, {"explorer.html": "explorer.html", "sample.html": "index.html"}, False),
+    ]
+    for folder, names, inline in targets:
+        for tpl, out in names.items():
+            html = (TPL / tpl).read_text()
+            for k, v in subs.items():
+                if k == "/*ICONCSS*/" and not inline:
+                    v = ""
+                html = html.replace(k, v)
+            link = "" if inline else '<link rel="stylesheet" href="../dist/sayso-exercises.css">'
+            html = html.replace("<!--ICONLINK-->", link).replace("SAMPLEHREF", names["sample.html"])
+            (folder / out).write_text(html)
+    print("wrote dist/explorer.html, dist/sample.html, demo/index.html, demo/explorer.html")
 
 
 if __name__ == "__main__":

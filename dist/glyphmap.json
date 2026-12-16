@@ -10,5 +10,13 @@
   "pull-up": 57352,
   "running": 57353,
   "swimming": 57354,
-  "warrior-2": 57355
+  "warrior-2": 57355,
+  "category-cardio": 57356,
+  "category-dance": 57357,
+  "category-mobility": 57358,
+  "category-other": 57359,
+  "category-sport": 57360,
+  "category-strength": 57361,
+  "category-yoga": 57362,
+  "custom-exercise": 57363
 }

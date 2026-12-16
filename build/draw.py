@@ -18,6 +18,13 @@ def bbox(els):
         if e[0] == "line":
             for x, y in e[1]:
                 xs += [x - 1, x + 1]; ys += [y - 1, y + 1]
+        elif e[0] == "arc":
+            from math import cos, sin, radians
+            (x, y), r, a0, a1 = e[1], e[2], e[3], e[4]
+            for i in range(33):
+                a = radians(a0 + (a1 - a0) * i / 32)
+                px, py = x + r * cos(a), y - r * sin(a)
+                xs += [px - 1, px + 1]; ys += [py - 1, py + 1]
         else:
             (x, y), r = e[1], e[2] + (0 if e[0] == "dot" else 1)
             xs += [x - r, x + r]; ys += [y - r, y + r]

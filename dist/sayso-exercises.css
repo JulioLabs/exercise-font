@@ -10,6 +10,8 @@
   display: inline-block; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale;
 }
 .sx-flip { transform: scaleX(-1); }
+/* inside running text: match capital height and centre on the line */
+.sx-text { font-size: 1.35em; line-height: 0; vertical-align: -0.24em; }
 .sx-back-squat::before { content: "\e000"; }
 .sx-bench-press::before { content: "\e001"; }
 .sx-crow-pose::before { content: "\e002"; }
@@ -22,3 +24,11 @@
 .sx-running::before { content: "\e009"; }
 .sx-swimming::before { content: "\e00a"; }
 .sx-warrior-2::before { content: "\e00b"; }
+.sx-category-cardio::before { content: "\e00c"; }
+.sx-category-dance::before { content: "\e00d"; }
+.sx-category-mobility::before { content: "\e00e"; }
+.sx-category-other::before { content: "\e00f"; }
+.sx-category-sport::before { content: "\e010"; }
+.sx-category-strength::before { content: "\e011"; }
+.sx-category-yoga::before { content: "\e012"; }
+.sx-custom-exercise::before { content: "\e013"; }

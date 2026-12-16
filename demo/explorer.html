@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sayso Exercises · icon font explorer</title>
+<link rel="stylesheet" href="../dist/sayso-exercises.css">
+<style>
+
+@font-face { font-family: "ArchivoCB"; src: url(data:font/woff2;base64,d09GMgABAAAAABKkAA8AAAAALGgAABJJAAIAQgAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbkQwcgwgGYACBCBEICq98pQMBNgIkA4IsC4EYAAQgBYtsByAMBxtVJTOjZqQ1O2T/9fHGcOhni1gEQVpsdi8ZoYZfOWiNJ/LE+mYqsFp8RPojk4XHYxU45p5cVH2+7PNyaAe2Mnj+25u7M/N73d2U/rMJrRTF8QjVFRwPFmGJQniMqd3Id8TP2c+LQHgbeYGIQhICcYIGmgQuhmm8L2jNTiuatJyFlhomrVMXfvvLSZUzNZ4PDvX9y7IEdBNld4jVltBC3FyxChbbC4Chcw1pwAOfH8lAB5hhUR8RVNGHa0NSuYh45BOufWYvE6T/AcAFHl2L6IB8DzwqZi4aqPL//1/7VuetStqqgzRCXEUsERqNSJp59/8zO3P3rdmsuM5H5q84Zo1Pgq6ziFgoZp3QPDTRSCgcKtREpsLffpmcuodJzclsGeoSRIKI8EpYe1wfX30oKBABAE1RxhQFAst207uy47PGvmuPeY3NAnyv6Hg7x+c1BlD8WbQALfAGZ+2ehcB5FkedV6NJSIf5lsIEFEcokqn0lpxUDnOhN1GcJHCh32FOEmiUsszvapSLqJJHxpm+eRGtnycWDSxgAwd4wAchiEAMEpCBAvT9iDKOAA3O40RgzgggzwBkFchTy7cByCYAuQUAA2hxRoSGXPdKNpC+/9cnS1CQEdCfgKypXMyc6C7dkIM8q6iDaqgMXU7385YghwjXyMY3pI2zFgJI1suH4Bhlr0jpe8FilPdakVkHJYzux9RX4+uoTPCK4ia2Y4MMvakvkJy9yWx4gdkxQjii7F8Lur/XCeSMJWixVSs6fMNFLTsdg+W4zPW4NnIVHnwwimo/Z7f6WwKJ31u6kRv0VodDmHGSVtbBarvYIA8tKumsNzUMeOVSsX9hrRDsOLRfbU7S80R/lIMuY8s2a3lW/9se7CeQ5XctLSOr1f0gKZiXNMwVt4Za/a9QpR+poG+Dq+8G2L8om8PKVdIPq5pDcUEo4kqN+CZW1I47bs5ZZRQU5TxMzgZGwQUAmQAAJCDkiWg+3yxHDFKdGRON2thIpdX7lZAtwvpo0ikQfkBODNV0+jzl8BguV8/mg0Cl0yrkGqFMSZctEkklpN4zBO7q+z3EN1l1ZRm9dT5hcnzNYAr5o7ZU2tOsdUvM7u2bpYWrKf5rlA61zLuC2Fr2pbnlITlfszt3wLA5XBUVYbgbBxpT13XqcD+uGvGmN81VHsX5TSqn5wzZVBCLRKZmQ9Au9kZ/nG4wCIzu/bI6iRNUHqC6kGAVWmDRT1BBOY20OcphneMUfUfbVTsQBG/kcnc6BKy8OehEgf6qOOCFsFU/cv0U3eE5MOoV3bg+72rXKeYp1KX/wVhX2FCIjugp5Thg3ppoKoIqhgqwPACYFezS5i1Zt8Mhh91zYV7+9weagBUbdjqeytKY/HRpSO2ox5/ryxYyHf5WL6lSxsWtgt1ZNidhVP9xgHIFAK8A94H7DfwXAL8vE0O0hYODtqjVklvH0ENJ0fZK4FSCfvsYLB6OqxCbiRuYNB4zQSsmBCycL+DgTgaP0LNxXMdLZhsLZZp0gitjMtMJgs3WWMRKKRPP85Mxc2k0Fq13kdHiCILEJTCvTw+H4NhQK6sZD+C+IAr0DY2NCfABZUSE6Kyu7xWI4lU17N9OQfR9GQ+grhiLSQdwHENd/jAWi3C8Pf7qq1jsj0Ya4zHrMB4PdgFEzUMsfS+GpiQi+g2YTEncONbGW2NtQ0RnAQ7oJMkMaI/7ohx4gjbE8Sgnl0TH88IxFgUPDFy9ieiIgqiIhlNxwdEVfxylGIKoSCpljIoogUspJAqFm4QGMMM8Rv7B3bvFaNjeKw060rmmwPAeZYQXwmf2rT5/8HsFLA38vYODfOFQDMPGtAsMjUnwKIHoJE7XVBboOjK+txGc6DJ9R0YgafRQ9mDNtXCgoq6SUbaL9kBPHJ+8BTX+uXxHexgPtGInUkNaiKIEouJ+1MX37bBYdPny7cv/u6/yEr/Ue68A4FhM6sPjzgBEw0uXbl2aPAUZaYBjLMBpSVCIolIaA9nKaUHh3GSQKKL69I6OxvXLfTJG7kmME7JItnAgc3HkzNdEFMx0Ee5DVCWfgjByrqwQgq8OLBeKmHl0xecnQB8WxF6Vlynkh3LgkGNK+jxeHTFExbEL/9cMJaW27acMJ6bOYDFpCMIqALxPyrLyAm95/Xl7z8QEbxEIqxbH4uHHOUked3JlBqCRHv/ESx9kHFb3xP+1IBp5+1ItwoZLpVEaoiDA71eAouqhdWGsiIcd4AVIFuC+/oMXENdKKgnwUSUvQ398WxeYnDACd6OWijt/ytE5ZZgHpo+xXa6gpKJLE2kqURnZOYFoSso+S7N5Devpzj6Apuz2NzOkMF6ZNnLPKRsrvRvoGsZYlMRcBMgQEQZEg4PjFSGiZL4CrhmOXKMAXVyMk3HlnZ1Lf6xSmZjg9UAe8+KHM54fxqTP9JnjBGzfI4MDmfISHuy/JuLNnIvs8AP48kkRwvrhjBRBo7xYSVyv2KVLeLzxDyLAFQJz7U/1Wn7GBbixSIH+Vk/XAkxkNL/5ZhxDzBeixOX28e1Bc+D4UhQ1G5PcdNEHpXkhlLn0OHHDaa3+nzfJZvBkTkOTs4Gc/WSEyEiRs4MMi5zd5Owgc32L0HzSDoEfOxifwGbkojJ5lUNPJBjkD+IYckc+d8Bd8KBMvpsPa9BKW/RviYwguh6v8CnR2frRKPXhU//XmKBXXH6mwjAWkAEMgS84TzQG2a7RIjR/ZmHtxkVOlDVQ59xi7Zs6FTvPoWxx0YGbqjMx8J0gHoGkH+e6l1DXeALDVLrOvyrKEMAQ3OTM2sKepfk70uxg1OX7shiqlkgOmE4qLY2ZpgqL6fgbb9P+zOtNbHlB0mxtHncnL1NwJiimu9vGyuriC5Ym20CNyAdrLKOrz3ce21Q1x2qJLTpvXDcmkhyLGzqNQ0clomNHDKe837yC6DwrmE5+G55bYehd/ohpcF71TONYesqS/xUrlilzTrenpEPWycPj38x5duzZZT+Ng+nko+M3Y3t27fkeKvTIhhNnVxePrKgJ2ci0Eoei3XWO7/trG194HRzKTtMlZprkjTdF9MbN1Gg7cnyy+2UwnZyktlInT06yWln7mzkJ7yFHu7YgUmM6nyF7jy98T/bh5Be1tshc7a2pRauEtzcbtm960fF+6+4vEjjvX28zXfujanBEg6f3d2k1P/2LZ6bzKSGqi5Mkm9Wot9ZttdVJ2r2yJBGlCvNqpsF08rTvZevE4WIHRZP8ytn9eYbefOhCE52nS34L9Cj8SIVtdN1624g4SDi8vMI6sn6ddVQcPDQqvPFDQ2pnauuPN9pn1x9b3+mGH25gOilzNhZlziur0C5qKnY0v7Y0RwRqsV9N5MDyjZUrCCol+FCldcTbXnokr69w0QE2j/8xBLWhInWbtUja5vQpnin81PrZKruYqxDE6Fw7JKIcH9dhVvs8FBb1DB2nS26HWYyp/tVmPCXk/oD3bbHAabKrm35sEBqNtbyjyiqL9DTiVnzNYSU1MvkR7we0b6qXGmsKZ8/Ogb2cnbs/2L2dA3xUudBctIScmryTKZfJizPvTE6R6vnNN8PmJ048aw4rnI0pSekOl8IcvsEfG1j+0IkpiSUx3UphyLJMugSN5bbKkpSvIxhME1PHUFjOPXjiZa2VVVDIZhBFpbjWCgmDC5/wTFvP0WznbjzuGVj4XNVbtOOFwuHEsxM3Kz9JqPvk6smJRCDK37s1PX7r+bH5ZBz+RCVtysKaEuEk6wExlz9rUJmVkH/daCxVaMvtBZNfafKFfOt8w8XJq2XqNo+dlMI3yNVoNkY4m7xeYpMp4jW73NRZL8h/VY5Ormhp4e6ixSIuV7u4aHfhUi2onpxXOe+h5Oq0KvOETTv3SZBnGwQVmY4/V79w64o6edH7BBvbKNMOJ9IT3aa2SEGFsVRESMqzTMkVWSbsvyxb/9oW+ARVRHL0IStvNyEvkMoNJtFWBZEXNXJ+fKbya79nc/7VXOYQr8DknWl2OQJmQ6PFsFigS3ggp9ZpNzW3FcA38Q/iG3QblaOMwJFsQUDZkdmiazIurNx4XFYjqm0sC814YkYcvkdlbTk5s2v2iFdVpqTYNqSmrtOncBTLtZt5KdHAlucSls/pFgss5Wb1vKbynIURK/yELA3K/DrJxtZF0m6Lv15tsflNWXN8gxmrc9kp9fSa0rFP1qZklxoyZ1aE8hY1m+/rTPauVitWuJJTXMvTMha5oaFe2GOMW9ckfNq9mzye12GYr1jCfajYBl8gV6shL+wpMde61qrqDJ78UERvtUX0+SGPUVW71mWuLfHkhVsNrk0yllYnkUpxnZYlUUkStDqaREzTaRPgc2QNxDKjukvF4ZkTZtiSsJhnLpuBLA/nLWwxxe4aazt5gb9Bnd/Jy30sLWNNHi/ZHY/xPwh0o1w74bPZkr01OXkywmuzcX327DLWcWPAdIzFPmYKGI+DtrLksL1YeX3gb6WiuBKkYnmzkHuEJWd3sBmPN3EEITpOS99JapW/HVGKzt03/PaVhcdXVcNmVLIwCycZxF4CHfYQLMfBJLlHzHgynUDmlQzGQHFSQhDJhrWZGYmbZarzn9HCF1RpOxbDNk+0slTxcKKnPUMqcbwxZdetM1vK9ecVFQoP7ET2r+wkq2wS524TCbsJ9g5BPY4/M1W1fMYjT3JTnyw1FpV4YBvSNkpqPdVSv1eXe8AdlB1kEQcK42xCurwho9xhtZQR5+WS/QTnabH8Ajgtgg5dsDNW/Y253xSUtuQnEgzoRhnzptXKi9alM4Tqb0sVqoJv1cIZS6smlOrpYGYp0S8Q9BKcXoGgnz1IdPIFmwj2TgG/B7pQ7oArILvA5PZb4t8mz1Y4o1DbQF9cn2aaOCeWHyQ4z8rE56G7HPpxNF6+ViRePvvLNx+2ennky2db+cQOL58T5bOt/Px2o8FnG4eeBcP5wfNguObH3jbLXLLtuEdPenJAH35PGThfOmi+PtN3BsqR/LSzuZEfL2sJKKfbVNNV/GCeFq8gXt1Myk63PnFV12lkV/G7KiEbTyFW4VQC9AVdi7rgy3E/2fzF6jVcEK1WLrYNK3eVl+Pd2gaXwOAH2pnWWYeUu8sEcl5rIe1O97VuuLvatxpqtii7dz658+lOw3PEuX2d+851ntvfuf8cXDeeaDOcWODP/VxaZ7VK67/Izb0lq7daZXU3c6pFr8tdvLofueLXUl3y1y8fy31dNsJHVv+G6xtSH2nd6x7im66iz74fnwMHBZZY8iJFxYX+H2ituTU5BfnhhQUN1QvMRb5C8QBTKP9HJHhLvZnLP3VGmLHGnPKdOk2s9slS3QL57b/XdLgrs+cvKkzZezzr+/p/DGinX1947U4rx/7rGernAD7/TXSA/8ctZgGNDDDKhwCHBqDwT7Z4MzNwYCOgEKMrVQ+mmkFXqvA3mC9NnfyWlasqqSX5sug062cYlWNbXnGtr0iRHDAxnFKXW/lHVhTIymC9hMyABroU/VrWV52xynLeI88eqrxAjN8myOuYeYMo7+O6F6C8gifLxEnTncjAxpjLJEpGrCErb9PG6wa+N2A0igv5S1tMWIkEvGXIowrxB0ZFIEV8AHxn8BTojc0BB6a1AEQUuMKFDkDpz1T4hkoNkwC2gOSV7bZ4LfGON/b7o7fMvG0UCe/YTD7vup423tPluOxjx2f4IN15lw/tHywOGfFxFIM9fGLv8IY+C6/PY7y1Xjf81W2Z+60ywSshI0xGp3R4DgiTZyaZSCP1KeDqRUPNSCS+KQYUPmDLy6liGabDoVC791XCA1K44cXlCqfQf/5LNgzWbzs4xFyWU3Yh4dIozC0i5s5EUt82PxmMRuPscjrvMm91+w/mOjKXbae+WSKogujAg4aTpShC9LVjRgWNLwLVIxd0Ee49AwUHQAY30LJtESj0FbBBzWBVYBTFI7EiVKnAakDxi2+QNqpIWPSPPBnRhr4BSKr9K9TL4F3MKuxqRP0i3xSjqoeqHFkvFAYMOpYXk/FkmKxMZgWLKYiQgwEZiBRj7s4GdQupasRqHjJfaMxVJIWLieADxpgmy/1RxWTOkWCrJk+zZg4sJBFpAgadtB1MDX4PGxsUgJmdpA0ipVC0LiLER4sRSvQYjJC8NdkOLNWlCCDEjcxR3R1LRUNY516tj86kp7kFyDhmDK7FkNLOH30QAKli25KvCT5EIdXZTQpDMu0LDi0JwIllqXEQHi1YqhffObb6+mivtSXwDjEtWWKzX1rbXv23yBNaLwEAAAA=) format("woff2"); }
+:root {
+  --graphite: #1C1F24; --panel: #23272E; --raised: #2B3038; --line: #363B44;
+  --chalk: #F2F1EC; --muted: #8A8D93; --lime: #C8F53D;
+  --strength: #E0393E; --cardio: #2F6FE0; --yoga: #1F9D55; --habits: #A77BEA; --plate: #D9D7CF;
+  --ink: #1C1F24; --paper: #F2F1EC;
+  --icon: var(--chalk); --size: 48px; --bg: var(--graphite);
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; background: var(--graphite); color: var(--chalk);
+  font: 14px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+h1, h2, h3, .cap { font-family: "ArchivoCB", "Archivo Condensed", Impact, sans-serif; text-transform: uppercase; word-spacing: .12em;
+  letter-spacing: .01em; font-weight: 900; }
+h1 { font-size: 34px; margin: 0; line-height: 1; }
+h2 { font-size: 20px; margin: 28px 0 12px; }
+h3 { font-size: 15px; margin: 18px 0 8px; color: var(--muted); }
+button, input, select { font: inherit; color: inherit; }
+a { color: var(--lime); }
+code, .mono { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-size: 12.5px; }
+
+.app { display: grid; grid-template-columns: minmax(0, 1fr) 380px; min-height: 100vh; }
+main { padding: 28px 32px 60px; min-width: 0; }
+aside { position: sticky; top: 0; height: 100vh; overflow-y: auto; background: var(--panel);
+  border-left: 1px solid var(--line); padding: 24px; }
+
+.top { display: flex; align-items: end; justify-content: space-between; gap: 24px; flex-wrap: wrap; }
+.sub { color: var(--muted); margin-top: 6px; }
+.progress { min-width: 220px; }
+.progress .num { font-family: "ArchivoCB", sans-serif; font-size: 28px; color: var(--lime); line-height: 1; }
+.bar { height: 6px; background: var(--raised); border-radius: 3px; margin-top: 8px; overflow: hidden; }
+.bar > i { display: block; height: 100%; background: var(--lime); }
+
+.tools { position: sticky; top: 0; z-index: 5; background: var(--graphite); padding: 16px 0 12px;
+  margin-top: 20px; border-bottom: 1px solid var(--line); display: grid; gap: 12px; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+.search { flex: 1 1 260px; background: var(--raised); border: 1px solid var(--line); border-radius: 10px;
+  padding: 10px 14px; outline: none; }
+.search:focus { border-color: var(--lime); }
+.chip { border: 1px solid var(--line); background: transparent; border-radius: 999px; padding: 5px 12px;
+  cursor: pointer; color: var(--muted); }
+.chip:hover { color: var(--chalk); }
+.chip[aria-pressed="true"] { background: var(--chalk); color: var(--ink); border-color: var(--chalk); }
+.chip .n { opacity: .6; margin-left: 4px; font-size: 12px; }
+.sw { width: 24px; height: 24px; border-radius: 50%; border: 2px solid var(--line); cursor: pointer; padding: 0; }
+.sw[aria-pressed="true"] { outline: 2px solid var(--chalk); outline-offset: 2px; }
+.lab { color: var(--muted); font-size: 12px; text-transform: uppercase; letter-spacing: .06em; }
+.toggle { display: inline-flex; align-items: center; gap: 6px; color: var(--muted); cursor: pointer; }
+input[type=range] { accent-color: var(--lime); width: 140px; }
+.sep { width: 1px; height: 22px; background: var(--line); margin: 0 4px; }
+
+.group-h { display: flex; align-items: baseline; gap: 10px; }
+.group-h small { color: var(--muted); font-family: system-ui, sans-serif; text-transform: none; font-size: 13px; font-weight: 400; }
+.grid { display: grid; gap: 8px; grid-template-columns: repeat(auto-fill, minmax(calc(var(--size) + 64px), 1fr)); }
+.card { background: var(--bg); border: 1px solid var(--line); border-radius: 12px; padding: 14px 8px 10px;
+  display: grid; justify-items: center; gap: 8px; cursor: pointer; text-align: center; min-width: 0; }
+body.light .card { border-color: #d6d4cc; }
+.card:hover { border-color: var(--muted); }
+.card[aria-selected="true"] { border-color: var(--lime); box-shadow: 0 0 0 1px var(--lime) inset; }
+.card .sx { font-size: var(--size); color: var(--icon); }
+.card .id { font-size: 11.5px; color: var(--muted); overflow-wrap: anywhere; line-height: 1.25; }
+.card.pending .ph { width: var(--size); height: var(--size); border: 2px dashed var(--line); border-radius: 8px; }
+.card.pending .id { opacity: .6; }
+body.light { --bg: var(--paper); }
+body.light .card .id { color: #5d6067; }
+.mirror .sx { transform: scaleX(-1); }
+.empty { color: var(--muted); padding: 40px 0; }
+
+aside .big { position: relative; width: 100%; aspect-ratio: 1; background: var(--bg); border-radius: 14px;
+  border: 1px solid var(--line); overflow: hidden; }
+aside .big svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+aside .big .sx { position: absolute; inset: 0; line-height: 1; color: var(--icon); }
+aside .big .sx { font-size: var(--bigpx, 330px); }
+.title { margin-top: 16px; }
+.title h2 { margin: 0; font-size: 26px; }
+.meta { color: var(--muted); margin-top: 4px; }
+.tags { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 8px; }
+.tag { background: var(--raised); border-radius: 6px; padding: 2px 8px; font-size: 12px; color: var(--muted); }
+.sizes { display: flex; align-items: end; gap: 14px; background: var(--bg); border: 1px solid var(--line);
+  border-radius: 12px; padding: 14px; margin-top: 8px; }
+.sizes figure { margin: 0; display: grid; justify-items: center; gap: 4px; }
+.sizes figcaption { font-size: 11px; color: var(--muted); }
+.palette { display: grid; grid-template-columns: repeat(6, 1fr); gap: 4px; margin-top: 8px; }
+.palette div { display: grid; place-items: center; height: 44px; border-radius: 8px; font-size: 26px; }
+.snip { position: relative; background: #16181C; border: 1px solid var(--line); border-radius: 10px;
+  padding: 10px 12px; margin-top: 8px; white-space: pre-wrap; overflow-wrap: anywhere; }
+.snip button { position: absolute; top: 6px; right: 6px; background: var(--raised); border: 1px solid var(--line);
+  border-radius: 6px; padding: 2px 8px; font-size: 11px; cursor: pointer; color: var(--muted); }
+.snip button:hover { color: var(--lime); }
+.kv { display: grid; grid-template-columns: auto 1fr; gap: 4px 12px; margin-top: 8px; }
+.kv dt { color: var(--muted); }
+.kv dd { margin: 0; }
+
+.lookup { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 18px; margin-top: 28px; }
+.lookup .row input, .lookup select { background: var(--raised); border: 1px solid var(--line); border-radius: 8px; padding: 8px 10px; }
+.lookup input { flex: 1 1 220px; }
+.steps { margin: 14px 0 0; padding: 0; list-style: none; display: grid; gap: 6px; }
+.steps li { display: flex; flex-wrap: wrap; gap: 4px 10px; align-items: center; color: var(--muted); }
+.steps li.hit { color: var(--chalk); }
+.steps li .sx { font-size: 24px; color: var(--lime); }
+.steps .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--line); flex: none; }
+.steps li.hit .dot { background: var(--lime); }
+.result { display: flex; gap: 16px; align-items: center; margin-top: 14px; }
+.result .sx { font-size: 48px; }
+.toast { position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%); background: var(--lime); color: var(--ink);
+  padding: 8px 14px; border-radius: 8px; font-weight: 600; opacity: 0; transition: opacity .2s; pointer-events: none; }
+.toast.on { opacity: 1; }
+@media (max-width: 900px) { .app { grid-template-columns: 1fr; } aside { position: static; height: auto; border-left: 0; border-top: 1px solid var(--line); } }
+</style>
+</head>
+<body>
+<div class="app">
+<main>
+  <div class="top">
+    <div>
+      <h1>Sayso Exercises</h1>
+      <div class="sub">Icon font explorer · <span class="mono">SaysoExercises</span> · 24-unit grid, PUA from U+E000 · <a href="index.html">How to use it</a> · <a href="https://github.com/JulioLabs/exercise-font/releases/latest">Download</a></div>
+    </div>
+    <div class="progress">
+      <div class="lab">Drawn</div>
+      <div class="num" id="count"></div>
+      <div class="bar"><i id="bar"></i></div>
+    </div>
+  </div>
+
+  <div class="tools">
+    <div class="row">
+      <input id="q" class="search" type="search" placeholder="Search id, name or alias  ( / )" autocomplete="off">
+      <label class="toggle"><input type="checkbox" id="pending"> show not yet drawn</label>
+    </div>
+    <div class="row" id="groups"></div>
+    <div class="row">
+      <span class="lab">Size</span>
+      <input type="range" id="size" min="16" max="128" step="8" value="48"><span id="sizeval" class="mono">48px</span>
+      <span class="sep"></span>
+      <span class="lab">Colour</span>
+      <span class="row" id="swatches" style="gap:6px"></span>
+      <span class="sep"></span>
+      <label class="toggle"><input type="checkbox" id="light"> light background</label>
+      <label class="toggle"><input type="checkbox" id="mirror"> mirror</label>
+    </div>
+  </div>
+
+  <div id="list"></div>
+
+  <section class="lookup">
+    <h2 style="margin-top:0">Lookup tester</h2>
+    <div class="sub" style="margin-top:-6px">How the app will pick an icon: catalog id → common-activity word → category fallback → <code>custom-exercise</code>. Steps whose glyph is not drawn yet are skipped.</div>
+    <div class="row" style="margin-top:12px">
+      <input id="lq" placeholder="Exercise name, e.g. Bench, Padel doubles, Bachata night" value="Padel doubles">
+      <select id="lc">
+        <option value="strength">strength</option><option value="cardio">cardio</option>
+        <option value="yoga">yoga</option><option value="mobility">mobility</option>
+        <option value="sport" selected>sport</option><option value="dance">dance</option>
+        <option value="other">other</option>
+      </select>
+    </div>
+    <ol class="steps" id="steps"></ol>
+  </section>
+</main>
+
+<aside id="detail"></aside>
+</div>
+<div class="toast" id="toast"></div>
+
+<script>
+const DATA = [{"id":"bench-press","cp":57345,"name":"Bench Press","group":"strength","aliases":["barbell bench press","flat bench","bench"],"equipment":"barbell","muscles":["chest"]},{"id":"incline-bench-press","cp":null,"name":"Incline Bench Press","group":"strength","aliases":["incline bench","incline barbell press"],"equipment":"barbell","muscles":["chest"]},{"id":"decline-bench-press","cp":null,"name":"Decline Bench Press","group":"strength","aliases":["decline bench"],"equipment":"barbell","muscles":["chest"]},{"id":"dumbbell-bench-press","cp":null,"name":"Dumbbell Bench Press","group":"strength","aliases":["db bench","dumbbell press"],"equipment":"dumbbell","muscles":["chest"]},{"id":"incline-dumbbell-press","cp":null,"name":"Incline Dumbbell Press","group":"strength","aliases":["incline db press"],"equipment":"dumbbell","muscles":["chest"]},{"id":"dumbbell-fly","cp":null,"name":"Dumbbell Fly","group":"strength","aliases":["dumbbell flyes","chest fly","flies"],"equipment":"dumbbell","muscles":["chest"]},{"id":"cable-crossover","cp":null,"name":"Cable Crossover","group":"strength","aliases":["cable fly","cable flyes"],"equipment":"cable","muscles":["chest"]},{"id":"pec-deck","cp":null,"name":"Pec Deck","group":"strength","aliases":["machine fly","pec fly"],"equipment":"machine","muscles":["chest"]},{"id":"chest-press-machine","cp":null,"name":"Machine Chest Press","group":"strength","aliases":["chest press"],"equipment":"machine","muscles":["chest"]},{"id":"push-up","cp":null,"name":"Push-Up","group":"strength","aliases":["push ups","pushup","press up"],"equipment":"bodyweight","muscles":["chest"]},{"id":"dip","cp":null,"name":"Dip","group":"strength","aliases":["dips","parallel bar dip","chest dip"],"equipment":"bodyweight","muscles":["triceps","chest"]},{"id":"overhead-press","cp":57350,"name":"Overhead Press","group":"strength","aliases":["ohp","military press","shoulder press","standing press"],"equipment":"barbell","muscles":["shoulders"]},{"id":"dumbbell-shoulder-press","cp":null,"name":"Dumbbell Shoulder Press","group":"strength","aliases":["db shoulder press","seated dumbbell press"],"equipment":"dumbbell","muscles":["shoulders"]},{"id":"arnold-press","cp":null,"name":"Arnold Press","group":"strength","aliases":[],"equipment":"dumbbell","muscles":["shoulders"]},{"id":"lateral-raise","cp":null,"name":"Lateral Raise","group":"strength","aliases":["side raise","lateral raises","side laterals"],"equipment":"dumbbell","muscles":["shoulders"]},{"id":"front-raise","cp":null,"name":"Front Raise","group":"strength","aliases":["front raises"],"equipment":"dumbbell","muscles":["shoulders"]},{"id":"rear-delt-fly","cp":null,"name":"Rear Delt Fly","group":"strength","aliases":["reverse fly","rear delt raise"],"equipment":"dumbbell","muscles":["shoulders"]},{"id":"face-pull","cp":null,"name":"Face Pull","group":"strength","aliases":["face pulls"],"equipment":"cable","muscles":["shoulders"]},{"id":"upright-row","cp":null,"name":"Upright Row","group":"strength","aliases":[],"equipment":"barbell","muscles":["shoulders"]},{"id":"shrug","cp":null,"name":"Shrug","group":"strength","aliases":["shrugs","barbell shrug","dumbbell shrug"],"equipment":"dumbbell","muscles":["traps"]},{"id":"deadlift","cp":57348,"name":"Deadlift","group":"strength","aliases":["conventional deadlift","dead lift"],"equipment":"barbell","muscles":["hamstrings","glutes","lower_back"]},{"id":"sumo-deadlift","cp":null,"name":"Sumo Deadlift","group":"strength","aliases":[],"equipment":"barbell","muscles":["glutes","quads"]},{"id":"romanian-deadlift","cp":null,"name":"Romanian Deadlift","group":"strength","aliases":["rdl","stiff leg deadlift"],"equipment":"barbell","muscles":["hamstrings"]},{"id":"trap-bar-deadlift","cp":null,"name":"Trap Bar Deadlift","group":"strength","aliases":["hex bar deadlift"],"equipment":"barbell","muscles":["quads","glutes"]},{"id":"pull-up","cp":57352,"name":"Pull-Up","group":"strength","aliases":["pull ups","pullup"],"equipment":"bodyweight","muscles":["lats"]},{"id":"chin-up","cp":null,"name":"Chin-Up","group":"strength","aliases":["chin ups","chinup"],"equipment":"bodyweight","muscles":["lats","biceps"]},{"id":"lat-pulldown","cp":null,"name":"Lat Pulldown","group":"strength","aliases":["pulldown","lat pull down"],"equipment":"cable","muscles":["lats"]},{"id":"barbell-row","cp":null,"name":"Barbell Row","group":"strength","aliases":["bent over row","bb row","pendlay row"],"equipment":"barbell","muscles":["back","lats"]},{"id":"dumbbell-row","cp":null,"name":"Dumbbell Row","group":"strength","aliases":["one arm row","db row","single arm row"],"equipment":"dumbbell","muscles":["back","lats"]},{"id":"seated-cable-row","cp":null,"name":"Seated Cable Row","group":"strength","aliases":["cable row","seated row"],"equipment":"cable","muscles":["back"]},{"id":"t-bar-row","cp":null,"name":"T-Bar Row","group":"strength","aliases":["t bar row"],"equipment":"machine","muscles":["back"]},{"id":"inverted-row","cp":null,"name":"Inverted Row","group":"strength","aliases":["australian pull up","body row"],"equipment":"bodyweight","muscles":["back"]},{"id":"back-extension","cp":null,"name":"Back Extension","group":"strength","aliases":["hyperextension","back extensions"],"equipment":"bodyweight","muscles":["lower_back"]},{"id":"good-morning","cp":null,"name":"Good Morning","group":"strength","aliases":["good mornings"],"equipment":"barbell","muscles":["hamstrings","lower_back"]},{"id":"barbell-curl","cp":null,"name":"Barbell Curl","group":"strength","aliases":["bicep curl","curls","biceps curl"],"equipment":"barbell","muscles":["biceps"]},{"id":"dumbbell-curl","cp":null,"name":"Dumbbell Curl","group":"strength","aliases":["db curl","dumbbell curls"],"equipment":"dumbbell","muscles":["biceps"]},{"id":"hammer-curl","cp":null,"name":"Hammer Curl","group":"strength","aliases":["hammer curls"],"equipment":"dumbbell","muscles":["biceps","forearms"]},{"id":"preacher-curl","cp":null,"name":"Preacher Curl","group":"strength","aliases":["preacher curls"],"equipment":"barbell","muscles":["biceps"]},{"id":"cable-curl","cp":null,"name":"Cable Curl","group":"strength","aliases":[],"equipment":"cable","muscles":["biceps"]},{"id":"tricep-pushdown","cp":null,"name":"Tricep Pushdown","group":"strength","aliases":["triceps pushdown","rope pushdown","cable pushdown"],"equipment":"cable","muscles":["triceps"]},{"id":"skull-crusher","cp":null,"name":"Skull Crusher","group":"strength","aliases":["skullcrushers","lying tricep extension"],"equipment":"barbell","muscles":["triceps"]},{"id":"overhead-tricep-extension","cp":null,"name":"Overhead Tricep Extension","group":"strength","aliases":["tricep extension","overhead extension"],"equipment":"dumbbell","muscles":["triceps"]},{"id":"close-grip-bench-press","cp":null,"name":"Close-Grip Bench Press","group":"strength","aliases":["close grip bench"],"equipment":"barbell","muscles":["triceps"]},{"id":"wrist-curl","cp":null,"name":"Wrist Curl","group":"strength","aliases":["wrist curls"],"equipment":"dumbbell","muscles":["forearms"]},{"id":"back-squat","cp":57344,"name":"Back Squat","group":"strength","aliases":["squat","squats","barbell squat"],"equipment":"barbell","muscles":["quads","glutes"]},{"id":"front-squat","cp":null,"name":"Front Squat","group":"strength","aliases":["front squats"],"equipment":"barbell","muscles":["quads"]},{"id":"goblet-squat","cp":null,"name":"Goblet Squat","group":"strength","aliases":["goblet squats"],"equipment":"dumbbell","muscles":["quads","glutes"]},{"id":"bodyweight-squat","cp":null,"name":"Bodyweight Squat","group":"strength","aliases":["air squat","air squats"],"equipment":"bodyweight","muscles":["quads","glutes"]},{"id":"hack-squat","cp":null,"name":"Hack Squat","group":"strength","aliases":[],"equipment":"machine","muscles":["quads"]},{"id":"leg-press","cp":null,"name":"Leg Press","group":"strength","aliases":[],"equipment":"machine","muscles":["quads","glutes"]},{"id":"bulgarian-split-squat","cp":null,"name":"Bulgarian Split Squat","group":"strength","aliases":["split squat","bulgarians","rear foot elevated split squat"],"equipment":"dumbbell","muscles":["quads","glutes"]},{"id":"lunge","cp":null,"name":"Lunge","group":"strength","aliases":["lunges","walking lunge","walking lunges"],"equipment":"dumbbell","muscles":["quads","glutes"]},{"id":"step-up","cp":null,"name":"Step-Up","group":"strength","aliases":["step ups"],"equipment":"dumbbell","muscles":["quads","glutes"]},{"id":"leg-extension","cp":null,"name":"Leg Extension","group":"strength","aliases":["leg extensions"],"equipment":"machine","muscles":["quads"]},{"id":"leg-curl","cp":null,"name":"Leg Curl","group":"strength","aliases":["hamstring curl","lying leg curl","seated leg curl"],"equipment":"machine","muscles":["hamstrings"]},{"id":"hip-thrust","cp":null,"name":"Hip Thrust","group":"strength","aliases":["hip thrusts","barbell hip thrust"],"equipment":"barbell","muscles":["glutes"]},{"id":"glute-bridge","cp":null,"name":"Glute Bridge","group":"strength","aliases":["glute bridges","bridge"],"equipment":"bodyweight","muscles":["glutes"]},{"id":"hip-abduction","cp":null,"name":"Hip Abduction","group":"strength","aliases":["abductor machine"],"equipment":"machine","muscles":["glutes"]},{"id":"hip-adduction","cp":null,"name":"Hip Adduction","group":"strength","aliases":["adductor machine"],"equipment":"machine","muscles":["hips"]},{"id":"standing-calf-raise","cp":null,"name":"Standing Calf Raise","group":"strength","aliases":["calf raise","calf raises"],"equipment":"machine","muscles":["calves"]},{"id":"seated-calf-raise","cp":null,"name":"Seated Calf Raise","group":"strength","aliases":[],"equipment":"machine","muscles":["calves"]},{"id":"kettlebell-swing","cp":null,"name":"Kettlebell Swing","group":"strength","aliases":["kb swing","kettlebell swings"],"equipment":"kettlebell","muscles":["glutes","hamstrings"]},{"id":"turkish-get-up","cp":null,"name":"Turkish Get-Up","group":"strength","aliases":["tgu","get up"],"equipment":"kettlebell","muscles":["full_body"]},{"id":"clean","cp":null,"name":"Power Clean","group":"strength","aliases":["clean","power cleans","hang clean"],"equipment":"barbell","muscles":["full_body"]},{"id":"clean-and-jerk","cp":null,"name":"Clean and Jerk","group":"strength","aliases":[],"equipment":"barbell","muscles":["full_body"]},{"id":"snatch","cp":null,"name":"Snatch","group":"strength","aliases":["power snatch"],"equipment":"barbell","muscles":["full_body"]},{"id":"thruster","cp":null,"name":"Thruster","group":"strength","aliases":["thrusters"],"equipment":"barbell","muscles":["quads","shoulders"]},{"id":"farmers-walk","cp":null,"name":"Farmer's Walk","group":"strength","aliases":["farmers carry","farmer carry"],"equipment":"dumbbell","muscles":["forearms","traps"]},{"id":"burpee","cp":null,"name":"Burpee","group":"strength","aliases":["burpees"],"equipment":"bodyweight","muscles":["full_body"]},{"id":"box-jump","cp":null,"name":"Box Jump","group":"strength","aliases":["box jumps"],"equipment":"bodyweight","muscles":["quads","glutes"]},{"id":"muscle-up","cp":null,"name":"Muscle-Up","group":"strength","aliases":["muscle ups"],"equipment":"bodyweight","muscles":["lats","triceps"]},{"id":"plank","cp":57351,"name":"Plank","group":"strength","aliases":["planks","front plank"],"equipment":"bodyweight","muscles":["abs"]},{"id":"side-plank","cp":null,"name":"Side Plank","group":"strength","aliases":[],"equipment":"bodyweight","muscles":["obliques"]},{"id":"crunch","cp":null,"name":"Crunch","group":"strength","aliases":["crunches"],"equipment":"bodyweight","muscles":["abs"]},{"id":"sit-up","cp":null,"name":"Sit-Up","group":"strength","aliases":["sit ups","situps"],"equipment":"bodyweight","muscles":["abs"]},{"id":"hanging-leg-raise","cp":null,"name":"Hanging Leg Raise","group":"strength","aliases":["leg raises","hanging knee raise"],"equipment":"bodyweight","muscles":["abs"]},{"id":"russian-twist","cp":null,"name":"Russian Twist","group":"strength","aliases":["russian twists"],"equipment":"bodyweight","muscles":["obliques"]},{"id":"ab-wheel-rollout","cp":null,"name":"Ab Wheel Rollout","group":"strength","aliases":["ab wheel","rollouts"],"equipment":"other","muscles":["abs"]},{"id":"cable-crunch","cp":null,"name":"Cable Crunch","group":"strength","aliases":[],"equipment":"cable","muscles":["abs"]},{"id":"mountain-climber","cp":null,"name":"Mountain Climber","group":"strength","aliases":["mountain climbers"],"equipment":"bodyweight","muscles":["abs"]},{"id":"dead-bug","cp":null,"name":"Dead Bug","group":"strength","aliases":["dead bugs"],"equipment":"bodyweight","muscles":["abs"]},{"id":"running","cp":57353,"name":"Running","group":"cardio","aliases":["run","jog","jogging","ran"],"equipment":"none","muscles":["cardio"]},{"id":"treadmill","cp":null,"name":"Treadmill Run","group":"cardio","aliases":["treadmill","treadmill running","treadmill jog","run on the treadmill"],"equipment":"machine","muscles":["cardio"]},{"id":"treadmill-walk","cp":null,"name":"Treadmill Walk","group":"cardio","aliases":["treadmill walking","incline walk","incline treadmill walk","walking on the treadmill","walk on the treadmill"],"equipment":"machine","muscles":["cardio"]},{"id":"walking","cp":null,"name":"Walking","group":"cardio","aliases":["walk","walked"],"equipment":"none","muscles":["cardio"]},{"id":"hiking","cp":null,"name":"Hiking","group":"cardio","aliases":["hike"],"equipment":"none","muscles":["cardio"]},{"id":"cycling","cp":57347,"name":"Cycling","group":"cardio","aliases":["bike","biking","cycle","bike ride"],"equipment":"other","muscles":["cardio"]},{"id":"stationary-bike","cp":null,"name":"Stationary Bike","group":"cardio","aliases":["exercise bike","spin bike","spinning"],"equipment":"machine","muscles":["cardio"]},{"id":"rowing","cp":null,"name":"Rowing","group":"cardio","aliases":["row","rower","erg","rowing machine"],"equipment":"machine","muscles":["cardio"]},{"id":"swimming","cp":57354,"name":"Swimming","group":"cardio","aliases":["swim","laps"],"equipment":"none","muscles":["cardio"]},{"id":"elliptical","cp":null,"name":"Elliptical","group":"cardio","aliases":["cross trainer"],"equipment":"machine","muscles":["cardio"]},{"id":"stair-climber","cp":null,"name":"Stair Climber","group":"cardio","aliases":["stairmaster","stairs"],"equipment":"machine","muscles":["cardio"]},{"id":"jump-rope","cp":null,"name":"Jump Rope","group":"cardio","aliases":["skipping","skipping rope"],"equipment":"other","muscles":["cardio"]},{"id":"hiit","cp":null,"name":"HIIT","group":"cardio","aliases":["interval training","intervals"],"equipment":"none","muscles":["full_body"]},{"id":"assault-bike","cp":null,"name":"Air Bike","group":"cardio","aliases":["assault bike","echo bike"],"equipment":"machine","muscles":["cardio"]},{"id":"yoga","cp":null,"name":"Yoga","group":"yoga","aliases":["yoga session","yoga class","yoga practice","asana practice"],"equipment":"none","muscles":["full_body"]},{"id":"stretching","cp":null,"name":"Stretching","group":"mobility","aliases":["stretch","mobility work"],"equipment":"none","muscles":["full_body"]},{"id":"foam-rolling","cp":null,"name":"Foam Rolling","group":"mobility","aliases":["foam roll"],"equipment":"other","muscles":["full_body"]},{"id":"pilates","cp":null,"name":"Pilates","group":"mobility","aliases":[],"equipment":"none","muscles":["abs"]},{"id":"basketball","cp":null,"name":"Basketball","group":"sport","aliases":[],"equipment":"none","muscles":["cardio"]},{"id":"football","cp":null,"name":"Football","group":"sport","aliases":["soccer"],"equipment":"none","muscles":["cardio"]},{"id":"tennis","cp":null,"name":"Tennis","group":"sport","aliases":[],"equipment":"none","muscles":["cardio"]},{"id":"badminton","cp":null,"name":"Badminton","group":"sport","aliases":[],"equipment":"none","muscles":["cardio"]},{"id":"cricket","cp":null,"name":"Cricket","group":"sport","aliases":["nets"],"equipment":"none","muscles":["cardio"]},{"id":"climbing","cp":null,"name":"Climbing","group":"sport","aliases":["bouldering","rock climbing"],"equipment":"none","muscles":["forearms","back"]},{"id":"martial-arts","cp":null,"name":"Martial Arts","group":"sport","aliases":["boxing","kickboxing","bjj","jiu jitsu","karate"],"equipment":"none","muscles":["full_body"]},{"id":"vinyasa-yoga","cp":null,"name":"Vinyasa Yoga","group":"yoga","aliases":["vinyasa","vinyasa flow","flow yoga"],"equipment":"none","muscles":["full_body"]},{"id":"hatha-yoga","cp":null,"name":"Hatha Yoga","group":"yoga","aliases":["hatha"],"equipment":"none","muscles":["full_body"]},{"id":"ashtanga-yoga","cp":null,"name":"Ashtanga Yoga","group":"yoga","aliases":["ashtanga","mysore","primary series","ashtanga primary series"],"equipment":"none","muscles":["full_body"]},{"id":"yin-yoga","cp":null,"name":"Yin Yoga","group":"yoga","aliases":["yin"],"equipment":"none","muscles":["hips"]},{"id":"restorative-yoga","cp":null,"name":"Restorative Yoga","group":"yoga","aliases":["restorative"],"equipment":"none","muscles":["full_body"]},{"id":"power-yoga","cp":null,"name":"Power Yoga","group":"yoga","aliases":["power flow"],"equipment":"none","muscles":["full_body"]},{"id":"iyengar-yoga","cp":null,"name":"Iyengar Yoga","group":"yoga","aliases":["iyengar"],"equipment":"none","muscles":["full_body"]},{"id":"hot-yoga","cp":null,"name":"Hot Yoga","group":"yoga","aliases":["bikram","bikram yoga","hot vinyasa"],"equipment":"none","muscles":["full_body"]},{"id":"kundalini-yoga","cp":null,"name":"Kundalini Yoga","group":"yoga","aliases":["kundalini"],"equipment":"none","muscles":["full_body"]},{"id":"yoga-nidra","cp":null,"name":"Yoga Nidra","group":"yoga","aliases":["nidra","yogic sleep"],"equipment":"none","muscles":["full_body"]},{"id":"sun-salutation-a","cp":null,"name":"Sun Salutation A","group":"yoga","aliases":["surya namaskar a","sun salutation","sun salutations","surya namaskar","surya namaskara"],"equipment":"none","muscles":["full_body"]},{"id":"sun-salutation-b","cp":null,"name":"Sun Salutation B","group":"yoga","aliases":["surya namaskar b"],"equipment":"none","muscles":["full_body"]},{"id":"moon-salutation","cp":null,"name":"Moon Salutation","group":"yoga","aliases":["chandra namaskar"],"equipment":"none","muscles":["full_body"]},{"id":"downward-dog","cp":57349,"name":"Downward-Facing Dog","group":"yoga","aliases":["downward dog","down dog","adho mukha svanasana"],"equipment":"none","muscles":["hamstrings","shoulders"]},{"id":"upward-dog","cp":null,"name":"Upward-Facing Dog","group":"yoga","aliases":["upward dog","up dog","urdhva mukha svanasana"],"equipment":"none","muscles":["lower_back","chest"]},{"id":"cobra-pose","cp":null,"name":"Cobra Pose","group":"yoga","aliases":["cobra","bhujangasana"],"equipment":"none","muscles":["lower_back"]},{"id":"childs-pose","cp":null,"name":"Child's Pose","group":"yoga","aliases":["childs pose","child pose","balasana"],"equipment":"none","muscles":["lower_back","hips"]},{"id":"mountain-pose","cp":null,"name":"Mountain Pose","group":"yoga","aliases":["tadasana"],"equipment":"none","muscles":["full_body"]},{"id":"chair-pose","cp":null,"name":"Chair Pose","group":"yoga","aliases":["utkatasana","chair"],"equipment":"none","muscles":["quads","glutes"]},{"id":"warrior-1","cp":null,"name":"Warrior I","group":"yoga","aliases":["warrior 1","warrior one","virabhadrasana i","virabhadrasana 1"],"equipment":"none","muscles":["quads","hips"]},{"id":"warrior-2","cp":57355,"name":"Warrior II","group":"yoga","aliases":["warrior 2","warrior two","virabhadrasana ii","virabhadrasana 2"],"equipment":"none","muscles":["quads","hips"]},{"id":"warrior-3","cp":null,"name":"Warrior III","group":"yoga","aliases":["warrior 3","warrior three","virabhadrasana iii","virabhadrasana 3"],"equipment":"none","muscles":["hamstrings","glutes"]},{"id":"reverse-warrior","cp":null,"name":"Reverse Warrior","group":"yoga","aliases":["viparita virabhadrasana","peaceful warrior"],"equipment":"none","muscles":["obliques","quads"]},{"id":"triangle-pose","cp":null,"name":"Triangle Pose","group":"yoga","aliases":["triangle","trikonasana","utthita trikonasana"],"equipment":"none","muscles":["hamstrings","obliques"]},{"id":"extended-side-angle","cp":null,"name":"Extended Side Angle","group":"yoga","aliases":["side angle","utthita parsvakonasana"],"equipment":"none","muscles":["quads","obliques"]},{"id":"half-moon-pose","cp":null,"name":"Half Moon Pose","group":"yoga","aliases":["half moon","ardha chandrasana"],"equipment":"none","muscles":["glutes","obliques"]},{"id":"tree-pose","cp":null,"name":"Tree Pose","group":"yoga","aliases":["tree","vrksasana","vrikshasana"],"equipment":"none","muscles":["calves","glutes"]},{"id":"eagle-pose","cp":null,"name":"Eagle Pose","group":"yoga","aliases":["eagle","garudasana"],"equipment":"none","muscles":["glutes","shoulders"]},{"id":"dancer-pose","cp":null,"name":"Dancer Pose","group":"yoga","aliases":["dancer","natarajasana","lord of the dance"],"equipment":"none","muscles":["quads","shoulders"]},{"id":"crow-pose","cp":57346,"name":"Crow Pose","group":"yoga","aliases":["crow","crane","bakasana","kakasana"],"equipment":"none","muscles":["forearms","abs"]},{"id":"side-crow","cp":null,"name":"Side Crow","group":"yoga","aliases":["parsva bakasana"],"equipment":"none","muscles":["obliques","forearms"]},{"id":"headstand","cp":null,"name":"Headstand","group":"yoga","aliases":["sirsasana","shirshasana","supported headstand"],"equipment":"none","muscles":["shoulders","abs"]},{"id":"shoulder-stand","cp":null,"name":"Shoulder Stand","group":"yoga","aliases":["shoulderstand","sarvangasana","salamba sarvangasana"],"equipment":"none","muscles":["shoulders","abs"]},{"id":"plow-pose","cp":null,"name":"Plow Pose","group":"yoga","aliases":["plough","plow","halasana"],"equipment":"none","muscles":["lower_back","hamstrings"]},{"id":"forearm-stand","cp":null,"name":"Forearm Stand","group":"yoga","aliases":["pincha mayurasana","forearm balance"],"equipment":"none","muscles":["shoulders","abs"]},{"id":"handstand-yoga","cp":null,"name":"Handstand (Yoga)","group":"yoga","aliases":["adho mukha vrksasana"],"equipment":"none","muscles":["shoulders","abs"]},{"id":"wheel-pose","cp":null,"name":"Wheel Pose","group":"yoga","aliases":["wheel","full wheel","urdhva dhanurasana"],"equipment":"none","muscles":["lower_back","shoulders"]},{"id":"bridge-pose","cp":null,"name":"Bridge Pose","group":"yoga","aliases":["setu bandhasana","setu bandha sarvangasana"],"equipment":"none","muscles":["glutes","lower_back"]},{"id":"camel-pose","cp":null,"name":"Camel Pose","group":"yoga","aliases":["camel","ustrasana"],"equipment":"none","muscles":["lower_back","chest"]},{"id":"bow-pose","cp":null,"name":"Bow Pose","group":"yoga","aliases":["bow","dhanurasana"],"equipment":"none","muscles":["lower_back"]},{"id":"locust-pose","cp":null,"name":"Locust Pose","group":"yoga","aliases":["locust","salabhasana","shalabhasana"],"equipment":"none","muscles":["lower_back","glutes"]},{"id":"pigeon-pose","cp":null,"name":"Pigeon Pose","group":"yoga","aliases":["pigeon","eka pada rajakapotasana","king pigeon"],"equipment":"none","muscles":["hips","glutes"]},{"id":"lizard-pose","cp":null,"name":"Lizard Pose","group":"yoga","aliases":["lizard","utthan pristhasana"],"equipment":"none","muscles":["hips"]},{"id":"low-lunge","cp":null,"name":"Low Lunge","group":"yoga","aliases":["anjaneyasana","crescent lunge low"],"equipment":"none","muscles":["hips","quads"]},{"id":"high-lunge","cp":null,"name":"High Lunge","group":"yoga","aliases":["crescent lunge","crescent"],"equipment":"none","muscles":["quads","hips"]},{"id":"forward-fold","cp":null,"name":"Standing Forward Fold","group":"yoga","aliases":["forward fold","forward bend","uttanasana"],"equipment":"none","muscles":["hamstrings"]},{"id":"seated-forward-fold","cp":null,"name":"Seated Forward Fold","group":"yoga","aliases":["seated forward bend","paschimottanasana"],"equipment":"none","muscles":["hamstrings"]},{"id":"wide-legged-forward-fold","cp":null,"name":"Wide-Legged Forward Fold","group":"yoga","aliases":["prasarita padottanasana","wide leg forward fold"],"equipment":"none","muscles":["hamstrings","hips"]},{"id":"head-to-knee","cp":null,"name":"Head-to-Knee Pose","group":"yoga","aliases":["janu sirsasana","head to knee"],"equipment":"none","muscles":["hamstrings"]},{"id":"bound-angle","cp":null,"name":"Bound Angle Pose","group":"yoga","aliases":["butterfly","butterfly pose","baddha konasana","cobbler pose"],"equipment":"none","muscles":["hips"]},{"id":"happy-baby","cp":null,"name":"Happy Baby","group":"yoga","aliases":["ananda balasana"],"equipment":"none","muscles":["hips"]},{"id":"boat-pose","cp":null,"name":"Boat Pose","group":"yoga","aliases":["boat","navasana","paripurna navasana"],"equipment":"none","muscles":["abs"]},{"id":"yoga-plank","cp":null,"name":"Plank Pose","group":"yoga","aliases":["phalakasana","high plank pose"],"equipment":"none","muscles":["abs","shoulders"]},{"id":"chaturanga","cp":null,"name":"Chaturanga","group":"yoga","aliases":["chaturanga dandasana","four limbed staff pose"],"equipment":"none","muscles":["triceps","chest"]},{"id":"side-plank-pose","cp":null,"name":"Side Plank Pose","group":"yoga","aliases":["vasisthasana"],"equipment":"none","muscles":["obliques","shoulders"]},{"id":"cat-cow","cp":null,"name":"Cat-Cow","group":"yoga","aliases":["cat cow","marjaryasana bitilasana"],"equipment":"none","muscles":["lower_back"]},{"id":"seated-twist","cp":null,"name":"Seated Twist","group":"yoga","aliases":["half lord of the fishes","ardha matsyendrasana","spinal twist"],"equipment":"none","muscles":["obliques","lower_back"]},{"id":"supine-twist","cp":null,"name":"Supine Twist","group":"yoga","aliases":["reclined twist","supta matsyendrasana"],"equipment":"none","muscles":["lower_back","obliques"]},{"id":"lotus-pose","cp":null,"name":"Lotus Pose","group":"yoga","aliases":["lotus","padmasana","half lotus","ardha padmasana"],"equipment":"none","muscles":["hips"]},{"id":"garland-pose","cp":null,"name":"Garland Pose","group":"yoga","aliases":["malasana","yogi squat","yoga squat"],"equipment":"none","muscles":["hips","quads"]},{"id":"legs-up-the-wall","cp":null,"name":"Legs Up the Wall","group":"yoga","aliases":["viparita karani"],"equipment":"none","muscles":["hamstrings"]},{"id":"fish-pose","cp":null,"name":"Fish Pose","group":"yoga","aliases":["matsyasana"],"equipment":"none","muscles":["chest","lower_back"]},{"id":"corpse-pose","cp":null,"name":"Corpse Pose","group":"yoga","aliases":["savasana","shavasana","corpse","final relaxation"],"equipment":"none","muscles":["full_body"]},{"id":"splits-yoga","cp":null,"name":"Front Splits","group":"yoga","aliases":["hanumanasana","splits","monkey pose"],"equipment":"none","muscles":["hamstrings","hips"]},{"id":"pranayama","cp":null,"name":"Pranayama","group":"yoga","aliases":["breathwork","breathing exercises","yogic breathing"],"equipment":"none","muscles":["full_body"]},{"id":"kapalbhati","cp":null,"name":"Kapalbhati","group":"yoga","aliases":["kapalabhati","skull shining breath"],"equipment":"none","muscles":["abs"]},{"id":"alternate-nostril-breathing","cp":null,"name":"Alternate Nostril Breathing","group":"yoga","aliases":["anulom vilom","nadi shodhana","nadi shodhan"],"equipment":"none","muscles":["full_body"]},{"id":"bhastrika","cp":null,"name":"Bhastrika","group":"yoga","aliases":["bellows breath"],"equipment":"none","muscles":["abs"]},{"id":"bhramari","cp":null,"name":"Bhramari","group":"yoga","aliases":["humming bee breath","bee breath"],"equipment":"none","muscles":["full_body"]},{"id":"bachata","cp":null,"name":"Bachata","group":"dance","aliases":["bachata dance"],"equipment":"none","muscles":[]},{"id":"salsa","cp":null,"name":"Salsa","group":"dance","aliases":["salsa dance","salsa dancing"],"equipment":"none","muscles":[]},{"id":"zumba","cp":null,"name":"Zumba","group":"dance","aliases":["zumba class"],"equipment":"none","muscles":[]},{"id":"hip-hop-dance","cp":null,"name":"Hip Hop Dance","group":"dance","aliases":["hip hop","hiphop","street dance"],"equipment":"none","muscles":[]},{"id":"ballet","cp":null,"name":"Ballet","group":"dance","aliases":["ballet class","barre"],"equipment":"none","muscles":[]},{"id":"dance","cp":null,"name":"Dance","group":"dance","aliases":["dancing","dance class","social dancing"],"equipment":"none","muscles":[]},{"id":"kizomba","cp":null,"name":"Kizomba","group":"dance","aliases":[],"equipment":"none","muscles":[]},{"id":"bollywood-dance","cp":null,"name":"Bollywood Dance","group":"dance","aliases":["bollywood dancing"],"equipment":"none","muscles":[]},{"id":"tango","cp":null,"name":"Tango","group":"common","kind":"dance","aliases":[],"equipment":"","muscles":[]},{"id":"waltz","cp":null,"name":"Waltz","group":"common","kind":"dance","aliases":[],"equipment":"","muscles":[]},{"id":"kathak","cp":null,"name":"Kathak","group":"common","kind":"dance","aliases":[],"equipment":"","muscles":[]},{"id":"bhangra","cp":null,"name":"Bhangra","group":"common","kind":"dance","aliases":[],"equipment":"","muscles":[]},{"id":"barre","cp":null,"name":"Barre","group":"common","kind":"dance","aliases":[],"equipment":"","muscles":[]},{"id":"sprint","cp":null,"name":"Sprint","group":"common","kind":"cardio","aliases":[],"equipment":"","muscles":[]},{"id":"marathon","cp":null,"name":"Marathon","group":"common","kind":"cardio","aliases":[],"equipment":"","muscles":[]},{"id":"trek","cp":null,"name":"Trek","group":"common","kind":"cardio","aliases":[],"equipment":"","muscles":[]},{"id":"spin-bike","cp":null,"name":"Spin Bike","group":"common","kind":"cardio","aliases":[],"equipment":"","muscles":[]},{"id":"tabata","cp":null,"name":"Tabata","group":"common","kind":"cardio","aliases":[],"equipment":"","muscles":[]},{"id":"boxing","cp":null,"name":"Boxing","group":"common","kind":"sport","aliases":[],"equipment":"","muscles":[]},{"id":"kickboxing","cp":null,"name":"Kickboxing","group":"common","kind":"sport","aliases":[],"equipment":"","muscles":[]},{"id":"muay-thai","cp":null,"name":"Muay Thai","group":"common","kind":"sport","aliases":[],"equipment":"","muscles":[]},{"id":"karate","cp":null,"name":"Karate","group":"common","kind":"sport","aliases":[],"equipment":"","muscles":[]},{"id":"judo","cp":null,"name":"Judo","group":"common","kind":"sport","aliases":[],"equipment":"","muscles":[]},{"id":"bjj","cp":null,"name":"Bjj","group":"common","kind":"sport","aliases":[],"equipment":"","muscles":[]},{"id":"taekwondo","cp":null,"name":"Taekwondo","group":"common","kind":"sport","aliases":[],"equipment":"","muscles":[]},{"id":"mma","cp":null,"name":"Mma","group":"common","kind":"sport","aliases":[],"equipment":"","muscles":[]},{"id":"wrestling","cp":null,"name":"Wrestling","group":"common","kind":"sport","aliases":[],"equipment":"","muscles":[]},{"id":"soccer","cp":null,"name":"Soccer","group":"common","kind":"sport","aliases":[],"equipment":"","muscles":[]},{"id":"futsal","cp":null,"name":"Futsal","group":"common","kind":"sport","aliases":[],"equipment":"","muscles":[]},{"id":"table-tennis","cp":null,"name":"Table Tennis","group":"common","kind":"sport","aliases":[],"equipment":"","muscles":[]},{"id":"squash","cp":null,"name":"Squash","group":"common","kind":"sport","aliases":[],"equipment":"","muscles":[]},{"id":"padel","cp":null,"name":"Padel","group":"common","kind":"sport","aliases":[],"equipment":"","muscles":[]},{"id":"pickleball","cp":null,"name":"Pickleball","group":"common","kind":"sport","aliases":[],"equipment":"","muscles":[]},{"id":"volleyball","cp":null,"name":"Volleyball","group":"common","kind":"sport","aliases":[],"equipment":"","muscles":[]},{"id":"golf","cp":null,"name":"Golf","group":"common","kind":"sport","aliases":[],"equipment":"","muscles":[]},{"id":"bouldering","cp":null,"name":"Bouldering","group":"common","kind":"sport","aliases":[],"equipment":"","muscles":[]},{"id":"skateboarding","cp":null,"name":"Skateboarding","group":"common","kind":"sport","aliases":[],"equipment":"","muscles":[]},{"id":"skating","cp":null,"name":"Skating","group":"common","kind":"sport","aliases":[],"equipment":"","muscles":[]},{"id":"skiing","cp":null,"name":"Skiing","group":"common","kind":"sport","aliases":[],"equipment":"","muscles":[]},{"id":"meditation","cp":null,"name":"Meditation","group":"common","kind":"yoga","aliases":[],"equipment":"","muscles":[]},{"id":"breathing","cp":null,"name":"Breathing","group":"common","kind":"yoga","aliases":[],"equipment":"","muscles":[]},{"id":"category-strength","cp":57361,"name":"Category Strength","group":"fallback","aliases":[],"equipment":"","muscles":[]},{"id":"category-cardio","cp":57356,"name":"Category Cardio","group":"fallback","aliases":[],"equipment":"","muscles":[]},{"id":"category-yoga","cp":57362,"name":"Category Yoga","group":"fallback","aliases":[],"equipment":"","muscles":[]},{"id":"category-mobility","cp":57358,"name":"Category Mobility","group":"fallback","aliases":[],"equipment":"","muscles":[]},{"id":"category-sport","cp":57360,"name":"Category Sport","group":"fallback","aliases":[],"equipment":"","muscles":[]},{"id":"category-dance","cp":57357,"name":"Category Dance","group":"fallback","aliases":[],"equipment":"","muscles":[]},{"id":"category-other","cp":57359,"name":"Category Other","group":"fallback","aliases":[],"equipment":"","muscles":[]},{"id":"custom-exercise","cp":57363,"name":"Custom Exercise","group":"fallback","aliases":[],"equipment":"","muscles":[]}];
+const COMMON = {"dance": ["tango", "waltz", "kathak", "bhangra", "barre"], "cardio": ["sprint", "marathon", "trek", "spin-bike", "tabata"], "sport": ["boxing", "kickboxing", "muay-thai", "karate", "judo", "bjj", "taekwondo", "mma", "wrestling", "soccer", "futsal", "table-tennis", "squash", "padel", "pickleball", "volleyball", "golf", "bouldering", "skateboarding", "skating", "skiing"], "yoga": ["meditation", "breathing"]};
+const GROUPS = [
+  ["all", "All"], ["strength", "Strength"], ["yoga", "Yoga"], ["cardio", "Cardio"],
+  ["mobility", "Mobility"], ["sport", "Sport"], ["dance", "Dance"],
+  ["common", "Common activities"], ["fallback", "Fallbacks"]];
+const COLOURS = [
+  ["chalk", "#F2F1EC"], ["lime", "#C8F53D"], ["strength", "#E0393E"], ["cardio", "#2F6FE0"],
+  ["yoga", "#1F9D55"], ["habits", "#A77BEA"], ["plate", "#D9D7CF"], ["ink", "#1C1F24"]];
+const byId = Object.fromEntries(DATA.map(d => [d.id, d]));
+const drawn = DATA.filter(d => d.cp != null);
+const state = { q: "", group: "all", pending: false, size: 48, colour: "#F2F1EC", sel: drawn[0] && drawn[0].id };
+const $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const hex = cp => cp.toString(16).toUpperCase().padStart(4, "0");
+const kindColour = d => ({strength:"#E0393E", cardio:"#2F6FE0", yoga:"#1F9D55"})[d.group === "common" ? d.kind : d.group] || "#D9D7CF";
+
+$("#count").textContent = `${drawn.length} / ${DATA.length}`;
+$("#bar").style.width = (100 * drawn.length / DATA.length) + "%";
+
+function groupsUI() {
+  $("#groups").innerHTML = GROUPS.map(([k, label]) => {
+    const n = DATA.filter(d => (k === "all" || d.group === k) && (state.pending || d.cp != null)).length;
+    return `<button class="chip" data-g="${k}" aria-pressed="${state.group === k}">${label}<span class="n">${n}</span></button>`;
+  }).join("");
+}
+$("#groups").addEventListener("click", e => {
+  const b = e.target.closest("[data-g]"); if (!b) return;
+  state.group = b.dataset.g; render();
+});
+$("#swatches").innerHTML = COLOURS.map(([n, c]) =>
+  `<button class="sw" title="${n} ${c}" data-c="${c}" style="background:${c}" aria-pressed="${c === state.colour}"></button>`).join("");
+$("#swatches").addEventListener("click", e => {
+  const b = e.target.closest("[data-c]"); if (!b) return;
+  state.colour = b.dataset.c;
+  document.documentElement.style.setProperty("--icon", state.colour);
+  document.querySelectorAll(".sw").forEach(s => s.setAttribute("aria-pressed", s.dataset.c === state.colour));
+});
+$("#size").addEventListener("input", e => {
+  state.size = +e.target.value; $("#sizeval").textContent = state.size + "px";
+  document.documentElement.style.setProperty("--size", state.size + "px");
+});
+$("#q").addEventListener("input", e => { state.q = e.target.value.trim().toLowerCase(); render(); });
+$("#pending").addEventListener("change", e => { state.pending = e.target.checked; render(); });
+$("#light").addEventListener("change", e => document.body.classList.toggle("light", e.target.checked));
+$("#mirror").addEventListener("change", e => document.body.classList.toggle("mirror", e.target.checked));
+document.addEventListener("keydown", e => {
+  if (e.key === "/" && document.activeElement.tagName !== "INPUT") { e.preventDefault(); $("#q").focus(); }
+});
+
+function matches(d) {
+  if (!state.pending && d.cp == null) return false;
+  if (state.group !== "all" && d.group !== state.group) return false;
+  if (!state.q) return true;
+  return [d.id, d.name, ...(d.aliases || []), d.equipment, ...(d.muscles || [])]
+    .some(s => s && s.toLowerCase().includes(state.q));
+}
+
+function render() {
+  groupsUI();
+  const shown = DATA.filter(matches);
+  const sections = GROUPS.slice(1).map(([k, label]) => [label, shown.filter(d => d.group === k)])
+    .concat([["Other", shown.filter(d => !GROUPS.some(g => g[0] === d.group))]])
+    .filter(([, rows]) => rows.length);
+  $("#list").innerHTML = sections.length ? sections.map(([label, rows]) => `
+    <div class="group-h"><h2>${label}</h2><small>${rows.filter(r => r.cp != null).length} drawn</small></div>
+    <div class="grid">${rows.map(card).join("")}</div>`).join("")
+    : `<div class="empty">Nothing matches “${esc(state.q)}”.${state.pending ? "" : " Tick “show not yet drawn” to search the whole list."}</div>`;
+}
+function card(d) {
+  const icon = d.cp != null ? `<i class="sx sx-${d.id}"></i>` : `<div class="ph"></div>`;
+  return `<button class="card ${d.cp == null ? "pending" : ""}" data-id="${d.id}" aria-selected="${d.id === state.sel}" title="${esc(d.name)}">${icon}<span class="id">${d.id}</span></button>`;
+}
+$("#list").addEventListener("click", e => {
+  const c = e.target.closest(".card"); if (!c) return;
+  state.sel = c.dataset.id;
+  document.querySelectorAll(".card").forEach(x => x.setAttribute("aria-selected", x.dataset.id === state.sel));
+  detail();
+});
+
+function gridSVG() {
+  let lines = "";
+  for (let i = 0; i <= 24; i++) {
+    const w = i % 4 === 0 ? 0.06 : 0.03;
+    lines += `<line x1="${i}" y1="0" x2="${i}" y2="24" stroke-width="${w}"/><line x1="0" y1="${i}" x2="24" y2="${i}" stroke-width="${w}"/>`;
+  }
+  return `<svg viewBox="0 0 24 24" aria-hidden="true"><g stroke="currentColor" opacity=".35">${lines}</g>
+    <rect x="2" y="2" width="20" height="20" fill="none" stroke="#C8F53D" stroke-width="0.06" stroke-dasharray=".3 .3" opacity=".8"/></svg>`;
+}
+function detail() {
+  const d = byId[state.sel];
+  if (!d) { $("#detail").innerHTML = `<div class="sub">Pick a glyph.</div>`; return; }
+  const has = d.cp != null;
+  const kc = kindColour(d);
+  const rn = `<ExerciseIcon name="${d.id}" size={24} color={kindColour} />`;
+  const html = `<i class="sx sx-${d.id}"></i>`;
+  const css = has ? `.sx-${d.id}::before { content: "\\${d.cp.toString(16)}"; }` : "";
+  $("#detail").innerHTML = `
+    <div class="big" style="color:var(--muted)">${gridSVG()}${has ? `<i class="sx sx-${d.id}"></i>` : ""}</div>
+    <div class="title"><h2>${esc(d.name)}</h2>
+      <div class="meta mono">${d.id}${has ? ` · U+${hex(d.cp)} · ${d.cp}` : " · not drawn yet"}</div>
+      <div class="tags">${[d.group, d.kind, d.equipment, ...(d.muscles || [])].filter(Boolean).map(t => `<span class="tag">${esc(t)}</span>`).join("")}</div>
+      ${d.aliases && d.aliases.length ? `<div class="meta" style="margin-top:8px">Also: ${d.aliases.map(esc).join(", ")}</div>` : ""}
+    </div>
+    ${has ? `
+    <h3>Legibility</h3>
+    <div class="sizes">${[16, 20, 24, 32, 48, 64].map(s => `<figure><i class="sx sx-${d.id}" style="font-size:${s}px;color:var(--icon)"></i><figcaption>${s}</figcaption></figure>`).join("")}</div>
+    <h3>On graphite and paper</h3>
+    <div class="palette">
+      ${["#F2F1EC", "#C8F53D", kc, "#E0393E", "#2F6FE0", "#1F9D55"].map(c => `<div style="background:#1C1F24;color:${c}"><i class="sx sx-${d.id}"></i></div>`).join("")}
+      ${["#1C1F24", "#2B3038", "#E0393E", "#2F6FE0", "#1F9D55", "#A77BEA"].map(c => `<div style="background:#F2F1EC;color:${c}"><i class="sx sx-${d.id}"></i></div>`).join("")}
+    </div>
+    <h3>Web</h3>
+    <div class="snip mono">${esc(html)}<button data-copy="${esc(html)}">copy</button></div>
+    <div class="snip mono">${esc(css)}<button data-copy="${esc(css)}">copy</button></div>
+    <h3>React Native</h3>
+    <div class="snip mono">${esc(rn)}<button data-copy="${esc(rn)}">copy</button></div>
+    <h3>Code point</h3>
+    <dl class="kv mono"><dt>hex</dt><dd>U+${hex(d.cp)}</dd><dt>decimal</dt><dd>${d.cp}</dd><dt>char</dt><dd>\\u${hex(d.cp)}</dd></dl>`
+    : `<p class="sub">This id is in the glyph list but is not drawn yet. It will get the next free code point when it is.</p>`}`;
+  const big = $("#detail .big");
+  if (big) $("#detail").style.setProperty("--bigpx", big.clientWidth + "px");
+}
+$("#detail").addEventListener("click", e => {
+  const b = e.target.closest("[data-copy]"); if (!b) return;
+  navigator.clipboard.writeText(b.dataset.copy).then(() => toast("Copied"));
+});
+new ResizeObserver(() => { const big = $("#detail .big"); if (big) $("#detail").style.setProperty("--bigpx", big.clientWidth + "px"); }).observe($("#detail"));
+function toast(t) { const el = $("#toast"); el.textContent = t; el.classList.add("on"); setTimeout(() => el.classList.remove("on"), 1200); }
+
+// ---- lookup: the order the app will use ----------------------------------
+const norm = s => s.toLowerCase().replace(/[’']/g, "").replace(/[^a-z0-9]+/g, " ").trim();
+const catalog = DATA.filter(d => !["common", "fallback"].includes(d.group));
+function lookup(name, category) {
+  const n = norm(name), slug = n.replace(/ /g, "-");
+  const steps = [];
+  const cat = catalog.find(d => d.id === slug || norm(d.name) === n || (d.aliases || []).some(a => norm(a) === n));
+  steps.push({ label: "catalog id", id: cat && cat.id });
+  const words = Object.values(COMMON).flat().sort((a, b) => b.length - a.length);
+  const w = words.find(id => (" " + n + " ").includes(" " + id.replace(/-/g, " ") + " "));
+  steps.push({ label: "common-activity word", id: w });
+  const fb = "category-" + (["strength","cardio","yoga","mobility","sport","dance"].includes(category) ? category : "other");
+  steps.push({ label: "category fallback", id: fb });
+  steps.push({ label: "custom exercise", id: "custom-exercise" });
+  const hit = steps.find(s => s.id && byId[s.id] && byId[s.id].cp != null);
+  return { steps, hit };
+}
+function renderLookup() {
+  const { steps, hit } = lookup($("#lq").value, $("#lc").value);
+  $("#steps").innerHTML = steps.map((s, i) => {
+    const ok = s.id && byId[s.id] && byId[s.id].cp != null;
+    const why = !s.id ? "no match" : ok ? `<code>${s.id}</code>` : `<code>${s.id}</code> (not drawn yet)`;
+    return `<li class="${s === hit ? "hit" : ""}"><span class="dot"></span>${i + 1}. ${s.label}: ${why}
+      ${s === hit ? `<i class="sx sx-${s.id}"></i>` : ""}</li>`;
+  }).join("") + (hit ? "" : `<li>No glyph drawn for any step yet: the app would fall back to its current stock icon.</li>`);
+}
+$("#lq").addEventListener("input", renderLookup);
+$("#lc").addEventListener("change", renderLookup);
+
+render(); detail(); renderLookup();
+</script>
+</body>
+</html>

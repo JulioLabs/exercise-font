@@ -24,7 +24,7 @@ class _Round:
         self.pen = pen
 
     def _r(self, pts):
-        return [(round(x, 2), round(y, 2)) for x, y in pts]
+        return [None if p is None else (round(p[0], 2), round(p[1], 2)) for p in pts]
 
     def moveTo(self, p): self.pen.moveTo(*self._r([p]))
     def lineTo(self, p): self.pen.lineTo(*self._r([p]))

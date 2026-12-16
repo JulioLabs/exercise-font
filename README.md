@@ -15,10 +15,32 @@ anything else that can load a TTF or WOFF2.
   (Private Use Area, from U+E000).
 - **Free to use.** The font is under the SIL Open Font License 1.1 and the code under MIT.
 
-> **Status: v0.1.0, first batch of 12 glyphs.** About 210 more are planned:
-> the full strength, yoga, cardio, mobility, sport and dance catalog, common
-> activities (padel, boxing, tango…) and fallbacks. New icons will get new
-> code points, and existing ones won't change.
+> **Status: 20 glyphs**: the first 12 exercises plus 8 fallback icons. About
+> 200 more are planned: the full strength, yoga, cardio, mobility, sport and
+> dance catalog, and common activities (padel, boxing, tango…). New icons will
+> get new code points, and existing ones won't change.
+
+## Try the demo
+
+The [`demo/`](demo) folder has two pages. Open them straight from disk after
+cloning; they load the real `dist/sayso-exercises.css`:
+
+- **[`demo/index.html`](demo/index.html)**: how to use the font. It shows a
+  workout screen with icons in activity colours, icons inside a sentence, dark
+  ink on paper, the fallback order in action, and copyable web, React Native
+  and lookup snippets.
+- **[`demo/explorer.html`](demo/explorer.html)**: every icon in one place. You can
+  search by name or alias, filter by category, change size and colour, switch
+  to a light background, mirror icons, see a 24-grid close-up, copy snippets,
+  and try the lookup order on any exercise name.
+
+```sh
+git clone https://github.com/JulioLabs/exercise-font.git
+open exercise-font/demo/index.html        # macOS; xdg-open on Linux, start on Windows
+```
+
+Self-contained copies (with the font embedded) are in every release zip as
+`sample.html` and `explorer.html`.
 
 ## Download
 
@@ -67,11 +89,14 @@ in the same folder (the CSS loads the fonts by relative path):
 
 <i class="sx sx-running"></i>
 <i class="sx sx-warrior-2 sx-flip"></i>   <!-- mirrored -->
+<p>Then a <i class="sx sx-text sx-running"></i> 5 km run.</p>   <!-- inside text -->
 <i class="sx sx-plank" style="color:#E0393E; font-size:32px"></i>
 ```
 
 - The icon takes `color` and `font-size` from its context, like text.
 - `.sx-flip` mirrors an icon horizontally, for example for the other side of a yoga pose.
+- `.sx-text` sizes an icon to match capital letters and centres it on the line
+  when it sits inside a sentence.
 - Icons are decorative. Put the exercise name next to them, and add
   `aria-hidden="true"` if your markup needs it.
 
@@ -135,6 +160,8 @@ each icon is.
 
 ## Icons
 
+**Exercises**
+
 | Icon | Name | Code point |
 |---|---|---|
 | back squat | `back-squat` | `U+E000` |
@@ -149,6 +176,19 @@ each icon is.
 | running | `running` | `U+E009` |
 | swimming | `swimming` | `U+E00A` |
 | warrior II | `warrior-2` | `U+E00B` |
+
+**Fallbacks**: for exercises without their own icon (see the lookup order above)
+
+| Use for | Name | Code point |
+|---|---|---|
+| generic cardio | `category-cardio` | `U+E00C` |
+| generic dance | `category-dance` | `U+E00D` |
+| stretching / mobility | `category-mobility` | `U+E00E` |
+| anything else | `category-other` | `U+E00F` |
+| generic sport | `category-sport` | `U+E010` |
+| generic lift | `category-strength` | `U+E011` |
+| generic yoga | `category-yoga` | `U+E012` |
+| your own exercise | `custom-exercise` | `U+E013` |
 
 Check legibility at small sizes in [`contact-sheet-16.png`](contact-sheet-16.png) (24 and 16 px).
 
@@ -189,11 +229,12 @@ its entry stays, so the number is never given to a different icon.
 ### Repository layout
 
 ```
-build/            drawing kit, glyphs, build scripts, page templates, pinned requirements
+build/            drawing kit, glyphs, build scripts, page templates (generate dist/ and demo/ pages), pinned requirements
 src/              stroke sources (editable SVG, 24 × 24, 2-unit round strokes)
 svg/              outlined glyphs (one filled path each, no strokes, no transforms)
 codepoints.json   permanent code points: the source of truth
-dist/             the built font, CSS, JSON maps, explorer.html, sample.html
+dist/             the built font, CSS, JSON maps, self-contained explorer.html and sample.html
+demo/             usage demo (index.html) and icon explorer, using dist/sayso-exercises.css
 data/             exercise catalog used for names, aliases and categories
 DESIGN.md         the construction rules
 ```
