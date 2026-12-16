@@ -27,7 +27,7 @@ CODEPOINTS = ROOT / "codepoints.json"
 
 FAMILY = "SaysoExercises"
 FILE = "sayso-exercises"
-VERSION = "0.3.0"
+VERSION = "0.3.1"
 UPM = 1024
 ASCENT, DESCENT = 960, -64          # the 24-unit box spans ascent..descent
 SCALE = UPM / 24

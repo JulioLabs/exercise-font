@@ -68,19 +68,20 @@ def seat_line(x0, x1, y):
 
 @glyph("incline-bench-press")
 def incline_bench_press():
-    # leaning back on the incline, arms pressing at right angles to the torso
-    els, j = inclined(arms=None)
+    # leaning back on the incline, bar pressed straight up above the shoulders
+    els, j = inclined(arms=None, angle=140)
     s = j["shoulder"]
-    a, h = _arm(s, step(s, 148 - 84, 6.2), -1)
-    return els + a + barbell(h, half=4.2, plate_h=3.6)
+    a, h = _arm(s, (s[0] + 3.0, s[1] - 5.6), -1)
+    return els + a + barbell(h, half=2.8, plate_h=2.8)
 
 
 @glyph("decline-bench-press")
 def decline_bench_press():
+    # head down on the decline, bar pressed straight up above the shoulders
     els, j = declined(arms=None)
     s = j["shoulder"]
-    a, h = _arm(s, step(s, 198 - 92, 6.2), -1)
-    return els + a + barbell(h, half=4.8, plate_h=3.6)
+    a, h = _arm(s, (s[0] + 2.6, s[1] - 5.8), -1)
+    return els + a + barbell(h, half=2.8, plate_h=2.8)
 
 
 @glyph("dumbbell-bench-press")
@@ -174,10 +175,10 @@ def dumbbell_shoulder_press():
 
 @glyph("arnold-press")
 def arnold_press():
-    # one arm pressed overhead, the other turning out at shoulder height
-    f, j = front(arms=((104, 94), (-10, 92)))
+    # one arm pressed overhead, the other at the start, turning out (front view)
+    f, j = front(arms=((124, 110), (-40, 90)))
     a, b = j["hands"]
-    return f + dumbbell(a, half=1.5, bell=1.6) + dumbbell(b, angle=90, half=1.3, bell=1.5)
+    return f + dumbbell(a, half=1.5, bell=1.5) + dumbbell(b, angle=90, half=1.3, bell=1.4)
 
 
 @glyph("lateral-raise")
@@ -353,11 +354,13 @@ def back_extension():
 
 @glyph("good-morning")
 def good_morning():
-    # bar on the back, legs almost straight, chest bowed forward to level
-    hip = (7.4, STAND + 0.4)
-    f, j = figure(hip, torso=10, head=-28, arms=None, legs=(("to", (8.4, FLOOR), 1),))
+    # bar across the upper back, knees soft, chest bowed forward to level
+    hip = (7.0, STAND + 0.4)
+    f, j = figure(hip, torso=8, head=-40, arms=None, legs=(("to", (8.6, FLOOR), 1),))
     s = j["shoulder"]
-    return f + barbell((s[0] - 1.8, s[1] - 2.8), half=3.6, plate_h=3.2)
+    c = (s[0] - 1.6, s[1] - 2.6)
+    a, _ = _arm(s, (c[0] - 0.6, c[1]), 1)
+    return f + a + barbell(c, half=3.4, plate_h=3.0)
 
 
 @glyph("barbell-curl")
@@ -370,16 +373,16 @@ def barbell_curl():
 
 @glyph("dumbbell-curl")
 def dumbbell_curl():
-    # side view: elbow at the side, forearm curled up, dumbbell held level
+    # side view: elbow at the side, forearm curled up, dumbbell held level (palm up)
     f, j = standing(arms=((-94, 52),), x=10.0)
-    return f + dumbbell(j["hands"][0], angle=0, half=1.6, bell=1.6)
+    return f + dumbbell(j["hands"][0], angle=0, half=1.9, bell=1.9)
 
 
 @glyph("hammer-curl")
 def hammer_curl():
-    # side view: forearm up, dumbbell held upright (neutral grip)
+    # one arm, neutral grip: the dumbbell stands upright in the curled hand
     f, j = standing(arms=((-92, 58),), x=10.0)
-    return f + dumbbell(j["hands"][0], angle=90, half=1.6, bell=1.6)
+    return f + dumbbell(j["hands"][0], angle=90, half=1.9, bell=1.9)
 
 
 @glyph("preacher-curl")
@@ -458,17 +461,22 @@ def _squat_side(torso, arms, head=None):
 
 @glyph("front-squat")
 def front_squat():
-    # side view, deep: torso upright, elbows up in front, bar racked across the front
-    # of the shoulders (seen end-on as a plate so it doesn't cut through the body)
-    f, j = _squat_side(82, arms=((4, 176),), head=98)
+    # side view, deep: torso upright, elbows high, the bar racked in front of the shoulders
+    f, j = _squat_side(88, arms=None, head=96)
     s = j["shoulder"]
-    return f + plate_side((s[0] + 4.4, s[1]))
+    a, _ = _arm(s, (s[0] + 2.0, s[1] + 0.2), 1)
+    return f + a + barbell((s[0] + 4.4, s[1] + 0.2), half=2.8, plate_h=3.0)
 
 
 @glyph("goblet-squat")
 def goblet_squat():
-    f, j = _squat_side(72, arms=((-30, 100),), head=80)
-    return f + dumbbell(j["hands"][0], angle=90, half=1.8, bell=1.8)
+    # front view, deep: knees wide, one dumbbell held upright at the chest by both hands
+    hip = (12.0, FLOOR - SHIN - 0.6)
+    s = (12.0, hip[1] - TORSO)
+    c = (12.0, s[1] + 2.0)
+    f, j = figure(hip, front=True, arms=(("to", (c[0] - 1.6, c[1]), 1), ("to", (c[0] + 1.6, c[1]), -1)),
+                  legs=(("to", (8.4, FLOOR), -1), ("to", (15.6, FLOOR), 1)))
+    return f + dumbbell(c, angle=90, half=1.9, bell=2.0)
 
 
 @glyph("bodyweight-squat")
@@ -479,12 +487,16 @@ def bodyweight_squat():
 
 @glyph("hack-squat")
 def hack_squat():
-    # back against the sled at a steep angle, knees bent, shoulder pads above
-    rail0, rail1 = (4.2, FLOOR), (10.6, 3.4)
-    foot = (14.6, FLOOR - 1.4)
-    hip = (8.4, 15.6)
-    f, j = figure(hip, torso=104, head=96, arms=((-60, 40),), legs=(("to", foot, 1),))
-    return [("line", [rail0, rail1])] + f + [("line", [(foot[0] - 2.6, foot[1] + 1.2), (foot[0] + 2.4, foot[1] - 0.6)])]
+    # back flat against the sled, which runs on a steep rail, feet forward on the plate
+    angle = 116
+    hip = (9.4, 15.0)
+    foot = (15.0, FLOOR - 1.2)
+    f, j = figure(hip, torso=angle, head=angle - 10, arms=((-40, 40),), legs=(("to", foot, 1),))
+    s = j["shoulder"]
+    back0 = step(hip, angle + 90, 2.0)
+    rail = [("line", [step(back0, angle + 180, 3.4), step(step(s, angle + 90, 2.0), angle, 3.0)])]
+    plate = [("line", [(foot[0] - 1.6, foot[1] + 1.4), (foot[0] + 1.4, foot[1] - 1.4)])]
+    return rail + f + plate
 
 
 @glyph("leg-press")
@@ -634,12 +646,12 @@ def turkish_get_up():
 
 @glyph("clean")
 def clean():
-    # catch: quarter squat, elbows up in front, bar racked on the shoulders
-    foot = (13.6, FLOOR)
-    hip = (9.2, 14.8)
-    f, j = figure(hip, torso=78, head=96, arms=((4, 176),), legs=(("to", foot, 1),))
-    s = j["shoulder"]
-    return f + plate_side((s[0] + 4.4, s[1]))
+    # the second pull: up on the toes, hips through, bar rising at the hips
+    hip = (10.0, STAND - 0.8)
+    f, j = figure(hip, torso=96, head=92, arms=((-80, -80),),
+                  legs=((-96, -90),))
+    h = j["hands"][0]
+    return f + barbell(h, half=4.6, plate_h=3.6) + chevron((17.6, 9.6), 90, 2.0) + chevron((17.6, 6.2), 90, 2.0)
 
 
 @glyph("clean-and-jerk")
@@ -760,14 +772,14 @@ def ab_wheel_rollout():
     return mat() + f + [("ring", (18.6, FLOOR - 3.0), 1.5)]
 
 
-@glyph("cable_crunch".replace("_", "-"))
+@glyph("cable-crunch")
 def cable_crunch():
-    # kneeling, curling forward and down, rope held at the head from a high pulley
-    knee = (7.4, FLOOR - 2.0)
+    # kneeling under a high pulley, rope held at the head, spine curling down
+    knee = (6.6, FLOOR - 2.0)
     hip = step(knee, 90, THIGH)
-    f, j = figure(hip, torso=18, head=-40, arms=(("to", (14.0, 12.6), 1),), legs=((-90, 180),))
+    f, j = figure(hip, torso=40, bend=-10, head=-60, arms=(("to", (12.6, 14.2), 1),), legs=((-90, 180),))
     h = j["hands"][0]
-    pulley = (17.6, 3.4)
+    pulley = (15.0, 3.0)
     return mat() + f + [("line", [h, pulley]), ("dot", pulley, 1.5)]
 
 

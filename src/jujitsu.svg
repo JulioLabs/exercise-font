@@ -1,13 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24">
 <g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-<path d="M11.464 14.8L15.274 12.6"/>
-<circle cx="17.526" cy="13.9" r="1.8" fill="currentColor" stroke="none"/>
-<path d="M15.274 12.6L16.974 9.656L15.324 6.798"/>
-<path d="M11.464 14.8L13.234 17.703L14.064 21"/>
-<path d="M11.464 14.8L9.983 17.861L8.502 20.921"/>
-<path d="M11.064 5L15.439 5.46"/>
-<circle cx="18.025" cy="5.732" r="1.8" fill="currentColor" stroke="none"/>
-<path d="M15.439 5.46L14.277 8.655L14.85 11.905"/>
-<path d="M11.064 5L7.779 4.12L5.175 1.935"/>
+<path d="M15.482 14.2L15.942 9.824"/>
+<circle cx="18.194" cy="8.524" r="1.8" fill="currentColor" stroke="none"/>
+<path d="M15.942 9.824L13.757 7.22L15.407 4.362"/>
+<path d="M15.942 9.824L18.128 7.22L16.478 4.362"/>
+<path d="M15.482 14.2L14.436 17.435L13.389 20.67"/>
+<path d="M15.482 14.2L16.777 17.344L18.071 20.488"/>
+<path d="M11.342 7.824L15.732 8.131"/>
+<circle cx="17.983" cy="9.431" r="1.8" fill="currentColor" stroke="none"/>
+<path d="M15.732 8.131L15.141 11.479L14.568 14.729"/>
+<path d="M11.342 7.824L7.951 7.587L5.006 5.887"/>
 </g>
 </svg>

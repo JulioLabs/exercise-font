@@ -198,10 +198,8 @@ def jump_rope():
 
 @glyph("hiit")
 def hiit():
-    # explosive tuck jump and the interval clock
-    hip = (8.4, 11.6)
-    f, j = figure(hip, front=True, arms=((150, 120), (30, 60)),
-                  legs=((-60, -120), (-120, -60)))
+    # all-out effort against the interval clock
+    f, j = run_pose(hip=(8.0, 12.0), torso=70, head=64)
     return f + stopwatch((18.0, 15.6), 2.8)
 
 
@@ -209,12 +207,15 @@ def hiit():
 
 @glyph("stretching")
 def stretching():
-    # calf stretch against a wall: hands on the wall, back leg long, heel down
-    wall = [("line", [(19.4, 3.0), (19.4, FLOOR)])]
-    hip = (10.4, STAND + 0.8)
-    f, j = figure(hip, torso=58, head=50, arms=(("to", (19.0, 8.6), -1),),
-                  legs=(("to", (14.0, FLOOR), 1), ("to", (4.2, FLOOR), -1)))
-    return wall + f
+    # standing quad stretch: heel drawn up behind, the hand holding the foot, the other arm forward
+    hip = (11.2, STAND)
+    knee_dir, shin_dir = -110, 120
+    knee = step(hip, knee_dir, THIGH)
+    foot = step(knee, shin_dir, SHIN)
+    f, j = figure(hip, torso=90, head=84, arms=((30, 30), ("to", (foot[0] + 0.2, foot[1] - 0.2), -1)),
+                  legs=((-90, -90), (knee_dir, shin_dir)))
+    return f
+
 
 @glyph("foam-rolling")
 def foam_rolling():
@@ -541,11 +542,13 @@ def bjj():
 
 @glyph("jujitsu")
 def jujitsu():
-    # hip throw: the thrower bent forward, the partner going over, head first
-    thrower, j = figure((8.0, STAND + 0.6), torso=30, head=-30, arms=((60, 120),),
-                        legs=(("to", (10.6, FLOOR), 1), ("to", (5.0, FLOOR), -1)))
-    over, _ = figure((7.6, 5.0), torso=-6, head=-6, arms=((-110, -80),),
-                     legs=((165, 140),))
+    # a shoulder throw: the partner lifted and laid across the thrower's shoulders
+    hip = (11.6, STAND)
+    thrower, j = figure(hip, torso=84, head=30, arms=((130, 60), (50, 120)),
+                        legs=(("to", (9.4, FLOOR), 1), ("to", (14.4, FLOOR), -1)))
+    s = j["shoulder"]
+    over, _ = figure((s[0] - 4.6, s[1] - 2.0), torso=-4, head=-30, arms=((-100, -100),),
+                     legs=((176, 150),))
     return thrower + over
 
 
@@ -572,11 +575,11 @@ def kung_fu():
 
 @glyph("capoeira")
 def capoeira():
-    # au: a slow cartwheel, hands on the floor, legs split wide above
-    hip = (12.0, 9.0)
-    f, j = figure(hip, front=True, torso=-90, head=-90, arms=((-128, -112), (-52, -68)),
-                  legs=((140, 150), (40, 30)))
-    return f + [("line", [(5.0, FLOOR), (19.0, FLOOR)])]
+    # meia lua: both hands down on the floor, one leg sweeping high in a half moon
+    hip = (11.0, 11.0)
+    f, j = figure(hip, torso=-130, head=-120, arms=(("to", (6.0, FLOOR), 1),),
+                  legs=(("to", (13.4, FLOOR), -1), (60, 74)))
+    return f + [("line", [(4.0, FLOOR), (16.0, FLOOR)]), ("arc", hip, 8.4, 20, 50)]
 
 
 @glyph("krav-maga")

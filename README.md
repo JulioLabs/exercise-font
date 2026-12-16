@@ -103,12 +103,12 @@ change size and colour, mirror icons, and copy ready-made snippets.
 
 ```html
 <link rel="stylesheet"
-      href="https://cdn.jsdelivr.net/gh/JulioLabs/exercise-font@v0.3.0/dist/sayso-exercises.css">
+      href="https://cdn.jsdelivr.net/gh/JulioLabs/exercise-font@v0.3.1/dist/sayso-exercises.css">
 
 <i class="sx sx-bench-press"></i> Bench press
 ```
 
-Pin the version tag (`@v0.3.0`) so an update never changes your page by surprise.
+Pin the version tag (`@v0.3.1`) so an update never changes your page by surprise.
 
 ### Self-hosted
 

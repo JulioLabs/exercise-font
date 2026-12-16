@@ -221,10 +221,9 @@ def childs_pose():
 
 @glyph("cat-cow")
 def cat_cow():
-    # table top on hands and knees, back rounded up (cat), head dropped
-    hip = (7.4, ON - THIGH)
-    f, j = figure(hip, torso=48, bend=-4, head=-70, arms=(("to", (13.8, ON), 1),),
-                  legs=((-90, 180),))
+    # all fours: hands under the shoulders, knees under the hips, spine rounded up
+    hip = (6.0, ON - THIGH)
+    f, j = figure(hip, torso=64, bend=4, head=-64, arms=(("to", (10.0, ON), 1),), legs=((-90, 180),))
     return mat() + f
 
 
@@ -391,11 +390,15 @@ def forward_fold():
 
 @glyph("wide-legged-forward-fold")
 def wide_legged_forward_fold():
-    # feet wide apart, torso folded low between them, hands down on the mat
-    hip = (11.0, ON - 5.9)
-    f, j = figure(hip, torso=-30, head=-70, arms=(("to", (16.4, ON), 1),),
-                  legs=(("to", (7.6, ON), 1), ("to", (14.4, ON), -1)))
-    return mat() + f
+    # front view: legs wide and straight, torso folded down, head hanging between the feet
+    hip = (12.0, 11.6)
+    chest = (12.0, hip[1] + 2.2)
+    head = (12.0, hip[1] + 4.8)
+    return mat() + [
+        ("line", [(5.4, ON), hip, (18.6, ON)]),
+        ("line", [hip, chest]), ("dot", head, 1.8),
+        ("line", [(9.2, ON), (10.0, chest[1] + 1.4), chest, (14.0, chest[1] + 1.4), (14.8, ON)]),
+    ]
 
 
 @glyph("side-crow")
@@ -663,7 +666,10 @@ def bhramari():
 
 @glyph("pigeon-pose")
 def pigeon_pose():
-    # front shin folded under, back leg long behind on the mat, chest tall
-    hip = (11.4, ON - 1.0)
-    f, j = figure(hip, torso=86, head=84, arms=((-80, -90),), legs=((-20, -170), (184, 180)))
+    # front knee folded forward, back leg long behind along the mat, chest lifted
+    hip = (10.4, ON - 1.6)
+    f, j = figure(hip, torso=96, head=100, arms=(("to", (13.4, ON), 1),),
+                  legs=((-20, 200), (186, 180)))
     return mat() + f
+
+

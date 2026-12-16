@@ -1,15 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24">
 <g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-<path d="M8.897 11.6L8.897 7.2"/>
-<circle cx="8.897" cy="4.6" r="1.8" fill="currentColor" stroke="none"/>
-<path d="M7.297 7.2L10.497 7.2"/>
-<path d="M7.297 7.2L4.353 5.5L2.703 2.642"/>
-<path d="M10.497 7.2L13.442 5.5L15.092 2.642"/>
-<path d="M8.897 11.6L10.597 14.544L8.897 17.489"/>
-<path d="M8.897 11.6L7.197 14.544L8.897 17.489"/>
-<circle cx="18.497" cy="15.6" r="2.8"/>
-<path d="M18.497 11.8L18.497 11.2"/>
-<path d="M17.297 11L19.697 11"/>
-<path d="M18.497 15.6L19.097 14.561"/>
+<path d="M8.144 12L9.648 7.865"/>
+<circle cx="10.788" cy="5.528" r="1.8" fill="currentColor" stroke="none"/>
+<path d="M9.648 7.865L11.599 10.65L14.589 9.256"/>
+<path d="M9.648 7.865L7.698 10.65L7.411 13.938"/>
+<path d="M8.144 12L11.225 13.437L10.345 16.721"/>
+<path d="M8.144 12L6.444 14.944L3.056 15.241"/>
+<circle cx="18.144" cy="15.6" r="2.8"/>
+<path d="M18.144 11.8L18.144 11.2"/>
+<path d="M16.944 11L19.344 11"/>
+<path d="M18.144 15.6L18.744 14.561"/>
 </g>
 </svg>
