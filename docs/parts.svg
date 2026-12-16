@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 528" font-family="system-ui, sans-serif" font-size="14" fill="#8A8D93">
+<rect width="100%" height="100%" fill="#1C1F24"/>
+<text x="30" y="44" fill="#F2F1EC" font-size="22" font-weight="800">PARTS KIT · 24 grid, 2 stroke, round caps</text>
+<g transform="translate(30 70)"><rect width="144" height="144" rx="10" fill="#23272E"/><g transform="scale(6)" color="#F2F1EC"><rect x="2" y="2" width="20" height="20" fill="none" stroke="#C8F53D" stroke-width="0.08" stroke-dasharray=".4 .4"/><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M12 14.2L12 9.8"/>
+<circle cx="12" cy="7.2" r="1.8" fill="currentColor" stroke="none"/>
+<path d="M12 9.8L12 13.2L12 16.5"/>
+<path d="M12 9.8L12 13.2L12 16.5"/>
+<path d="M12 14.2L12 17.6L12 21"/>
+<path d="M12 14.2L12 17.6L12 21"/>
+</g>
+</g><text x="72" y="164" text-anchor="middle">figure, side</text></g>
+<g transform="translate(240 70)"><rect width="144" height="144" rx="10" fill="#23272E"/><g transform="scale(6)" color="#F2F1EC"><rect x="2" y="2" width="20" height="20" fill="none" stroke="#C8F53D" stroke-width="0.08" stroke-dasharray=".4 .4"/><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M12 14.2L12 9.8"/>
+<circle cx="12" cy="7.2" r="1.8" fill="currentColor" stroke="none"/>
+<path d="M10.4 9.8L13.6 9.8"/>
+<path d="M10.4 9.8L8.7 12.744L8.127 15.994"/>
+<path d="M13.6 9.8L15.3 12.744L15.873 15.994"/>
+<path d="M12 14.2L11.41 17.548L11.41 20.948"/>
+<path d="M12 14.2L12.59 17.548L12.59 20.948"/>
+</g>
+</g><text x="72" y="164" text-anchor="middle">figure, front</text></g>
+<g transform="translate(450 70)"><rect width="144" height="144" rx="10" fill="#23272E"/><g transform="scale(6)" color="#F2F1EC"><rect x="2" y="2" width="20" height="20" fill="none" stroke="#C8F53D" stroke-width="0.08" stroke-dasharray=".4 .4"/><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M6.4 12L17.6 12"/>
+<path d="M7.4 10L7.4 14"/>
+<path d="M16.6 10L16.6 14"/>
+</g>
+</g><text x="72" y="164" text-anchor="middle">barbell</text></g>
+<g transform="translate(660 70)"><rect width="144" height="144" rx="10" fill="#23272E"/><g transform="scale(6)" color="#F2F1EC"><rect x="2" y="2" width="20" height="20" fill="none" stroke="#C8F53D" stroke-width="0.08" stroke-dasharray=".4 .4"/><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M13.6 12L10.4 12"/>
+<path d="M13.6 10.2L13.6 13.8"/>
+<path d="M10.4 10.2L10.4 13.8"/>
+</g>
+</g><text x="72" y="164" text-anchor="middle">dumbbell</text></g>
+<g transform="translate(870 70)"><rect width="144" height="144" rx="10" fill="#23272E"/><g transform="scale(6)" color="#F2F1EC"><rect x="2" y="2" width="20" height="20" fill="none" stroke="#C8F53D" stroke-width="0.08" stroke-dasharray=".4 .4"/><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M14.4 11.4A2.4 2.4 0 0 0 9.6 11.4"/>
+<circle cx="12" cy="13.4" r="2.7" fill="currentColor" stroke="none"/>
+</g>
+</g><text x="72" y="164" text-anchor="middle">kettlebell</text></g>
+<g transform="translate(30 284)"><rect width="144" height="144" rx="10" fill="#23272E"/><g transform="scale(6)" color="#F2F1EC"><rect x="2" y="2" width="20" height="20" fill="none" stroke="#C8F53D" stroke-width="0.08" stroke-dasharray=".4 .4"/><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="12" cy="4" r="1.5" fill="currentColor" stroke="none"/>
+<path d="M12 4L12 17"/>
+<path d="M10 17L14 17"/>
+</g>
+</g><text x="72" y="164" text-anchor="middle">cable</text></g>
+<g transform="translate(240 284)"><rect width="144" height="144" rx="10" fill="#23272E"/><g transform="scale(6)" color="#F2F1EC"><rect x="2" y="2" width="20" height="20" fill="none" stroke="#C8F53D" stroke-width="0.08" stroke-dasharray=".4 .4"/><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M5 21L5 4L17 4"/>
+</g>
+</g><text x="72" y="164" text-anchor="middle">machine</text></g>
+<g transform="translate(450 284)"><rect width="144" height="144" rx="10" fill="#23272E"/><g transform="scale(6)" color="#F2F1EC"><rect x="2" y="2" width="20" height="20" fill="none" stroke="#C8F53D" stroke-width="0.08" stroke-dasharray=".4 .4"/><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M4 15L20 15"/>
+<path d="M5.5 15L5.5 21"/>
+<path d="M18.5 15L18.5 21"/>
+</g>
+</g><text x="72" y="164" text-anchor="middle">bench</text></g>
+<g transform="translate(660 284)"><rect width="144" height="144" rx="10" fill="#23272E"/><g transform="scale(6)" color="#F2F1EC"><rect x="2" y="2" width="20" height="20" fill="none" stroke="#C8F53D" stroke-width="0.08" stroke-dasharray=".4 .4"/><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M3 21L21 21"/>
+</g>
+</g><text x="72" y="164" text-anchor="middle">mat / floor</text></g>
+<text x="1070" y="44" text-anchor="end">head Ø3.6 · neck 2.6 · torso 4.4 · arm 3.4+3.3 · leg 3.4+3.4 · shoulders ±1.6 (front)</text>
+</svg>

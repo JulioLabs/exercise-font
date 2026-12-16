@@ -1,0 +1,151 @@
+"""Build the font: svg/ + codepoints.json -> dist/.
+
+    python build/build.py
+
+Reads every svg/<id>.svg (one outlined path on a 24-unit viewBox), gives any
+new id the next free code point (never reusing one), then writes the TTF, the
+WOFF2, the CSS, glyphmap.json and codepoints.json. The output is byte-for-byte
+reproducible: delete dist/ and build again to get the same files.
+"""
+import json
+import re
+from pathlib import Path
+
+from fontTools.fontBuilder import FontBuilder
+from fontTools.pens.areaPen import AreaPen
+from fontTools.pens.cu2quPen import Cu2QuPen
+from fontTools.pens.recordingPen import RecordingPen
+from fontTools.pens.reverseContourPen import ReverseContourPen
+from fontTools.pens.transformPen import TransformPen
+from fontTools.pens.ttGlyphPen import TTGlyphPen
+from fontTools.svgLib.path import parse_path
+from fontTools.ttLib import TTFont
+
+ROOT = Path(__file__).resolve().parent.parent
+SVG_DIR, DIST = ROOT / "svg", ROOT / "dist"
+CODEPOINTS = ROOT / "codepoints.json"
+
+FAMILY = "SaysoExercises"
+FILE = "sayso-exercises"
+VERSION = "0.1.0"
+UPM = 1024
+ASCENT, DESCENT = 960, -64          # the 24-unit box spans ascent..descent
+SCALE = UPM / 24
+FIRST = 0xE000
+EPOCH = 1797379200                  # 2026-12-16, fixed so builds are reproducible
+LICENSE = ("This Font Software is licensed under the SIL Open Font License, Version 1.1. "
+           "This license is available with a FAQ at: https://openfontlicense.org")
+
+
+def load_codepoints(ids):
+    cps = {}
+    if CODEPOINTS.exists():
+        cps = {k: int(v, 16) for k, v in json.loads(CODEPOINTS.read_text()).items()}
+    nxt = max([FIRST - 1, *cps.values()]) + 1
+    added = []
+    for gid in ids:
+        if gid not in cps:
+            cps[gid] = nxt
+            added.append(gid)
+            nxt += 1
+    retired = sorted(set(cps) - set(ids))
+    ordered = dict(sorted(cps.items(), key=lambda kv: kv[1]))
+    CODEPOINTS.write_text(json.dumps({k: f"{v:04x}" for k, v in ordered.items()}, indent=2) + "\n")
+    return ordered, added, retired
+
+
+def glyph_from_svg(path: Path):
+    d = re.search(r'\sd="([^"]+)"', path.read_text()).group(1)
+    rec = RecordingPen()
+    parse_path(d, TransformPen(rec, (SCALE, 0, 0, -SCALE, 0, ASCENT)))
+    area = AreaPen()
+    rec.replay(area)
+    ttpen = TTGlyphPen(None)
+    # TrueType wants outer contours clockwise: AreaPen reports those as negative
+    target = ttpen if area.value < 0 else ReverseContourPen(ttpen)
+    rec.replay(Cu2QuPen(target, max_err=1.0, reverse_direction=False))
+    return ttpen.glyph()
+
+
+def build():
+    ids = sorted(p.stem for p in SVG_DIR.glob("*.svg"))
+    cps, added, retired = load_codepoints(ids)
+    live = {k: v for k, v in cps.items() if k in ids}
+    order = [".notdef"] + list(live)
+
+    fb = FontBuilder(UPM, isTTF=True)
+    fb.setupGlyphOrder(order)
+    fb.setupCharacterMap({cp: gid for gid, cp in live.items()})
+    pen = TTGlyphPen(None)
+    glyphs = {".notdef": pen.glyph()}
+    for gid in live:
+        glyphs[gid] = glyph_from_svg(SVG_DIR / f"{gid}.svg")
+    fb.setupGlyf(glyphs)
+    metrics = {}
+    for name, g in glyphs.items():
+        g.recalcBounds(fb.font["glyf"])
+        metrics[name] = (UPM, getattr(g, "xMin", 0))
+    fb.setupHorizontalMetrics(metrics)
+    fb.setupHorizontalHeader(ascent=ASCENT, descent=DESCENT)
+    fb.setupNameTable({
+        "familyName": FAMILY,
+        "styleName": "Regular",
+        "uniqueFontIdentifier": f"{FAMILY}-Regular-{VERSION}",
+        "fullName": FAMILY,
+        "psName": f"{FAMILY}-Regular",
+        "version": f"Version {VERSION}",
+        "copyright": "Copyright 2026 Sayso (saysofitness.com)",
+        "description": "Exercise pictograms for the Sayso workout log.",
+        "licenseDescription": LICENSE,
+        "licenseInfoURL": "https://openfontlicense.org",
+    })
+    fb.setupOS2(sTypoAscender=ASCENT, sTypoDescender=DESCENT, sTypoLineGap=0,
+                usWinAscent=ASCENT, usWinDescent=-DESCENT, achVendID="SAYS",
+                fsType=0, ulCodePageRange1=1)
+    fb.setupPost(keepGlyphNames=True)
+    fb.setupHead(unitsPerEm=UPM, fontRevision=float(VERSION.rsplit(".", 1)[0]),
+                 )
+    font = fb.font
+    from fontTools.misc.timeTools import epoch_diff
+    font["head"].created = EPOCH - epoch_diff
+    font["head"].modified = EPOCH - epoch_diff
+
+    DIST.mkdir(exist_ok=True)
+    ttf = DIST / f"{FILE}.ttf"
+    font.save(ttf, reorderTables=True)
+    # saving recalculates head.modified from the clock: pin it again
+    f2 = TTFont(ttf, recalcTimestamp=False)
+    f2["head"].modified = EPOCH - epoch_diff
+    f2.save(ttf, reorderTables=True)
+    f2.flavor = "woff2"
+    f2.save(DIST / f"{FILE}.woff2", reorderTables=True)
+
+    (DIST / "glyphmap.json").write_text(json.dumps(live, indent=2) + "\n")
+    (DIST / "codepoints.json").write_text(CODEPOINTS.read_text())
+    css = [
+        "/* SaysoExercises icon font. Generated by build/build.py: do not edit. */",
+        "@font-face {",
+        f"  font-family: \"{FAMILY}\";",
+        f"  src: url(\"{FILE}.woff2\") format(\"woff2\"), url(\"{FILE}.ttf\") format(\"truetype\");",
+        "  font-weight: normal; font-style: normal; font-display: block;",
+        "}",
+        ".sx {",
+        f"  font-family: \"{FAMILY}\" !important; font-style: normal; font-weight: normal;",
+        "  font-variant: normal; text-transform: none; line-height: 1; speak: never;",
+        "  display: inline-block; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale;",
+        "}",
+        ".sx-flip { transform: scaleX(-1); }",
+    ]
+    for gid, cp in live.items():
+        css.append(f".sx-{gid}::before {{ content: \"\\{cp:x}\"; }}")
+    (DIST / f"{FILE}.css").write_text("\n".join(css) + "\n")
+
+    import pages
+    pages.write(live)
+    print(f"built {len(live)} glyphs -> dist/  ({len(added)} new code points"
+          + (f"; retired, kept reserved: {', '.join(retired)}" if retired else "") + ")")
+    return live
+
+
+if __name__ == "__main__":
+    build()

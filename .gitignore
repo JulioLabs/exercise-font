@@ -1,0 +1,5 @@
+.venv/
+.zoom.png
+__pycache__/
+.walkthrough/
+release/

@@ -1,0 +1,2991 @@
+[
+  {
+    "id": "bench-press",
+    "name": "Bench Press",
+    "category": "strength",
+    "tracking": "weight_reps",
+    "equipment": "barbell",
+    "primary_muscles": [
+      "chest"
+    ],
+    "secondary_muscles": [
+      "triceps",
+      "shoulders"
+    ],
+    "aliases": [
+      "barbell bench press",
+      "flat bench",
+      "bench"
+    ]
+  },
+  {
+    "id": "incline-bench-press",
+    "name": "Incline Bench Press",
+    "category": "strength",
+    "tracking": "weight_reps",
+    "equipment": "barbell",
+    "primary_muscles": [
+      "chest"
+    ],
+    "secondary_muscles": [
+      "shoulders",
+      "triceps"
+    ],
+    "aliases": [
+      "incline bench",
+      "incline barbell press"
+    ]
+  },
+  {
+    "id": "decline-bench-press",
+    "name": "Decline Bench Press",
+    "category": "strength",
+    "tracking": "weight_reps",
+    "equipment": "barbell",
+    "primary_muscles": [
+      "chest"
+    ],
+    "secondary_muscles": [
+      "triceps"
+    ],
+    "aliases": [
+      "decline bench"
+    ]
+  },
+  {
+    "id": "dumbbell-bench-press",
+    "name": "Dumbbell Bench Press",
+    "category": "strength",
+    "tracking": "weight_reps",
+    "equipment": "dumbbell",
+    "primary_muscles": [
+      "chest"
+    ],
+    "secondary_muscles": [
+      "triceps",
+      "shoulders"
+    ],
+    "aliases": [
+      "db bench",
+      "dumbbell press"
+    ]
+  },
+  {
+    "id": "incline-dumbbell-press",
+    "name": "Incline Dumbbell Press",
+    "category": "strength",
+    "tracking": "weight_reps",
+    "equipment": "dumbbell",
+    "primary_muscles": [
+      "chest"
+    ],
+    "secondary_muscles": [
+      "shoulders",
+      "triceps"
+    ],
+    "aliases": [
+      "incline db press"
+    ]
+  },
+  {
+    "id": "dumbbell-fly",
+    "name": "Dumbbell Fly",
+    "category": "strength",
+    "tracking": "weight_reps",
+    "equipment": "dumbbell",
+    "primary_muscles": [
+      "chest"
+    ],
+    "secondary_muscles": [
+      "shoulders"
+    ],
+    "aliases": [
+      "dumbbell flyes",
+      "chest fly",
+      "flies"
+    ]
+  },
+  {
+    "id": "cable-crossover",
+    "name": "Cable Crossover",
+    "category": "strength",
+    "tracking": "weight_reps",
+    "equipment": "cable",
+    "primary_muscles": [
+      "chest"
+    ],
+    "secondary_muscles": [
+      "shoulders"
+    ],
+    "aliases": [
+      "cable fly",
+      "cable flyes"
+    ]
+  },
+  {
+    "id": "pec-deck",
+    "name": "Pec Deck",
+    "category": "strength",
+    "tracking": "weight_reps",
+    "equipment": "machine",
+    "primary_muscles": [
+      "chest"
+    ],
+    "secondary_muscles": [],
+    "aliases": [
+      "machine fly",
+      "pec fly"
+    ]
+  },
+  {
+    "id": "chest-press-machine",
+    "name": "Machine Chest Press",
+    "category": "strength",
+    "tracking": "weight_reps",
+    "equipment": "machine",
+    "primary_muscles": [
+      "chest"
+    ],
+    "secondary_muscles": [
+      "triceps"
+    ],
+    "aliases": [
+      "chest press"
+    ]
+  },
+  {
+    "id": "push-up",
+    "name": "Push-Up",
+    "category": "strength",
+    "tracking": "reps",
+    "equipment": "bodyweight",
+    "primary_muscles": [
+      "chest"
+    ],
+    "secondary_muscles": [
+      "triceps",
+      "shoulders",
+      "abs"
+    ],
+    "aliases": [
+      "push ups",
+      "pushup",
+      "press up"
+    ]
+  },
+  {
+    "id": "dip",
+    "name": "Dip",
+    "category": "strength",
+    "tracking": "reps",
+    "equipment": "bodyweight",
+    "primary_muscles": [
+      "triceps",
+      "chest"
+    ],
+    "secondary_muscles": [
+      "shoulders"
+    ],
+    "aliases": [
+      "dips",
+      "parallel bar dip",
+      "chest dip"
+    ]
+  },
+  {
+    "id": "overhead-press",
+    "name": "Overhead Press",
+    "category": "strength",
+    "tracking": "weight_reps",
+    "equipment": "barbell",
+    "primary_muscles": [
+      "shoulders"
+    ],
+    "secondary_muscles": [
+      "triceps"
+    ],
+    "aliases": [
+      "ohp",
+      "military press",
+      "shoulder press",
+      "standing press"
+    ]
+  },
+  {
+    "id": "dumbbell-shoulder-press",
+    "name": "Dumbbell Shoulder Press",
+    "category": "strength",
+    "tracking": "weight_reps",
+    "equipment": "dumbbell",
+    "primary_muscles": [
+      "shoulders"
+    ],
+    "secondary_muscles": [
+      "triceps"
+    ],
+    "aliases": [
+      "db shoulder press",
+      "seated dumbbell press"
+    ]
+  },
+  {
+    "id": "arnold-press",
+    "name": "Arnold Press",
+    "category": "strength",
+    "tracking": "weight_reps",
+    "equipment": "dumbbell",
+    "primary_muscles": [
+      "shoulders"
+    ],
+    "secondary_muscles": [
+      "triceps"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "lateral-raise",
+    "name": "Lateral Raise",
+    "category": "strength",
+    "tracking": "weight_reps",
+    "equipment": "dumbbell",
+    "primary_muscles": [
+      "shoulders"
+    ],
+    "secondary_muscles": [],
+    "aliases": [
+      "side raise",
+      "lateral raises",
+      "side laterals"
+    ]
+  },
+  {
+    "id": "front-raise",
+    "name": "Front Raise",
+    "category": "strength",
+    "tracking": "weight_reps",
+    "equipment": "dumbbell",
+    "primary_muscles": [
+      "shoulders"
+    ],
+    "secondary_muscles": [],
+    "aliases": [
+      "front raises"
+    ]
+  },
+  {
+    "id": "rear-delt-fly",
+    "name": "Rear Delt Fly",
+    "category": "strength",
+    "tracking": "weight_reps",
+    "equipment": "dumbbell",
+    "primary_muscles": [
+      "shoulders"
+    ],
+    "secondary_muscles": [
+      "back"
+    ],
+    "aliases": [
+      "reverse fly",
+      "rear delt raise"
+    ]
+  },
+  {
+    "id": "face-pull",
+    "name": "Face Pull",
+    "category": "strength",
+    "tracking": "weight_reps",
+    "equipment": "cable",
+    "primary_muscles": [
+      "shoulders"
+    ],
+    "secondary_muscles": [
+      "back"
+    ],
+    "aliases": [
+      "face pulls"
+    ]
+  },
+  {
+    "id": "upright-row",
+    "name": "Upright Row",
+    "category": "strength",
+    "tracking": "weight_reps",
+    "equipment": "barbell",
+    "primary_muscles": [
+      "shoulders"
+    ],
+    "secondary_muscles": [
+      "traps"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "shrug",
+    "name": "Shrug",
+    "category": "strength",
+    "tracking": "weight_reps",
+    "equipment": "dumbbell",
+    "primary_muscles": [
+      "traps"
+    ],
+    "secondary_muscles": [],
+    "aliases": [
+      "shrugs",
+      "barbell shrug",
+      "dumbbell shrug"
+    ]
+  },
+  {
+    "id": "deadlift",
+    "name": "Deadlift",
+    "category": "strength",
+    "tracking": "weight_reps",
+    "equipment": "barbell",
+    "primary_muscles": [
+      "hamstrings",
+      "glutes",
+      "lower_back"
+    ],
+    "secondary_muscles": [
+      "back",
+      "traps",
+      "forearms"
+    ],
+    "aliases": [
+      "conventional deadlift",
+      "dead lift"
+    ]
+  },
+  {
+    "id": "sumo-deadlift",
+    "name": "Sumo Deadlift",
+    "category": "strength",
+    "tracking": "weight_reps",
+    "equipment": "barbell",
+    "primary_muscles": [
+      "glutes",
+      "quads"
+    ],
+    "secondary_muscles": [
+      "hamstrings",
+      "lower_back"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "romanian-deadlift",
+    "name": "Romanian Deadlift",
+    "category": "strength",
+    "tracking": "weight_reps",
+    "equipment": "barbell",
+    "primary_muscles": [
+      "hamstrings"
+    ],
+    "secondary_muscles": [
+      "glutes",
+      "lower_back"
+    ],
+    "aliases": [
+      "rdl",
+      "stiff leg deadlift"
+    ]
+  },
+  {
+    "id": "trap-bar-deadlift",
+    "name": "Trap Bar Deadlift",
+    "category": "strength",
+    "tracking": "weight_reps",
+    "equipment": "barbell",
+    "primary_muscles": [
+      "quads",
+      "glutes"
+    ],
+    "secondary_muscles": [
+      "hamstrings",
+      "back"
+    ],
+    "aliases": [
+      "hex bar deadlift"
+    ]
+  },
+  {
+    "id": "pull-up",
+    "name": "Pull-Up",
+    "category": "strength",
+    "tracking": "reps",
+    "equipment": "bodyweight",
+    "primary_muscles": [
+      "lats"
+    ],
+    "secondary_muscles": [
+      "biceps",
+      "back"
+    ],
+    "aliases": [
+      "pull ups",
+      "pullup"
+    ]
+  },
+  {
+    "id": "chin-up",
+    "name": "Chin-Up",
+    "category": "strength",
+    "tracking": "reps",
+    "equipment": "bodyweight",
+    "primary_muscles": [
+      "lats",
+      "biceps"
+    ],
+    "secondary_muscles": [
+      "back"
+    ],
+    "aliases": [
+      "chin ups",
+      "chinup"
+    ]
+  },
+  {
+    "id": "lat-pulldown",
+    "name": "Lat Pulldown",
+    "category": "strength",
+    "tracking": "weight_reps",
+    "equipment": "cable",
+    "primary_muscles": [
+      "lats"
+    ],
+    "secondary_muscles": [
+      "biceps"
+    ],
+    "aliases": [
+      "pulldown",
+      "lat pull down"
+    ]
+  },
+  {
+    "id": "barbell-row",
+    "name": "Barbell Row",
+    "category": "strength",
+    "tracking": "weight_reps",
+    "equipment": "barbell",
+    "primary_muscles": [
+      "back",
+      "lats"
+    ],
+    "secondary_muscles": [
+      "biceps"
+    ],
+    "aliases": [
+      "bent over row",
+      "bb row",
+      "pendlay row"
+    ]
+  },
+  {
+    "id": "dumbbell-row",
+    "name": "Dumbbell Row",
+    "category": "strength",
+    "tracking": "weight_reps",
+    "equipment": "dumbbell",
+    "primary_muscles": [
+      "back",
+      "lats"
+    ],
+    "secondary_muscles": [
+      "biceps"
+    ],
+    "aliases": [
+      "one arm row",
+      "db row",
+      "single arm row"
+    ]
+  },
+  {
+    "id": "seated-cable-row",
+    "name": "Seated Cable Row",
+    "category": "strength",
+    "tracking": "weight_reps",
+    "equipment": "cable",
+    "primary_muscles": [
+      "back"
+    ],
+    "secondary_muscles": [
+      "lats",
+      "biceps"
+    ],
+    "aliases": [
+      "cable row",
+      "seated row"
+    ]
+  },
+  {
+    "id": "t-bar-row",
+    "name": "T-Bar Row",
+    "category": "strength",
+    "tracking": "weight_reps",
+    "equipment": "machine",
+    "primary_muscles": [
+      "back"
+    ],
+    "secondary_muscles": [
+      "lats",
+      "biceps"
+    ],
+    "aliases": [
+      "t bar row"
+    ]
+  },
+  {
+    "id": "inverted-row",
+    "name": "Inverted Row",
+    "category": "strength",
+    "tracking": "reps",
+    "equipment": "bodyweight",
+    "primary_muscles": [
+      "back"
+    ],
+    "secondary_muscles": [
+      "biceps"
+    ],
+    "aliases": [
+      "australian pull up",
+      "body row"
+    ]
+  },
+  {
+    "id": "back-extension",
+    "name": "Back Extension",
+    "category": "strength",
+    "tracking": "reps",
+    "equipment": "bodyweight",
+    "primary_muscles": [
+      "lower_back"
+    ],
+    "secondary_muscles": [
+      "glutes",
+      "hamstrings"
+    ],
+    "aliases": [
+      "hyperextension",
+      "back extensions"
+    ]
+  },
+  {
+    "id": "good-morning",
+    "name": "Good Morning",
+    "category": "strength",
+    "tracking": "weight_reps",
+    "equipment": "barbell",
+    "primary_muscles": [
+      "hamstrings",
+      "lower_back"
+    ],
+    "secondary_muscles": [
+      "glutes"
+    ],
+    "aliases": [
+      "good mornings"
+    ]
+  },
+  {
+    "id": "barbell-curl",
+    "name": "Barbell Curl",
+    "category": "strength",
+    "tracking": "weight_reps",
+    "equipment": "barbell",
+    "primary_muscles": [
+      "biceps"
+    ],
+    "secondary_muscles": [
+      "forearms"
+    ],
+    "aliases": [
+      "bicep curl",
+      "curls",
+      "biceps curl"
+    ]
+  },
+  {
+    "id": "dumbbell-curl",
+    "name": "Dumbbell Curl",
+    "category": "strength",
+    "tracking": "weight_reps",
+    "equipment": "dumbbell",
+    "primary_muscles": [
+      "biceps"
+    ],
+    "secondary_muscles": [
+      "forearms"
+    ],
+    "aliases": [
+      "db curl",
+      "dumbbell curls"
+    ]
+  },
+  {
+    "id": "hammer-curl",
+    "name": "Hammer Curl",
+    "category": "strength",
+    "tracking": "weight_reps",
+    "equipment": "dumbbell",
+    "primary_muscles": [
+      "biceps",
+      "forearms"
+    ],
+    "secondary_muscles": [],
+    "aliases": [
+      "hammer curls"
+    ]
+  },
+  {
+    "id": "preacher-curl",
+    "name": "Preacher Curl",
+    "category": "strength",
+    "tracking": "weight_reps",
+    "equipment": "barbell",
+    "primary_muscles": [
+      "biceps"
+    ],
+    "secondary_muscles": [],
+    "aliases": [
+      "preacher curls"
+    ]
+  },
+  {
+    "id": "cable-curl",
+    "name": "Cable Curl",
+    "category": "strength",
+    "tracking": "weight_reps",
+    "equipment": "cable",
+    "primary_muscles": [
+      "biceps"
+    ],
+    "secondary_muscles": [],
+    "aliases": []
+  },
+  {
+    "id": "tricep-pushdown",
+    "name": "Tricep Pushdown",
+    "category": "strength",
+    "tracking": "weight_reps",
+    "equipment": "cable",
+    "primary_muscles": [
+      "triceps"
+    ],
+    "secondary_muscles": [],
+    "aliases": [
+      "triceps pushdown",
+      "rope pushdown",
+      "cable pushdown"
+    ]
+  },
+  {
+    "id": "skull-crusher",
+    "name": "Skull Crusher",
+    "category": "strength",
+    "tracking": "weight_reps",
+    "equipment": "barbell",
+    "primary_muscles": [
+      "triceps"
+    ],
+    "secondary_muscles": [],
+    "aliases": [
+      "skullcrushers",
+      "lying tricep extension"
+    ]
+  },
+  {
+    "id": "overhead-tricep-extension",
+    "name": "Overhead Tricep Extension",
+    "category": "strength",
+    "tracking": "weight_reps",
+    "equipment": "dumbbell",
+    "primary_muscles": [
+      "triceps"
+    ],
+    "secondary_muscles": [],
+    "aliases": [
+      "tricep extension",
+      "overhead extension"
+    ]
+  },
+  {
+    "id": "close-grip-bench-press",
+    "name": "Close-Grip Bench Press",
+    "category": "strength",
+    "tracking": "weight_reps",
+    "equipment": "barbell",
+    "primary_muscles": [
+      "triceps"
+    ],
+    "secondary_muscles": [
+      "chest"
+    ],
+    "aliases": [
+      "close grip bench"
+    ]
+  },
+  {
+    "id": "wrist-curl",
+    "name": "Wrist Curl",
+    "category": "strength",
+    "tracking": "weight_reps",
+    "equipment": "dumbbell",
+    "primary_muscles": [
+      "forearms"
+    ],
+    "secondary_muscles": [],
+    "aliases": [
+      "wrist curls"
+    ]
+  },
+  {
+    "id": "back-squat",
+    "name": "Back Squat",
+    "category": "strength",
+    "tracking": "weight_reps",
+    "equipment": "barbell",
+    "primary_muscles": [
+      "quads",
+      "glutes"
+    ],
+    "secondary_muscles": [
+      "hamstrings",
+      "lower_back"
+    ],
+    "aliases": [
+      "squat",
+      "squats",
+      "barbell squat"
+    ]
+  },
+  {
+    "id": "front-squat",
+    "name": "Front Squat",
+    "category": "strength",
+    "tracking": "weight_reps",
+    "equipment": "barbell",
+    "primary_muscles": [
+      "quads"
+    ],
+    "secondary_muscles": [
+      "glutes",
+      "abs"
+    ],
+    "aliases": [
+      "front squats"
+    ]
+  },
+  {
+    "id": "goblet-squat",
+    "name": "Goblet Squat",
+    "category": "strength",
+    "tracking": "weight_reps",
+    "equipment": "dumbbell",
+    "primary_muscles": [
+      "quads",
+      "glutes"
+    ],
+    "secondary_muscles": [],
+    "aliases": [
+      "goblet squats"
+    ]
+  },
+  {
+    "id": "bodyweight-squat",
+    "name": "Bodyweight Squat",
+    "category": "strength",
+    "tracking": "reps",
+    "equipment": "bodyweight",
+    "primary_muscles": [
+      "quads",
+      "glutes"
+    ],
+    "secondary_muscles": [],
+    "aliases": [
+      "air squat",
+      "air squats"
+    ]
+  },
+  {
+    "id": "hack-squat",
+    "name": "Hack Squat",
+    "category": "strength",
+    "tracking": "weight_reps",
+    "equipment": "machine",
+    "primary_muscles": [
+      "quads"
+    ],
+    "secondary_muscles": [
+      "glutes"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "leg-press",
+    "name": "Leg Press",
+    "category": "strength",
+    "tracking": "weight_reps",
+    "equipment": "machine",
+    "primary_muscles": [
+      "quads",
+      "glutes"
+    ],
+    "secondary_muscles": [
+      "hamstrings"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "bulgarian-split-squat",
+    "name": "Bulgarian Split Squat",
+    "category": "strength",
+    "tracking": "weight_reps",
+    "equipment": "dumbbell",
+    "primary_muscles": [
+      "quads",
+      "glutes"
+    ],
+    "secondary_muscles": [
+      "hamstrings"
+    ],
+    "aliases": [
+      "split squat",
+      "bulgarians",
+      "rear foot elevated split squat"
+    ]
+  },
+  {
+    "id": "lunge",
+    "name": "Lunge",
+    "category": "strength",
+    "tracking": "weight_reps",
+    "equipment": "dumbbell",
+    "primary_muscles": [
+      "quads",
+      "glutes"
+    ],
+    "secondary_muscles": [
+      "hamstrings"
+    ],
+    "aliases": [
+      "lunges",
+      "walking lunge",
+      "walking lunges"
+    ]
+  },
+  {
+    "id": "step-up",
+    "name": "Step-Up",
+    "category": "strength",
+    "tracking": "weight_reps",
+    "equipment": "dumbbell",
+    "primary_muscles": [
+      "quads",
+      "glutes"
+    ],
+    "secondary_muscles": [],
+    "aliases": [
+      "step ups"
+    ]
+  },
+  {
+    "id": "leg-extension",
+    "name": "Leg Extension",
+    "category": "strength",
+    "tracking": "weight_reps",
+    "equipment": "machine",
+    "primary_muscles": [
+      "quads"
+    ],
+    "secondary_muscles": [],
+    "aliases": [
+      "leg extensions"
+    ]
+  },
+  {
+    "id": "leg-curl",
+    "name": "Leg Curl",
+    "category": "strength",
+    "tracking": "weight_reps",
+    "equipment": "machine",
+    "primary_muscles": [
+      "hamstrings"
+    ],
+    "secondary_muscles": [],
+    "aliases": [
+      "hamstring curl",
+      "lying leg curl",
+      "seated leg curl"
+    ]
+  },
+  {
+    "id": "hip-thrust",
+    "name": "Hip Thrust",
+    "category": "strength",
+    "tracking": "weight_reps",
+    "equipment": "barbell",
+    "primary_muscles": [
+      "glutes"
+    ],
+    "secondary_muscles": [
+      "hamstrings"
+    ],
+    "aliases": [
+      "hip thrusts",
+      "barbell hip thrust"
+    ]
+  },
+  {
+    "id": "glute-bridge",
+    "name": "Glute Bridge",
+    "category": "strength",
+    "tracking": "reps",
+    "equipment": "bodyweight",
+    "primary_muscles": [
+      "glutes"
+    ],
+    "secondary_muscles": [
+      "hamstrings"
+    ],
+    "aliases": [
+      "glute bridges",
+      "bridge"
+    ]
+  },
+  {
+    "id": "hip-abduction",
+    "name": "Hip Abduction",
+    "category": "strength",
+    "tracking": "weight_reps",
+    "equipment": "machine",
+    "primary_muscles": [
+      "glutes"
+    ],
+    "secondary_muscles": [
+      "hips"
+    ],
+    "aliases": [
+      "abductor machine"
+    ]
+  },
+  {
+    "id": "hip-adduction",
+    "name": "Hip Adduction",
+    "category": "strength",
+    "tracking": "weight_reps",
+    "equipment": "machine",
+    "primary_muscles": [
+      "hips"
+    ],
+    "secondary_muscles": [],
+    "aliases": [
+      "adductor machine"
+    ]
+  },
+  {
+    "id": "standing-calf-raise",
+    "name": "Standing Calf Raise",
+    "category": "strength",
+    "tracking": "weight_reps",
+    "equipment": "machine",
+    "primary_muscles": [
+      "calves"
+    ],
+    "secondary_muscles": [],
+    "aliases": [
+      "calf raise",
+      "calf raises"
+    ]
+  },
+  {
+    "id": "seated-calf-raise",
+    "name": "Seated Calf Raise",
+    "category": "strength",
+    "tracking": "weight_reps",
+    "equipment": "machine",
+    "primary_muscles": [
+      "calves"
+    ],
+    "secondary_muscles": [],
+    "aliases": []
+  },
+  {
+    "id": "kettlebell-swing",
+    "name": "Kettlebell Swing",
+    "category": "strength",
+    "tracking": "weight_reps",
+    "equipment": "kettlebell",
+    "primary_muscles": [
+      "glutes",
+      "hamstrings"
+    ],
+    "secondary_muscles": [
+      "lower_back",
+      "shoulders"
+    ],
+    "aliases": [
+      "kb swing",
+      "kettlebell swings"
+    ]
+  },
+  {
+    "id": "turkish-get-up",
+    "name": "Turkish Get-Up",
+    "category": "strength",
+    "tracking": "weight_reps",
+    "equipment": "kettlebell",
+    "primary_muscles": [
+      "full_body"
+    ],
+    "secondary_muscles": [
+      "shoulders",
+      "abs"
+    ],
+    "aliases": [
+      "tgu",
+      "get up"
+    ]
+  },
+  {
+    "id": "clean",
+    "name": "Power Clean",
+    "category": "strength",
+    "tracking": "weight_reps",
+    "equipment": "barbell",
+    "primary_muscles": [
+      "full_body"
+    ],
+    "secondary_muscles": [
+      "traps",
+      "quads",
+      "glutes"
+    ],
+    "aliases": [
+      "clean",
+      "power cleans",
+      "hang clean"
+    ]
+  },
+  {
+    "id": "clean-and-jerk",
+    "name": "Clean and Jerk",
+    "category": "strength",
+    "tracking": "weight_reps",
+    "equipment": "barbell",
+    "primary_muscles": [
+      "full_body"
+    ],
+    "secondary_muscles": [
+      "shoulders",
+      "quads"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "snatch",
+    "name": "Snatch",
+    "category": "strength",
+    "tracking": "weight_reps",
+    "equipment": "barbell",
+    "primary_muscles": [
+      "full_body"
+    ],
+    "secondary_muscles": [
+      "shoulders",
+      "quads"
+    ],
+    "aliases": [
+      "power snatch"
+    ]
+  },
+  {
+    "id": "thruster",
+    "name": "Thruster",
+    "category": "strength",
+    "tracking": "weight_reps",
+    "equipment": "barbell",
+    "primary_muscles": [
+      "quads",
+      "shoulders"
+    ],
+    "secondary_muscles": [
+      "glutes"
+    ],
+    "aliases": [
+      "thrusters"
+    ]
+  },
+  {
+    "id": "farmers-walk",
+    "name": "Farmer's Walk",
+    "category": "strength",
+    "tracking": "weight_reps",
+    "equipment": "dumbbell",
+    "primary_muscles": [
+      "forearms",
+      "traps"
+    ],
+    "secondary_muscles": [
+      "abs"
+    ],
+    "aliases": [
+      "farmers carry",
+      "farmer carry"
+    ]
+  },
+  {
+    "id": "burpee",
+    "name": "Burpee",
+    "category": "strength",
+    "tracking": "reps",
+    "equipment": "bodyweight",
+    "primary_muscles": [
+      "full_body"
+    ],
+    "secondary_muscles": [],
+    "aliases": [
+      "burpees"
+    ]
+  },
+  {
+    "id": "box-jump",
+    "name": "Box Jump",
+    "category": "strength",
+    "tracking": "reps",
+    "equipment": "bodyweight",
+    "primary_muscles": [
+      "quads",
+      "glutes"
+    ],
+    "secondary_muscles": [
+      "calves"
+    ],
+    "aliases": [
+      "box jumps"
+    ]
+  },
+  {
+    "id": "muscle-up",
+    "name": "Muscle-Up",
+    "category": "strength",
+    "tracking": "reps",
+    "equipment": "bodyweight",
+    "primary_muscles": [
+      "lats",
+      "triceps"
+    ],
+    "secondary_muscles": [
+      "chest"
+    ],
+    "aliases": [
+      "muscle ups"
+    ]
+  },
+  {
+    "id": "plank",
+    "name": "Plank",
+    "category": "strength",
+    "tracking": "duration",
+    "equipment": "bodyweight",
+    "primary_muscles": [
+      "abs"
+    ],
+    "secondary_muscles": [
+      "shoulders",
+      "lower_back"
+    ],
+    "aliases": [
+      "planks",
+      "front plank"
+    ]
+  },
+  {
+    "id": "side-plank",
+    "name": "Side Plank",
+    "category": "strength",
+    "tracking": "duration",
+    "equipment": "bodyweight",
+    "primary_muscles": [
+      "obliques"
+    ],
+    "secondary_muscles": [
+      "abs"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "crunch",
+    "name": "Crunch",
+    "category": "strength",
+    "tracking": "reps",
+    "equipment": "bodyweight",
+    "primary_muscles": [
+      "abs"
+    ],
+    "secondary_muscles": [],
+    "aliases": [
+      "crunches"
+    ]
+  },
+  {
+    "id": "sit-up",
+    "name": "Sit-Up",
+    "category": "strength",
+    "tracking": "reps",
+    "equipment": "bodyweight",
+    "primary_muscles": [
+      "abs"
+    ],
+    "secondary_muscles": [],
+    "aliases": [
+      "sit ups",
+      "situps"
+    ]
+  },
+  {
+    "id": "hanging-leg-raise",
+    "name": "Hanging Leg Raise",
+    "category": "strength",
+    "tracking": "reps",
+    "equipment": "bodyweight",
+    "primary_muscles": [
+      "abs"
+    ],
+    "secondary_muscles": [
+      "hips"
+    ],
+    "aliases": [
+      "leg raises",
+      "hanging knee raise"
+    ]
+  },
+  {
+    "id": "russian-twist",
+    "name": "Russian Twist",
+    "category": "strength",
+    "tracking": "reps",
+    "equipment": "bodyweight",
+    "primary_muscles": [
+      "obliques"
+    ],
+    "secondary_muscles": [
+      "abs"
+    ],
+    "aliases": [
+      "russian twists"
+    ]
+  },
+  {
+    "id": "ab-wheel-rollout",
+    "name": "Ab Wheel Rollout",
+    "category": "strength",
+    "tracking": "reps",
+    "equipment": "other",
+    "primary_muscles": [
+      "abs"
+    ],
+    "secondary_muscles": [
+      "lower_back"
+    ],
+    "aliases": [
+      "ab wheel",
+      "rollouts"
+    ]
+  },
+  {
+    "id": "cable-crunch",
+    "name": "Cable Crunch",
+    "category": "strength",
+    "tracking": "weight_reps",
+    "equipment": "cable",
+    "primary_muscles": [
+      "abs"
+    ],
+    "secondary_muscles": [],
+    "aliases": []
+  },
+  {
+    "id": "mountain-climber",
+    "name": "Mountain Climber",
+    "category": "strength",
+    "tracking": "reps",
+    "equipment": "bodyweight",
+    "primary_muscles": [
+      "abs"
+    ],
+    "secondary_muscles": [
+      "shoulders",
+      "quads"
+    ],
+    "aliases": [
+      "mountain climbers"
+    ]
+  },
+  {
+    "id": "dead-bug",
+    "name": "Dead Bug",
+    "category": "strength",
+    "tracking": "reps",
+    "equipment": "bodyweight",
+    "primary_muscles": [
+      "abs"
+    ],
+    "secondary_muscles": [],
+    "aliases": [
+      "dead bugs"
+    ]
+  },
+  {
+    "id": "running",
+    "name": "Running",
+    "category": "cardio",
+    "tracking": "distance_duration",
+    "equipment": "none",
+    "primary_muscles": [
+      "cardio"
+    ],
+    "secondary_muscles": [
+      "quads",
+      "calves"
+    ],
+    "aliases": [
+      "run",
+      "jog",
+      "jogging",
+      "ran"
+    ]
+  },
+  {
+    "id": "treadmill",
+    "name": "Treadmill Run",
+    "category": "cardio",
+    "tracking": "distance_duration",
+    "equipment": "machine",
+    "primary_muscles": [
+      "cardio"
+    ],
+    "secondary_muscles": [
+      "quads",
+      "calves"
+    ],
+    "aliases": [
+      "treadmill",
+      "treadmill running",
+      "treadmill jog",
+      "run on the treadmill"
+    ]
+  },
+  {
+    "id": "treadmill-walk",
+    "name": "Treadmill Walk",
+    "category": "cardio",
+    "tracking": "distance_duration",
+    "equipment": "machine",
+    "primary_muscles": [
+      "cardio"
+    ],
+    "secondary_muscles": [
+      "calves",
+      "glutes"
+    ],
+    "aliases": [
+      "treadmill walking",
+      "incline walk",
+      "incline treadmill walk",
+      "walking on the treadmill",
+      "walk on the treadmill"
+    ]
+  },
+  {
+    "id": "walking",
+    "name": "Walking",
+    "category": "cardio",
+    "tracking": "distance_duration",
+    "equipment": "none",
+    "primary_muscles": [
+      "cardio"
+    ],
+    "secondary_muscles": [],
+    "aliases": [
+      "walk",
+      "walked"
+    ]
+  },
+  {
+    "id": "hiking",
+    "name": "Hiking",
+    "category": "cardio",
+    "tracking": "distance_duration",
+    "equipment": "none",
+    "primary_muscles": [
+      "cardio"
+    ],
+    "secondary_muscles": [
+      "quads",
+      "glutes"
+    ],
+    "aliases": [
+      "hike"
+    ]
+  },
+  {
+    "id": "cycling",
+    "name": "Cycling",
+    "category": "cardio",
+    "tracking": "distance_duration",
+    "equipment": "other",
+    "primary_muscles": [
+      "cardio"
+    ],
+    "secondary_muscles": [
+      "quads"
+    ],
+    "aliases": [
+      "bike",
+      "biking",
+      "cycle",
+      "bike ride"
+    ]
+  },
+  {
+    "id": "stationary-bike",
+    "name": "Stationary Bike",
+    "category": "cardio",
+    "tracking": "distance_duration",
+    "equipment": "machine",
+    "primary_muscles": [
+      "cardio"
+    ],
+    "secondary_muscles": [
+      "quads"
+    ],
+    "aliases": [
+      "exercise bike",
+      "spin bike",
+      "spinning"
+    ]
+  },
+  {
+    "id": "rowing",
+    "name": "Rowing",
+    "category": "cardio",
+    "tracking": "distance_duration",
+    "equipment": "machine",
+    "primary_muscles": [
+      "cardio"
+    ],
+    "secondary_muscles": [
+      "back",
+      "quads"
+    ],
+    "aliases": [
+      "row",
+      "rower",
+      "erg",
+      "rowing machine"
+    ]
+  },
+  {
+    "id": "swimming",
+    "name": "Swimming",
+    "category": "cardio",
+    "tracking": "distance_duration",
+    "equipment": "none",
+    "primary_muscles": [
+      "cardio"
+    ],
+    "secondary_muscles": [
+      "shoulders",
+      "back"
+    ],
+    "aliases": [
+      "swim",
+      "laps"
+    ]
+  },
+  {
+    "id": "elliptical",
+    "name": "Elliptical",
+    "category": "cardio",
+    "tracking": "distance_duration",
+    "equipment": "machine",
+    "primary_muscles": [
+      "cardio"
+    ],
+    "secondary_muscles": [],
+    "aliases": [
+      "cross trainer"
+    ]
+  },
+  {
+    "id": "stair-climber",
+    "name": "Stair Climber",
+    "category": "cardio",
+    "tracking": "distance_duration",
+    "equipment": "machine",
+    "primary_muscles": [
+      "cardio"
+    ],
+    "secondary_muscles": [
+      "glutes",
+      "quads"
+    ],
+    "aliases": [
+      "stairmaster",
+      "stairs"
+    ]
+  },
+  {
+    "id": "jump-rope",
+    "name": "Jump Rope",
+    "category": "cardio",
+    "tracking": "duration",
+    "equipment": "other",
+    "primary_muscles": [
+      "cardio"
+    ],
+    "secondary_muscles": [
+      "calves"
+    ],
+    "aliases": [
+      "skipping",
+      "skipping rope"
+    ]
+  },
+  {
+    "id": "hiit",
+    "name": "HIIT",
+    "category": "cardio",
+    "tracking": "duration",
+    "equipment": "none",
+    "primary_muscles": [
+      "full_body"
+    ],
+    "secondary_muscles": [],
+    "aliases": [
+      "interval training",
+      "intervals"
+    ]
+  },
+  {
+    "id": "assault-bike",
+    "name": "Air Bike",
+    "category": "cardio",
+    "tracking": "distance_duration",
+    "equipment": "machine",
+    "primary_muscles": [
+      "cardio"
+    ],
+    "secondary_muscles": [
+      "full_body"
+    ],
+    "aliases": [
+      "assault bike",
+      "echo bike"
+    ]
+  },
+  {
+    "id": "yoga",
+    "name": "Yoga",
+    "category": "yoga",
+    "tracking": "duration",
+    "equipment": "none",
+    "primary_muscles": [
+      "full_body"
+    ],
+    "secondary_muscles": [],
+    "aliases": [
+      "yoga session",
+      "yoga class",
+      "yoga practice",
+      "asana practice"
+    ]
+  },
+  {
+    "id": "stretching",
+    "name": "Stretching",
+    "category": "mobility",
+    "tracking": "duration",
+    "equipment": "none",
+    "primary_muscles": [
+      "full_body"
+    ],
+    "secondary_muscles": [],
+    "aliases": [
+      "stretch",
+      "mobility work"
+    ]
+  },
+  {
+    "id": "foam-rolling",
+    "name": "Foam Rolling",
+    "category": "mobility",
+    "tracking": "duration",
+    "equipment": "other",
+    "primary_muscles": [
+      "full_body"
+    ],
+    "secondary_muscles": [],
+    "aliases": [
+      "foam roll"
+    ]
+  },
+  {
+    "id": "pilates",
+    "name": "Pilates",
+    "category": "mobility",
+    "tracking": "duration",
+    "equipment": "none",
+    "primary_muscles": [
+      "abs"
+    ],
+    "secondary_muscles": [
+      "full_body"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "basketball",
+    "name": "Basketball",
+    "category": "sport",
+    "tracking": "duration",
+    "equipment": "none",
+    "primary_muscles": [
+      "cardio"
+    ],
+    "secondary_muscles": [],
+    "aliases": []
+  },
+  {
+    "id": "football",
+    "name": "Football",
+    "category": "sport",
+    "tracking": "duration",
+    "equipment": "none",
+    "primary_muscles": [
+      "cardio"
+    ],
+    "secondary_muscles": [],
+    "aliases": [
+      "soccer"
+    ]
+  },
+  {
+    "id": "tennis",
+    "name": "Tennis",
+    "category": "sport",
+    "tracking": "duration",
+    "equipment": "none",
+    "primary_muscles": [
+      "cardio"
+    ],
+    "secondary_muscles": [],
+    "aliases": []
+  },
+  {
+    "id": "badminton",
+    "name": "Badminton",
+    "category": "sport",
+    "tracking": "duration",
+    "equipment": "none",
+    "primary_muscles": [
+      "cardio"
+    ],
+    "secondary_muscles": [],
+    "aliases": []
+  },
+  {
+    "id": "cricket",
+    "name": "Cricket",
+    "category": "sport",
+    "tracking": "duration",
+    "equipment": "none",
+    "primary_muscles": [
+      "cardio"
+    ],
+    "secondary_muscles": [],
+    "aliases": [
+      "nets"
+    ]
+  },
+  {
+    "id": "climbing",
+    "name": "Climbing",
+    "category": "sport",
+    "tracking": "duration",
+    "equipment": "none",
+    "primary_muscles": [
+      "forearms",
+      "back"
+    ],
+    "secondary_muscles": [
+      "full_body"
+    ],
+    "aliases": [
+      "bouldering",
+      "rock climbing"
+    ]
+  },
+  {
+    "id": "martial-arts",
+    "name": "Martial Arts",
+    "category": "sport",
+    "tracking": "duration",
+    "equipment": "none",
+    "primary_muscles": [
+      "full_body"
+    ],
+    "secondary_muscles": [],
+    "aliases": [
+      "boxing",
+      "kickboxing",
+      "bjj",
+      "jiu jitsu",
+      "karate"
+    ]
+  },
+  {
+    "id": "vinyasa-yoga",
+    "name": "Vinyasa Yoga",
+    "category": "yoga",
+    "tracking": "duration",
+    "equipment": "none",
+    "primary_muscles": [
+      "full_body"
+    ],
+    "secondary_muscles": [],
+    "aliases": [
+      "vinyasa",
+      "vinyasa flow",
+      "flow yoga"
+    ]
+  },
+  {
+    "id": "hatha-yoga",
+    "name": "Hatha Yoga",
+    "category": "yoga",
+    "tracking": "duration",
+    "equipment": "none",
+    "primary_muscles": [
+      "full_body"
+    ],
+    "secondary_muscles": [],
+    "aliases": [
+      "hatha"
+    ]
+  },
+  {
+    "id": "ashtanga-yoga",
+    "name": "Ashtanga Yoga",
+    "category": "yoga",
+    "tracking": "duration",
+    "equipment": "none",
+    "primary_muscles": [
+      "full_body"
+    ],
+    "secondary_muscles": [],
+    "aliases": [
+      "ashtanga",
+      "mysore",
+      "primary series",
+      "ashtanga primary series"
+    ]
+  },
+  {
+    "id": "yin-yoga",
+    "name": "Yin Yoga",
+    "category": "yoga",
+    "tracking": "duration",
+    "equipment": "none",
+    "primary_muscles": [
+      "hips"
+    ],
+    "secondary_muscles": [
+      "hamstrings",
+      "lower_back"
+    ],
+    "aliases": [
+      "yin"
+    ]
+  },
+  {
+    "id": "restorative-yoga",
+    "name": "Restorative Yoga",
+    "category": "yoga",
+    "tracking": "duration",
+    "equipment": "none",
+    "primary_muscles": [
+      "full_body"
+    ],
+    "secondary_muscles": [],
+    "aliases": [
+      "restorative"
+    ]
+  },
+  {
+    "id": "power-yoga",
+    "name": "Power Yoga",
+    "category": "yoga",
+    "tracking": "duration",
+    "equipment": "none",
+    "primary_muscles": [
+      "full_body"
+    ],
+    "secondary_muscles": [],
+    "aliases": [
+      "power flow"
+    ]
+  },
+  {
+    "id": "iyengar-yoga",
+    "name": "Iyengar Yoga",
+    "category": "yoga",
+    "tracking": "duration",
+    "equipment": "none",
+    "primary_muscles": [
+      "full_body"
+    ],
+    "secondary_muscles": [],
+    "aliases": [
+      "iyengar"
+    ]
+  },
+  {
+    "id": "hot-yoga",
+    "name": "Hot Yoga",
+    "category": "yoga",
+    "tracking": "duration",
+    "equipment": "none",
+    "primary_muscles": [
+      "full_body"
+    ],
+    "secondary_muscles": [],
+    "aliases": [
+      "bikram",
+      "bikram yoga",
+      "hot vinyasa"
+    ]
+  },
+  {
+    "id": "kundalini-yoga",
+    "name": "Kundalini Yoga",
+    "category": "yoga",
+    "tracking": "duration",
+    "equipment": "none",
+    "primary_muscles": [
+      "full_body"
+    ],
+    "secondary_muscles": [],
+    "aliases": [
+      "kundalini"
+    ]
+  },
+  {
+    "id": "yoga-nidra",
+    "name": "Yoga Nidra",
+    "category": "yoga",
+    "tracking": "duration",
+    "equipment": "none",
+    "primary_muscles": [
+      "full_body"
+    ],
+    "secondary_muscles": [],
+    "aliases": [
+      "nidra",
+      "yogic sleep"
+    ]
+  },
+  {
+    "id": "sun-salutation-a",
+    "name": "Sun Salutation A",
+    "category": "yoga",
+    "tracking": "reps",
+    "equipment": "none",
+    "primary_muscles": [
+      "full_body"
+    ],
+    "secondary_muscles": [],
+    "aliases": [
+      "surya namaskar a",
+      "sun salutation",
+      "sun salutations",
+      "surya namaskar",
+      "surya namaskara"
+    ]
+  },
+  {
+    "id": "sun-salutation-b",
+    "name": "Sun Salutation B",
+    "category": "yoga",
+    "tracking": "reps",
+    "equipment": "none",
+    "primary_muscles": [
+      "full_body"
+    ],
+    "secondary_muscles": [],
+    "aliases": [
+      "surya namaskar b"
+    ]
+  },
+  {
+    "id": "moon-salutation",
+    "name": "Moon Salutation",
+    "category": "yoga",
+    "tracking": "reps",
+    "equipment": "none",
+    "primary_muscles": [
+      "full_body"
+    ],
+    "secondary_muscles": [],
+    "aliases": [
+      "chandra namaskar"
+    ]
+  },
+  {
+    "id": "downward-dog",
+    "name": "Downward-Facing Dog",
+    "category": "yoga",
+    "tracking": "duration",
+    "equipment": "none",
+    "primary_muscles": [
+      "hamstrings",
+      "shoulders"
+    ],
+    "secondary_muscles": [
+      "calves"
+    ],
+    "aliases": [
+      "downward dog",
+      "down dog",
+      "adho mukha svanasana"
+    ]
+  },
+  {
+    "id": "upward-dog",
+    "name": "Upward-Facing Dog",
+    "category": "yoga",
+    "tracking": "duration",
+    "equipment": "none",
+    "primary_muscles": [
+      "lower_back",
+      "chest"
+    ],
+    "secondary_muscles": [
+      "shoulders"
+    ],
+    "aliases": [
+      "upward dog",
+      "up dog",
+      "urdhva mukha svanasana"
+    ]
+  },
+  {
+    "id": "cobra-pose",
+    "name": "Cobra Pose",
+    "category": "yoga",
+    "tracking": "duration",
+    "equipment": "none",
+    "primary_muscles": [
+      "lower_back"
+    ],
+    "secondary_muscles": [
+      "chest"
+    ],
+    "aliases": [
+      "cobra",
+      "bhujangasana"
+    ]
+  },
+  {
+    "id": "childs-pose",
+    "name": "Child's Pose",
+    "category": "yoga",
+    "tracking": "duration",
+    "equipment": "none",
+    "primary_muscles": [
+      "lower_back",
+      "hips"
+    ],
+    "secondary_muscles": [],
+    "aliases": [
+      "childs pose",
+      "child pose",
+      "balasana"
+    ]
+  },
+  {
+    "id": "mountain-pose",
+    "name": "Mountain Pose",
+    "category": "yoga",
+    "tracking": "duration",
+    "equipment": "none",
+    "primary_muscles": [
+      "full_body"
+    ],
+    "secondary_muscles": [],
+    "aliases": [
+      "tadasana"
+    ]
+  },
+  {
+    "id": "chair-pose",
+    "name": "Chair Pose",
+    "category": "yoga",
+    "tracking": "duration",
+    "equipment": "none",
+    "primary_muscles": [
+      "quads",
+      "glutes"
+    ],
+    "secondary_muscles": [
+      "shoulders"
+    ],
+    "aliases": [
+      "utkatasana",
+      "chair"
+    ]
+  },
+  {
+    "id": "warrior-1",
+    "name": "Warrior I",
+    "category": "yoga",
+    "tracking": "duration",
+    "equipment": "none",
+    "primary_muscles": [
+      "quads",
+      "hips"
+    ],
+    "secondary_muscles": [
+      "shoulders"
+    ],
+    "aliases": [
+      "warrior 1",
+      "warrior one",
+      "virabhadrasana i",
+      "virabhadrasana 1"
+    ]
+  },
+  {
+    "id": "warrior-2",
+    "name": "Warrior II",
+    "category": "yoga",
+    "tracking": "duration",
+    "equipment": "none",
+    "primary_muscles": [
+      "quads",
+      "hips"
+    ],
+    "secondary_muscles": [
+      "shoulders"
+    ],
+    "aliases": [
+      "warrior 2",
+      "warrior two",
+      "virabhadrasana ii",
+      "virabhadrasana 2"
+    ]
+  },
+  {
+    "id": "warrior-3",
+    "name": "Warrior III",
+    "category": "yoga",
+    "tracking": "duration",
+    "equipment": "none",
+    "primary_muscles": [
+      "hamstrings",
+      "glutes"
+    ],
+    "secondary_muscles": [
+      "abs"
+    ],
+    "aliases": [
+      "warrior 3",
+      "warrior three",
+      "virabhadrasana iii",
+      "virabhadrasana 3"
+    ]
+  },
+  {
+    "id": "reverse-warrior",
+    "name": "Reverse Warrior",
+    "category": "yoga",
+    "tracking": "duration",
+    "equipment": "none",
+    "primary_muscles": [
+      "obliques",
+      "quads"
+    ],
+    "secondary_muscles": [],
+    "aliases": [
+      "viparita virabhadrasana",
+      "peaceful warrior"
+    ]
+  },
+  {
+    "id": "triangle-pose",
+    "name": "Triangle Pose",
+    "category": "yoga",
+    "tracking": "duration",
+    "equipment": "none",
+    "primary_muscles": [
+      "hamstrings",
+      "obliques"
+    ],
+    "secondary_muscles": [
+      "hips"
+    ],
+    "aliases": [
+      "triangle",
+      "trikonasana",
+      "utthita trikonasana"
+    ]
+  },
+  {
+    "id": "extended-side-angle",
+    "name": "Extended Side Angle",
+    "category": "yoga",
+    "tracking": "duration",
+    "equipment": "none",
+    "primary_muscles": [
+      "quads",
+      "obliques"
+    ],
+    "secondary_muscles": [],
+    "aliases": [
+      "side angle",
+      "utthita parsvakonasana"
+    ]
+  },
+  {
+    "id": "half-moon-pose",
+    "name": "Half Moon Pose",
+    "category": "yoga",
+    "tracking": "duration",
+    "equipment": "none",
+    "primary_muscles": [
+      "glutes",
+      "obliques"
+    ],
+    "secondary_muscles": [
+      "hamstrings"
+    ],
+    "aliases": [
+      "half moon",
+      "ardha chandrasana"
+    ]
+  },
+  {
+    "id": "tree-pose",
+    "name": "Tree Pose",
+    "category": "yoga",
+    "tracking": "duration",
+    "equipment": "none",
+    "primary_muscles": [
+      "calves",
+      "glutes"
+    ],
+    "secondary_muscles": [
+      "abs"
+    ],
+    "aliases": [
+      "tree",
+      "vrksasana",
+      "vrikshasana"
+    ]
+  },
+  {
+    "id": "eagle-pose",
+    "name": "Eagle Pose",
+    "category": "yoga",
+    "tracking": "duration",
+    "equipment": "none",
+    "primary_muscles": [
+      "glutes",
+      "shoulders"
+    ],
+    "secondary_muscles": [],
+    "aliases": [
+      "eagle",
+      "garudasana"
+    ]
+  },
+  {
+    "id": "dancer-pose",
+    "name": "Dancer Pose",
+    "category": "yoga",
+    "tracking": "duration",
+    "equipment": "none",
+    "primary_muscles": [
+      "quads",
+      "shoulders"
+    ],
+    "secondary_muscles": [
+      "lower_back"
+    ],
+    "aliases": [
+      "dancer",
+      "natarajasana",
+      "lord of the dance"
+    ]
+  },
+  {
+    "id": "crow-pose",
+    "name": "Crow Pose",
+    "category": "yoga",
+    "tracking": "duration",
+    "equipment": "none",
+    "primary_muscles": [
+      "forearms",
+      "abs"
+    ],
+    "secondary_muscles": [
+      "shoulders"
+    ],
+    "aliases": [
+      "crow",
+      "crane",
+      "bakasana",
+      "kakasana"
+    ]
+  },
+  {
+    "id": "side-crow",
+    "name": "Side Crow",
+    "category": "yoga",
+    "tracking": "duration",
+    "equipment": "none",
+    "primary_muscles": [
+      "obliques",
+      "forearms"
+    ],
+    "secondary_muscles": [],
+    "aliases": [
+      "parsva bakasana"
+    ]
+  },
+  {
+    "id": "headstand",
+    "name": "Headstand",
+    "category": "yoga",
+    "tracking": "duration",
+    "equipment": "none",
+    "primary_muscles": [
+      "shoulders",
+      "abs"
+    ],
+    "secondary_muscles": [],
+    "aliases": [
+      "sirsasana",
+      "shirshasana",
+      "supported headstand"
+    ]
+  },
+  {
+    "id": "shoulder-stand",
+    "name": "Shoulder Stand",
+    "category": "yoga",
+    "tracking": "duration",
+    "equipment": "none",
+    "primary_muscles": [
+      "shoulders",
+      "abs"
+    ],
+    "secondary_muscles": [],
+    "aliases": [
+      "shoulderstand",
+      "sarvangasana",
+      "salamba sarvangasana"
+    ]
+  },
+  {
+    "id": "plow-pose",
+    "name": "Plow Pose",
+    "category": "yoga",
+    "tracking": "duration",
+    "equipment": "none",
+    "primary_muscles": [
+      "lower_back",
+      "hamstrings"
+    ],
+    "secondary_muscles": [],
+    "aliases": [
+      "plough",
+      "plow",
+      "halasana"
+    ]
+  },
+  {
+    "id": "forearm-stand",
+    "name": "Forearm Stand",
+    "category": "yoga",
+    "tracking": "duration",
+    "equipment": "none",
+    "primary_muscles": [
+      "shoulders",
+      "abs"
+    ],
+    "secondary_muscles": [],
+    "aliases": [
+      "pincha mayurasana",
+      "forearm balance"
+    ]
+  },
+  {
+    "id": "handstand-yoga",
+    "name": "Handstand (Yoga)",
+    "category": "yoga",
+    "tracking": "duration",
+    "equipment": "none",
+    "primary_muscles": [
+      "shoulders",
+      "abs"
+    ],
+    "secondary_muscles": [
+      "forearms"
+    ],
+    "aliases": [
+      "adho mukha vrksasana"
+    ]
+  },
+  {
+    "id": "wheel-pose",
+    "name": "Wheel Pose",
+    "category": "yoga",
+    "tracking": "duration",
+    "equipment": "none",
+    "primary_muscles": [
+      "lower_back",
+      "shoulders"
+    ],
+    "secondary_muscles": [
+      "quads"
+    ],
+    "aliases": [
+      "wheel",
+      "full wheel",
+      "urdhva dhanurasana"
+    ]
+  },
+  {
+    "id": "bridge-pose",
+    "name": "Bridge Pose",
+    "category": "yoga",
+    "tracking": "duration",
+    "equipment": "none",
+    "primary_muscles": [
+      "glutes",
+      "lower_back"
+    ],
+    "secondary_muscles": [],
+    "aliases": [
+      "setu bandhasana",
+      "setu bandha sarvangasana"
+    ]
+  },
+  {
+    "id": "camel-pose",
+    "name": "Camel Pose",
+    "category": "yoga",
+    "tracking": "duration",
+    "equipment": "none",
+    "primary_muscles": [
+      "lower_back",
+      "chest"
+    ],
+    "secondary_muscles": [
+      "quads"
+    ],
+    "aliases": [
+      "camel",
+      "ustrasana"
+    ]
+  },
+  {
+    "id": "bow-pose",
+    "name": "Bow Pose",
+    "category": "yoga",
+    "tracking": "duration",
+    "equipment": "none",
+    "primary_muscles": [
+      "lower_back"
+    ],
+    "secondary_muscles": [
+      "quads",
+      "chest"
+    ],
+    "aliases": [
+      "bow",
+      "dhanurasana"
+    ]
+  },
+  {
+    "id": "locust-pose",
+    "name": "Locust Pose",
+    "category": "yoga",
+    "tracking": "duration",
+    "equipment": "none",
+    "primary_muscles": [
+      "lower_back",
+      "glutes"
+    ],
+    "secondary_muscles": [],
+    "aliases": [
+      "locust",
+      "salabhasana",
+      "shalabhasana"
+    ]
+  },
+  {
+    "id": "pigeon-pose",
+    "name": "Pigeon Pose",
+    "category": "yoga",
+    "tracking": "duration",
+    "equipment": "none",
+    "primary_muscles": [
+      "hips",
+      "glutes"
+    ],
+    "secondary_muscles": [],
+    "aliases": [
+      "pigeon",
+      "eka pada rajakapotasana",
+      "king pigeon"
+    ]
+  },
+  {
+    "id": "lizard-pose",
+    "name": "Lizard Pose",
+    "category": "yoga",
+    "tracking": "duration",
+    "equipment": "none",
+    "primary_muscles": [
+      "hips"
+    ],
+    "secondary_muscles": [
+      "hamstrings"
+    ],
+    "aliases": [
+      "lizard",
+      "utthan pristhasana"
+    ]
+  },
+  {
+    "id": "low-lunge",
+    "name": "Low Lunge",
+    "category": "yoga",
+    "tracking": "duration",
+    "equipment": "none",
+    "primary_muscles": [
+      "hips",
+      "quads"
+    ],
+    "secondary_muscles": [],
+    "aliases": [
+      "anjaneyasana",
+      "crescent lunge low"
+    ]
+  },
+  {
+    "id": "high-lunge",
+    "name": "High Lunge",
+    "category": "yoga",
+    "tracking": "duration",
+    "equipment": "none",
+    "primary_muscles": [
+      "quads",
+      "hips"
+    ],
+    "secondary_muscles": [],
+    "aliases": [
+      "crescent lunge",
+      "crescent"
+    ]
+  },
+  {
+    "id": "forward-fold",
+    "name": "Standing Forward Fold",
+    "category": "yoga",
+    "tracking": "duration",
+    "equipment": "none",
+    "primary_muscles": [
+      "hamstrings"
+    ],
+    "secondary_muscles": [
+      "lower_back"
+    ],
+    "aliases": [
+      "forward fold",
+      "forward bend",
+      "uttanasana"
+    ]
+  },
+  {
+    "id": "seated-forward-fold",
+    "name": "Seated Forward Fold",
+    "category": "yoga",
+    "tracking": "duration",
+    "equipment": "none",
+    "primary_muscles": [
+      "hamstrings"
+    ],
+    "secondary_muscles": [
+      "lower_back"
+    ],
+    "aliases": [
+      "seated forward bend",
+      "paschimottanasana"
+    ]
+  },
+  {
+    "id": "wide-legged-forward-fold",
+    "name": "Wide-Legged Forward Fold",
+    "category": "yoga",
+    "tracking": "duration",
+    "equipment": "none",
+    "primary_muscles": [
+      "hamstrings",
+      "hips"
+    ],
+    "secondary_muscles": [],
+    "aliases": [
+      "prasarita padottanasana",
+      "wide leg forward fold"
+    ]
+  },
+  {
+    "id": "head-to-knee",
+    "name": "Head-to-Knee Pose",
+    "category": "yoga",
+    "tracking": "duration",
+    "equipment": "none",
+    "primary_muscles": [
+      "hamstrings"
+    ],
+    "secondary_muscles": [],
+    "aliases": [
+      "janu sirsasana",
+      "head to knee"
+    ]
+  },
+  {
+    "id": "bound-angle",
+    "name": "Bound Angle Pose",
+    "category": "yoga",
+    "tracking": "duration",
+    "equipment": "none",
+    "primary_muscles": [
+      "hips"
+    ],
+    "secondary_muscles": [],
+    "aliases": [
+      "butterfly",
+      "butterfly pose",
+      "baddha konasana",
+      "cobbler pose"
+    ]
+  },
+  {
+    "id": "happy-baby",
+    "name": "Happy Baby",
+    "category": "yoga",
+    "tracking": "duration",
+    "equipment": "none",
+    "primary_muscles": [
+      "hips"
+    ],
+    "secondary_muscles": [
+      "lower_back"
+    ],
+    "aliases": [
+      "ananda balasana"
+    ]
+  },
+  {
+    "id": "boat-pose",
+    "name": "Boat Pose",
+    "category": "yoga",
+    "tracking": "duration",
+    "equipment": "none",
+    "primary_muscles": [
+      "abs"
+    ],
+    "secondary_muscles": [
+      "hips"
+    ],
+    "aliases": [
+      "boat",
+      "navasana",
+      "paripurna navasana"
+    ]
+  },
+  {
+    "id": "yoga-plank",
+    "name": "Plank Pose",
+    "category": "yoga",
+    "tracking": "duration",
+    "equipment": "none",
+    "primary_muscles": [
+      "abs",
+      "shoulders"
+    ],
+    "secondary_muscles": [],
+    "aliases": [
+      "phalakasana",
+      "high plank pose"
+    ]
+  },
+  {
+    "id": "chaturanga",
+    "name": "Chaturanga",
+    "category": "yoga",
+    "tracking": "reps",
+    "equipment": "none",
+    "primary_muscles": [
+      "triceps",
+      "chest"
+    ],
+    "secondary_muscles": [
+      "abs"
+    ],
+    "aliases": [
+      "chaturanga dandasana",
+      "four limbed staff pose"
+    ]
+  },
+  {
+    "id": "side-plank-pose",
+    "name": "Side Plank Pose",
+    "category": "yoga",
+    "tracking": "duration",
+    "equipment": "none",
+    "primary_muscles": [
+      "obliques",
+      "shoulders"
+    ],
+    "secondary_muscles": [],
+    "aliases": [
+      "vasisthasana"
+    ]
+  },
+  {
+    "id": "cat-cow",
+    "name": "Cat-Cow",
+    "category": "yoga",
+    "tracking": "reps",
+    "equipment": "none",
+    "primary_muscles": [
+      "lower_back"
+    ],
+    "secondary_muscles": [],
+    "aliases": [
+      "cat cow",
+      "marjaryasana bitilasana"
+    ]
+  },
+  {
+    "id": "seated-twist",
+    "name": "Seated Twist",
+    "category": "yoga",
+    "tracking": "duration",
+    "equipment": "none",
+    "primary_muscles": [
+      "obliques",
+      "lower_back"
+    ],
+    "secondary_muscles": [],
+    "aliases": [
+      "half lord of the fishes",
+      "ardha matsyendrasana",
+      "spinal twist"
+    ]
+  },
+  {
+    "id": "supine-twist",
+    "name": "Supine Twist",
+    "category": "yoga",
+    "tracking": "duration",
+    "equipment": "none",
+    "primary_muscles": [
+      "lower_back",
+      "obliques"
+    ],
+    "secondary_muscles": [],
+    "aliases": [
+      "reclined twist",
+      "supta matsyendrasana"
+    ]
+  },
+  {
+    "id": "lotus-pose",
+    "name": "Lotus Pose",
+    "category": "yoga",
+    "tracking": "duration",
+    "equipment": "none",
+    "primary_muscles": [
+      "hips"
+    ],
+    "secondary_muscles": [],
+    "aliases": [
+      "lotus",
+      "padmasana",
+      "half lotus",
+      "ardha padmasana"
+    ]
+  },
+  {
+    "id": "garland-pose",
+    "name": "Garland Pose",
+    "category": "yoga",
+    "tracking": "duration",
+    "equipment": "none",
+    "primary_muscles": [
+      "hips",
+      "quads"
+    ],
+    "secondary_muscles": [],
+    "aliases": [
+      "malasana",
+      "yogi squat",
+      "yoga squat"
+    ]
+  },
+  {
+    "id": "legs-up-the-wall",
+    "name": "Legs Up the Wall",
+    "category": "yoga",
+    "tracking": "duration",
+    "equipment": "none",
+    "primary_muscles": [
+      "hamstrings"
+    ],
+    "secondary_muscles": [],
+    "aliases": [
+      "viparita karani"
+    ]
+  },
+  {
+    "id": "fish-pose",
+    "name": "Fish Pose",
+    "category": "yoga",
+    "tracking": "duration",
+    "equipment": "none",
+    "primary_muscles": [
+      "chest",
+      "lower_back"
+    ],
+    "secondary_muscles": [],
+    "aliases": [
+      "matsyasana"
+    ]
+  },
+  {
+    "id": "corpse-pose",
+    "name": "Corpse Pose",
+    "category": "yoga",
+    "tracking": "duration",
+    "equipment": "none",
+    "primary_muscles": [
+      "full_body"
+    ],
+    "secondary_muscles": [],
+    "aliases": [
+      "savasana",
+      "shavasana",
+      "corpse",
+      "final relaxation"
+    ]
+  },
+  {
+    "id": "splits-yoga",
+    "name": "Front Splits",
+    "category": "yoga",
+    "tracking": "duration",
+    "equipment": "none",
+    "primary_muscles": [
+      "hamstrings",
+      "hips"
+    ],
+    "secondary_muscles": [],
+    "aliases": [
+      "hanumanasana",
+      "splits",
+      "monkey pose"
+    ]
+  },
+  {
+    "id": "pranayama",
+    "name": "Pranayama",
+    "category": "yoga",
+    "tracking": "duration",
+    "equipment": "none",
+    "primary_muscles": [
+      "full_body"
+    ],
+    "secondary_muscles": [],
+    "aliases": [
+      "breathwork",
+      "breathing exercises",
+      "yogic breathing"
+    ]
+  },
+  {
+    "id": "kapalbhati",
+    "name": "Kapalbhati",
+    "category": "yoga",
+    "tracking": "reps",
+    "equipment": "none",
+    "primary_muscles": [
+      "abs"
+    ],
+    "secondary_muscles": [],
+    "aliases": [
+      "kapalabhati",
+      "skull shining breath"
+    ]
+  },
+  {
+    "id": "alternate-nostril-breathing",
+    "name": "Alternate Nostril Breathing",
+    "category": "yoga",
+    "tracking": "duration",
+    "equipment": "none",
+    "primary_muscles": [
+      "full_body"
+    ],
+    "secondary_muscles": [],
+    "aliases": [
+      "anulom vilom",
+      "nadi shodhana",
+      "nadi shodhan"
+    ]
+  },
+  {
+    "id": "bhastrika",
+    "name": "Bhastrika",
+    "category": "yoga",
+    "tracking": "reps",
+    "equipment": "none",
+    "primary_muscles": [
+      "abs"
+    ],
+    "secondary_muscles": [],
+    "aliases": [
+      "bellows breath"
+    ]
+  },
+  {
+    "id": "bhramari",
+    "name": "Bhramari",
+    "category": "yoga",
+    "tracking": "duration",
+    "equipment": "none",
+    "primary_muscles": [
+      "full_body"
+    ],
+    "secondary_muscles": [],
+    "aliases": [
+      "humming bee breath",
+      "bee breath"
+    ]
+  },
+  {
+    "id": "bachata",
+    "name": "Bachata",
+    "category": "dance",
+    "tracking": "duration",
+    "equipment": "none",
+    "primary_muscles": [],
+    "secondary_muscles": [],
+    "aliases": [
+      "bachata dance"
+    ]
+  },
+  {
+    "id": "salsa",
+    "name": "Salsa",
+    "category": "dance",
+    "tracking": "duration",
+    "equipment": "none",
+    "primary_muscles": [],
+    "secondary_muscles": [],
+    "aliases": [
+      "salsa dance",
+      "salsa dancing"
+    ]
+  },
+  {
+    "id": "zumba",
+    "name": "Zumba",
+    "category": "dance",
+    "tracking": "duration",
+    "equipment": "none",
+    "primary_muscles": [],
+    "secondary_muscles": [],
+    "aliases": [
+      "zumba class"
+    ]
+  },
+  {
+    "id": "hip-hop-dance",
+    "name": "Hip Hop Dance",
+    "category": "dance",
+    "tracking": "duration",
+    "equipment": "none",
+    "primary_muscles": [],
+    "secondary_muscles": [],
+    "aliases": [
+      "hip hop",
+      "hiphop",
+      "street dance"
+    ]
+  },
+  {
+    "id": "ballet",
+    "name": "Ballet",
+    "category": "dance",
+    "tracking": "duration",
+    "equipment": "none",
+    "primary_muscles": [],
+    "secondary_muscles": [],
+    "aliases": [
+      "ballet class",
+      "barre"
+    ]
+  },
+  {
+    "id": "dance",
+    "name": "Dance",
+    "category": "dance",
+    "tracking": "duration",
+    "equipment": "none",
+    "primary_muscles": [],
+    "secondary_muscles": [],
+    "aliases": [
+      "dancing",
+      "dance class",
+      "social dancing"
+    ]
+  },
+  {
+    "id": "kizomba",
+    "name": "Kizomba",
+    "category": "dance",
+    "tracking": "duration",
+    "equipment": "none",
+    "primary_muscles": [],
+    "secondary_muscles": [],
+    "aliases": []
+  },
+  {
+    "id": "bollywood-dance",
+    "name": "Bollywood Dance",
+    "category": "dance",
+    "tracking": "duration",
+    "equipment": "none",
+    "primary_muscles": [],
+    "secondary_muscles": [],
+    "aliases": [
+      "bollywood dancing"
+    ]
+  }
+]

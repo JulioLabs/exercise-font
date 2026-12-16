@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sayso Exercises · icon font explorer</title>
+<style>
+/*ICONCSS*/
+@font-face { font-family: "ArchivoCB"; src: url(data:font/woff2;base64,HEADFONT64) format("woff2"); }
+:root {
+  --graphite: #1C1F24; --panel: #23272E; --raised: #2B3038; --line: #363B44;
+  --chalk: #F2F1EC; --muted: #8A8D93; --lime: #C8F53D;
+  --strength: #E0393E; --cardio: #2F6FE0; --yoga: #1F9D55; --habits: #A77BEA; --plate: #D9D7CF;
+  --ink: #1C1F24; --paper: #F2F1EC;
+  --icon: var(--chalk); --size: 48px; --bg: var(--graphite);
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; background: var(--graphite); color: var(--chalk);
+  font: 14px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+h1, h2, h3, .cap { font-family: "ArchivoCB", "Archivo Condensed", Impact, sans-serif; text-transform: uppercase; word-spacing: .12em;
+  letter-spacing: .01em; font-weight: 900; }
+h1 { font-size: 34px; margin: 0; line-height: 1; }
+h2 { font-size: 20px; margin: 28px 0 12px; }
+h3 { font-size: 15px; margin: 18px 0 8px; color: var(--muted); }
+button, input, select { font: inherit; color: inherit; }
+a { color: var(--lime); }
+code, .mono { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-size: 12.5px; }
+
+.app { display: grid; grid-template-columns: minmax(0, 1fr) 380px; min-height: 100vh; }
+main { padding: 28px 32px 60px; min-width: 0; }
+aside { position: sticky; top: 0; height: 100vh; overflow-y: auto; background: var(--panel);
+  border-left: 1px solid var(--line); padding: 24px; }
+
+.top { display: flex; align-items: end; justify-content: space-between; gap: 24px; flex-wrap: wrap; }
+.sub { color: var(--muted); margin-top: 6px; }
+.progress { min-width: 220px; }
+.progress .num { font-family: "ArchivoCB", sans-serif; font-size: 28px; color: var(--lime); line-height: 1; }
+.bar { height: 6px; background: var(--raised); border-radius: 3px; margin-top: 8px; overflow: hidden; }
+.bar > i { display: block; height: 100%; background: var(--lime); }
+
+.tools { position: sticky; top: 0; z-index: 5; background: var(--graphite); padding: 16px 0 12px;
+  margin-top: 20px; border-bottom: 1px solid var(--line); display: grid; gap: 12px; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+.search { flex: 1 1 260px; background: var(--raised); border: 1px solid var(--line); border-radius: 10px;
+  padding: 10px 14px; outline: none; }
+.search:focus { border-color: var(--lime); }
+.chip { border: 1px solid var(--line); background: transparent; border-radius: 999px; padding: 5px 12px;
+  cursor: pointer; color: var(--muted); }
+.chip:hover { color: var(--chalk); }
+.chip[aria-pressed="true"] { background: var(--chalk); color: var(--ink); border-color: var(--chalk); }
+.chip .n { opacity: .6; margin-left: 4px; font-size: 12px; }
+.sw { width: 24px; height: 24px; border-radius: 50%; border: 2px solid var(--line); cursor: pointer; padding: 0; }
+.sw[aria-pressed="true"] { outline: 2px solid var(--chalk); outline-offset: 2px; }
+.lab { color: var(--muted); font-size: 12px; text-transform: uppercase; letter-spacing: .06em; }
+.toggle { display: inline-flex; align-items: center; gap: 6px; color: var(--muted); cursor: pointer; }
+input[type=range] { accent-color: var(--lime); width: 140px; }
+.sep { width: 1px; height: 22px; background: var(--line); margin: 0 4px; }
+
+.group-h { display: flex; align-items: baseline; gap: 10px; }
+.group-h small { color: var(--muted); font-family: system-ui, sans-serif; text-transform: none; font-size: 13px; font-weight: 400; }
+.grid { display: grid; gap: 8px; grid-template-columns: repeat(auto-fill, minmax(calc(var(--size) + 64px), 1fr)); }
+.card { background: var(--bg); border: 1px solid var(--line); border-radius: 12px; padding: 14px 8px 10px;
+  display: grid; justify-items: center; gap: 8px; cursor: pointer; text-align: center; min-width: 0; }
+body.light .card { border-color: #d6d4cc; }
+.card:hover { border-color: var(--muted); }
+.card[aria-selected="true"] { border-color: var(--lime); box-shadow: 0 0 0 1px var(--lime) inset; }
+.card .sx { font-size: var(--size); color: var(--icon); }
+.card .id { font-size: 11.5px; color: var(--muted); overflow-wrap: anywhere; line-height: 1.25; }
+.card.pending .ph { width: var(--size); height: var(--size); border: 2px dashed var(--line); border-radius: 8px; }
+.card.pending .id { opacity: .6; }
+body.light { --bg: var(--paper); }
+body.light .card .id { color: #5d6067; }
+.mirror .sx { transform: scaleX(-1); }
+.empty { color: var(--muted); padding: 40px 0; }
+
+aside .big { position: relative; width: 100%; aspect-ratio: 1; background: var(--bg); border-radius: 14px;
+  border: 1px solid var(--line); overflow: hidden; }
+aside .big svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+aside .big .sx { position: absolute; inset: 0; line-height: 1; color: var(--icon); }
+aside .big .sx { font-size: var(--bigpx, 330px); }
+.title { margin-top: 16px; }
+.title h2 { margin: 0; font-size: 26px; }
+.meta { color: var(--muted); margin-top: 4px; }
+.tags { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 8px; }
+.tag { background: var(--raised); border-radius: 6px; padding: 2px 8px; font-size: 12px; color: var(--muted); }
+.sizes { display: flex; align-items: end; gap: 14px; background: var(--bg); border: 1px solid var(--line);
+  border-radius: 12px; padding: 14px; margin-top: 8px; }
+.sizes figure { margin: 0; display: grid; justify-items: center; gap: 4px; }
+.sizes figcaption { font-size: 11px; color: var(--muted); }
+.palette { display: grid; grid-template-columns: repeat(6, 1fr); gap: 4px; margin-top: 8px; }
+.palette div { display: grid; place-items: center; height: 44px; border-radius: 8px; font-size: 26px; }
+.snip { position: relative; background: #16181C; border: 1px solid var(--line); border-radius: 10px;
+  padding: 10px 12px; margin-top: 8px; white-space: pre-wrap; overflow-wrap: anywhere; }
+.snip button { position: absolute; top: 6px; right: 6px; background: var(--raised); border: 1px solid var(--line);
+  border-radius: 6px; padding: 2px 8px; font-size: 11px; cursor: pointer; color: var(--muted); }
+.snip button:hover { color: var(--lime); }
+.kv { display: grid; grid-template-columns: auto 1fr; gap: 4px 12px; margin-top: 8px; }
+.kv dt { color: var(--muted); }
+.kv dd { margin: 0; }
+
+.lookup { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 18px; margin-top: 28px; }
+.lookup .row input, .lookup select { background: var(--raised); border: 1px solid var(--line); border-radius: 8px; padding: 8px 10px; }
+.lookup input { flex: 1 1 220px; }
+.steps { margin: 14px 0 0; padding: 0; list-style: none; display: grid; gap: 6px; }
+.steps li { display: flex; gap: 10px; align-items: center; color: var(--muted); }
+.steps li.hit { color: var(--chalk); }
+.steps li .sx { font-size: 24px; color: var(--lime); }
+.steps .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--line); flex: none; }
+.steps li.hit .dot { background: var(--lime); }
+.result { display: flex; gap: 16px; align-items: center; margin-top: 14px; }
+.result .sx { font-size: 48px; }
+.toast { position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%); background: var(--lime); color: var(--ink);
+  padding: 8px 14px; border-radius: 8px; font-weight: 600; opacity: 0; transition: opacity .2s; pointer-events: none; }
+.toast.on { opacity: 1; }
+@media (max-width: 900px) { .app { grid-template-columns: 1fr; } aside { position: static; height: auto; border-left: 0; border-top: 1px solid var(--line); } }
+</style>
+</head>
+<body>
+<div class="app">
+<main>
+  <div class="top">
+    <div>
+      <h1>Sayso Exercises</h1>
+      <div class="sub">Icon font explorer · <span class="mono">SaysoExercises</span> · 24-unit grid, PUA from U+E000</div>
+    </div>
+    <div class="progress">
+      <div class="lab">Drawn</div>
+      <div class="num" id="count"></div>
+      <div class="bar"><i id="bar"></i></div>
+    </div>
+  </div>
+
+  <div class="tools">
+    <div class="row">
+      <input id="q" class="search" type="search" placeholder="Search id, name or alias  ( / )" autocomplete="off">
+      <label class="toggle"><input type="checkbox" id="pending"> show not yet drawn</label>
+    </div>
+    <div class="row" id="groups"></div>
+    <div class="row">
+      <span class="lab">Size</span>
+      <input type="range" id="size" min="16" max="128" step="8" value="48"><span id="sizeval" class="mono">48px</span>
+      <span class="sep"></span>
+      <span class="lab">Colour</span>
+      <span class="row" id="swatches" style="gap:6px"></span>
+      <span class="sep"></span>
+      <label class="toggle"><input type="checkbox" id="light"> light background</label>
+      <label class="toggle"><input type="checkbox" id="mirror"> mirror</label>
+    </div>
+  </div>
+
+  <div id="list"></div>
+
+  <section class="lookup">
+    <h2 style="margin-top:0">Lookup tester</h2>
+    <div class="sub" style="margin-top:-6px">How the app will pick an icon: catalog id → common-activity word → category fallback → <code>custom-exercise</code>. Steps whose glyph is not drawn yet are skipped.</div>
+    <div class="row" style="margin-top:12px">
+      <input id="lq" placeholder="Exercise name, e.g. Bench, Padel doubles, Bachata night" value="Padel doubles">
+      <select id="lc">
+        <option value="strength">strength</option><option value="cardio">cardio</option>
+        <option value="yoga">yoga</option><option value="mobility">mobility</option>
+        <option value="sport" selected>sport</option><option value="dance">dance</option>
+        <option value="other">other</option>
+      </select>
+    </div>
+    <ol class="steps" id="steps"></ol>
+  </section>
+</main>
+
+<aside id="detail"></aside>
+</div>
+<div class="toast" id="toast"></div>
+
+<script>
+const DATA = /*DATA*/null;
+const COMMON = /*COMMON*/null;
+const GROUPS = [
+  ["all", "All"], ["strength", "Strength"], ["yoga", "Yoga"], ["cardio", "Cardio"],
+  ["mobility", "Mobility"], ["sport", "Sport"], ["dance", "Dance"],
+  ["common", "Common activities"], ["fallback", "Fallbacks"]];
+const COLOURS = [
+  ["chalk", "#F2F1EC"], ["lime", "#C8F53D"], ["strength", "#E0393E"], ["cardio", "#2F6FE0"],
+  ["yoga", "#1F9D55"], ["habits", "#A77BEA"], ["plate", "#D9D7CF"], ["ink", "#1C1F24"]];
+const byId = Object.fromEntries(DATA.map(d => [d.id, d]));
+const drawn = DATA.filter(d => d.cp != null);
+const state = { q: "", group: "all", pending: false, size: 48, colour: "#F2F1EC", sel: drawn[0] && drawn[0].id };
+const $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const hex = cp => cp.toString(16).toUpperCase().padStart(4, "0");
+const kindColour = d => ({strength:"#E0393E", cardio:"#2F6FE0", yoga:"#1F9D55"})[d.group === "common" ? d.kind : d.group] || "#D9D7CF";
+
+$("#count").textContent = `${drawn.length} / ${DATA.length}`;
+$("#bar").style.width = (100 * drawn.length / DATA.length) + "%";
+
+function groupsUI() {
+  $("#groups").innerHTML = GROUPS.map(([k, label]) => {
+    const n = DATA.filter(d => (k === "all" || d.group === k) && (state.pending || d.cp != null)).length;
+    return `<button class="chip" data-g="${k}" aria-pressed="${state.group === k}">${label}<span class="n">${n}</span></button>`;
+  }).join("");
+}
+$("#groups").addEventListener("click", e => {
+  const b = e.target.closest("[data-g]"); if (!b) return;
+  state.group = b.dataset.g; render();
+});
+$("#swatches").innerHTML = COLOURS.map(([n, c]) =>
+  `<button class="sw" title="${n} ${c}" data-c="${c}" style="background:${c}" aria-pressed="${c === state.colour}"></button>`).join("");
+$("#swatches").addEventListener("click", e => {
+  const b = e.target.closest("[data-c]"); if (!b) return;
+  state.colour = b.dataset.c;
+  document.documentElement.style.setProperty("--icon", state.colour);
+  document.querySelectorAll(".sw").forEach(s => s.setAttribute("aria-pressed", s.dataset.c === state.colour));
+});
+$("#size").addEventListener("input", e => {
+  state.size = +e.target.value; $("#sizeval").textContent = state.size + "px";
+  document.documentElement.style.setProperty("--size", state.size + "px");
+});
+$("#q").addEventListener("input", e => { state.q = e.target.value.trim().toLowerCase(); render(); });
+$("#pending").addEventListener("change", e => { state.pending = e.target.checked; render(); });
+$("#light").addEventListener("change", e => document.body.classList.toggle("light", e.target.checked));
+$("#mirror").addEventListener("change", e => document.body.classList.toggle("mirror", e.target.checked));
+document.addEventListener("keydown", e => {
+  if (e.key === "/" && document.activeElement.tagName !== "INPUT") { e.preventDefault(); $("#q").focus(); }
+});
+
+function matches(d) {
+  if (!state.pending && d.cp == null) return false;
+  if (state.group !== "all" && d.group !== state.group) return false;
+  if (!state.q) return true;
+  return [d.id, d.name, ...(d.aliases || []), d.equipment, ...(d.muscles || [])]
+    .some(s => s && s.toLowerCase().includes(state.q));
+}
+
+function render() {
+  groupsUI();
+  const shown = DATA.filter(matches);
+  const sections = GROUPS.slice(1).map(([k, label]) => [label, shown.filter(d => d.group === k)])
+    .concat([["Other", shown.filter(d => !GROUPS.some(g => g[0] === d.group))]])
+    .filter(([, rows]) => rows.length);
+  $("#list").innerHTML = sections.length ? sections.map(([label, rows]) => `
+    <div class="group-h"><h2>${label}</h2><small>${rows.filter(r => r.cp != null).length} drawn</small></div>
+    <div class="grid">${rows.map(card).join("")}</div>`).join("")
+    : `<div class="empty">Nothing matches “${esc(state.q)}”.${state.pending ? "" : " Tick “show not yet drawn” to search the whole list."}</div>`;
+}
+function card(d) {
+  const icon = d.cp != null ? `<i class="sx sx-${d.id}"></i>` : `<div class="ph"></div>`;
+  return `<button class="card ${d.cp == null ? "pending" : ""}" data-id="${d.id}" aria-selected="${d.id === state.sel}" title="${esc(d.name)}">${icon}<span class="id">${d.id}</span></button>`;
+}
+$("#list").addEventListener("click", e => {
+  const c = e.target.closest(".card"); if (!c) return;
+  state.sel = c.dataset.id;
+  document.querySelectorAll(".card").forEach(x => x.setAttribute("aria-selected", x.dataset.id === state.sel));
+  detail();
+});
+
+function gridSVG() {
+  let lines = "";
+  for (let i = 0; i <= 24; i++) {
+    const w = i % 4 === 0 ? 0.06 : 0.03;
+    lines += `<line x1="${i}" y1="0" x2="${i}" y2="24" stroke-width="${w}"/><line x1="0" y1="${i}" x2="24" y2="${i}" stroke-width="${w}"/>`;
+  }
+  return `<svg viewBox="0 0 24 24" aria-hidden="true"><g stroke="currentColor" opacity=".35">${lines}</g>
+    <rect x="2" y="2" width="20" height="20" fill="none" stroke="#C8F53D" stroke-width="0.06" stroke-dasharray=".3 .3" opacity=".8"/></svg>`;
+}
+function detail() {
+  const d = byId[state.sel];
+  if (!d) { $("#detail").innerHTML = `<div class="sub">Pick a glyph.</div>`; return; }
+  const has = d.cp != null;
+  const kc = kindColour(d);
+  const rn = `<ExerciseIcon name="${d.id}" size={24} color={kindColour} />`;
+  const html = `<i class="sx sx-${d.id}"></i>`;
+  const css = has ? `.sx-${d.id}::before { content: "\\${d.cp.toString(16)}"; }` : "";
+  $("#detail").innerHTML = `
+    <div class="big" style="color:var(--muted)">${gridSVG()}${has ? `<i class="sx sx-${d.id}"></i>` : ""}</div>
+    <div class="title"><h2>${esc(d.name)}</h2>
+      <div class="meta mono">${d.id}${has ? ` · U+${hex(d.cp)} · ${d.cp}` : " · not drawn yet"}</div>
+      <div class="tags">${[d.group, d.kind, d.equipment, ...(d.muscles || [])].filter(Boolean).map(t => `<span class="tag">${esc(t)}</span>`).join("")}</div>
+      ${d.aliases && d.aliases.length ? `<div class="meta" style="margin-top:8px">Also: ${d.aliases.map(esc).join(", ")}</div>` : ""}
+    </div>
+    ${has ? `
+    <h3>Legibility</h3>
+    <div class="sizes">${[16, 20, 24, 32, 48, 64].map(s => `<figure><i class="sx sx-${d.id}" style="font-size:${s}px;color:var(--icon)"></i><figcaption>${s}</figcaption></figure>`).join("")}</div>
+    <h3>On graphite and paper</h3>
+    <div class="palette">
+      ${["#F2F1EC", "#C8F53D", kc, "#E0393E", "#2F6FE0", "#1F9D55"].map(c => `<div style="background:#1C1F24;color:${c}"><i class="sx sx-${d.id}"></i></div>`).join("")}
+      ${["#1C1F24", "#2B3038", "#E0393E", "#2F6FE0", "#1F9D55", "#A77BEA"].map(c => `<div style="background:#F2F1EC;color:${c}"><i class="sx sx-${d.id}"></i></div>`).join("")}
+    </div>
+    <h3>Web</h3>
+    <div class="snip mono">${esc(html)}<button data-copy="${esc(html)}">copy</button></div>
+    <div class="snip mono">${esc(css)}<button data-copy="${esc(css)}">copy</button></div>
+    <h3>React Native</h3>
+    <div class="snip mono">${esc(rn)}<button data-copy="${esc(rn)}">copy</button></div>
+    <h3>Code point</h3>
+    <dl class="kv mono"><dt>hex</dt><dd>U+${hex(d.cp)}</dd><dt>decimal</dt><dd>${d.cp}</dd><dt>char</dt><dd>\\u${hex(d.cp)}</dd></dl>`
+    : `<p class="sub">This id is in the glyph list but is not drawn yet. It will get the next free code point when it is.</p>`}`;
+  const big = $("#detail .big");
+  if (big) $("#detail").style.setProperty("--bigpx", big.clientWidth + "px");
+}
+$("#detail").addEventListener("click", e => {
+  const b = e.target.closest("[data-copy]"); if (!b) return;
+  navigator.clipboard.writeText(b.dataset.copy).then(() => toast("Copied"));
+});
+new ResizeObserver(() => { const big = $("#detail .big"); if (big) $("#detail").style.setProperty("--bigpx", big.clientWidth + "px"); }).observe($("#detail"));
+function toast(t) { const el = $("#toast"); el.textContent = t; el.classList.add("on"); setTimeout(() => el.classList.remove("on"), 1200); }
+
+// ---- lookup: the order the app will use ----------------------------------
+const norm = s => s.toLowerCase().replace(/[’']/g, "").replace(/[^a-z0-9]+/g, " ").trim();
+const catalog = DATA.filter(d => !["common", "fallback"].includes(d.group));
+function lookup(name, category) {
+  const n = norm(name), slug = n.replace(/ /g, "-");
+  const steps = [];
+  const cat = catalog.find(d => d.id === slug || norm(d.name) === n || (d.aliases || []).some(a => norm(a) === n));
+  steps.push({ label: "catalog id", id: cat && cat.id });
+  const words = Object.values(COMMON).flat().sort((a, b) => b.length - a.length);
+  const w = words.find(id => (" " + n + " ").includes(" " + id.replace(/-/g, " ") + " "));
+  steps.push({ label: "common-activity word", id: w });
+  const fb = "category-" + (["strength","cardio","yoga","mobility","sport","dance"].includes(category) ? category : "other");
+  steps.push({ label: "category fallback", id: fb });
+  steps.push({ label: "custom exercise", id: "custom-exercise" });
+  const hit = steps.find(s => s.id && byId[s.id] && byId[s.id].cp != null);
+  return { steps, hit };
+}
+function renderLookup() {
+  const { steps, hit } = lookup($("#lq").value, $("#lc").value);
+  $("#steps").innerHTML = steps.map((s, i) => {
+    const ok = s.id && byId[s.id] && byId[s.id].cp != null;
+    const why = !s.id ? "no match" : ok ? `<code>${s.id}</code>` : `<code>${s.id}</code> (not drawn yet)`;
+    return `<li class="${s === hit ? "hit" : ""}"><span class="dot"></span>${i + 1}. ${s.label}: ${why}
+      ${s === hit ? `<i class="sx sx-${s.id}"></i>` : ""}</li>`;
+  }).join("") + (hit ? "" : `<li>No glyph drawn for any step yet: the app would fall back to its current stock icon.</li>`);
+}
+$("#lq").addEventListener("input", renderLookup);
+$("#lc").addEventListener("change", renderLookup);
+
+render(); detail(); renderLookup();
+</script>
+</body>
+</html>

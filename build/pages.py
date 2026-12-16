@@ -1,0 +1,68 @@
+"""Write the review pages: dist/explorer.html and dist/sample.html.
+
+Both are single self-contained files (the font is embedded), so they open
+straight from disk or can be sent to someone.
+"""
+import base64
+import io
+import json
+from pathlib import Path
+
+from fontTools.subset import Options, Subsetter
+from fontTools.ttLib import TTFont
+
+from catalog import COMMON, meta
+
+ROOT = Path(__file__).resolve().parent.parent
+DIST = ROOT / "dist"
+TPL = Path(__file__).parent / "templates"
+
+
+def heading_font_b64():
+    f = TTFont(Path(__file__).parent / "assets" / "ArchivoCondensed-Black.ttf", recalcTimestamp=False)
+    opts = Options()
+    opts.flavor = "woff2"
+    opts.name_IDs = ["*"]
+    sub = Subsetter(opts)
+    sub.populate(text="ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789 ·+-–/&'.,:%()#")
+    sub.subset(f)
+    f.flavor = "woff2"
+    buf = io.BytesIO()
+    f.save(buf)
+    return base64.b64encode(buf.getvalue()).decode()
+
+
+def data(glyphmap):
+    m = meta()
+    rows = []
+    for gid, info in m.items():
+        rows.append({"id": gid, "cp": glyphmap.get(gid), **info})
+    for gid, cp in glyphmap.items():      # drawn but not in any list
+        if gid not in m:
+            rows.append({"id": gid, "cp": cp, "name": gid, "group": "other", "aliases": [],
+                         "equipment": "", "muscles": []})
+    return rows
+
+
+def write(glyphmap):
+    font = base64.b64encode((DIST / "sayso-exercises.woff2").read_bytes()).decode()
+    css = (DIST / "sayso-exercises.css").read_text()
+    css = css.replace('url("sayso-exercises.woff2") format("woff2"), url("sayso-exercises.ttf") format("truetype")',
+                      f'url(data:font/woff2;base64,{font}) format("woff2")')
+    subs = {
+        "/*ICONCSS*/": css,
+        "HEADFONT64": heading_font_b64(),
+        "/*DATA*/null": json.dumps(data(glyphmap), separators=(",", ":")),
+        "/*COMMON*/null": json.dumps(COMMON),
+        "/*GLYPHMAP*/null": json.dumps(glyphmap),
+    }
+    for name in ("explorer.html", "sample.html"):
+        html = (TPL / name).read_text()
+        for k, v in subs.items():
+            html = html.replace(k, v)
+        (DIST / name).write_text(html)
+    print("wrote dist/explorer.html, dist/sample.html")
+
+
+if __name__ == "__main__":
+    write(json.loads((DIST / "glyphmap.json").read_text()))

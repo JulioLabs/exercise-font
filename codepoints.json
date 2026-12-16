@@ -1,0 +1,14 @@
+{
+  "back-squat": "e000",
+  "bench-press": "e001",
+  "crow-pose": "e002",
+  "cycling": "e003",
+  "deadlift": "e004",
+  "downward-dog": "e005",
+  "overhead-press": "e006",
+  "plank": "e007",
+  "pull-up": "e008",
+  "running": "e009",
+  "swimming": "e00a",
+  "warrior-2": "e00b"
+}
