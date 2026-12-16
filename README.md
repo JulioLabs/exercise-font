@@ -15,10 +15,9 @@ anything else that can load a TTF or WOFF2.
   (Private Use Area, from U+E000).
 - **Free to use.** The font is under the SIL Open Font License 1.1 and the code under MIT.
 
-> **Status: 20 glyphs**: the first 12 exercises plus 8 fallback icons. About
-> 200 more are planned: the full strength, yoga, cardio, mobility, sport and
-> dance catalog, and common activities (padel, boxing, tango…). New icons will
-> get new code points, and existing ones won't change.
+<!-- STATUS:START -->
+> **Status: 95 of 224 glyphs drawn.** The rest of the catalog (yoga, cardio, mobility, sport, dance) and the common activities (padel, boxing, tango…) are on the way. New icons get new code points; existing ones never change.
+<!-- STATUS:END -->
 
 ## Try the demo
 
@@ -160,35 +159,122 @@ each icon is.
 
 ## Icons
 
-**Exercises**
+<!-- ICONS:START -->
+**Strength** (81 of 81)
 
-| Icon | Name | Code point |
+| Name | Class / glyph name | Code point |
 |---|---|---|
-| back squat | `back-squat` | `U+E000` |
-| bench press | `bench-press` | `U+E001` |
-| crow pose | `crow-pose` | `U+E002` |
-| cycling | `cycling` | `U+E003` |
-| deadlift | `deadlift` | `U+E004` |
-| downward dog | `downward-dog` | `U+E005` |
-| overhead press | `overhead-press` | `U+E006` |
-| plank | `plank` | `U+E007` |
-| pull-up | `pull-up` | `U+E008` |
-| running | `running` | `U+E009` |
-| swimming | `swimming` | `U+E00A` |
-| warrior II | `warrior-2` | `U+E00B` |
+| Bench Press | `bench-press` | `U+E001` |
+| Incline Bench Press | `incline-bench-press` | `U+E03B` |
+| Decline Bench Press | `decline-bench-press` | `U+E027` |
+| Dumbbell Bench Press | `dumbbell-bench-press` | `U+E029` |
+| Incline Dumbbell Press | `incline-dumbbell-press` | `U+E03C` |
+| Dumbbell Fly | `dumbbell-fly` | `U+E02B` |
+| Cable Crossover | `cable-crossover` | `U+E01D` |
+| Pec Deck | `pec-deck` | `U+E048` |
+| Machine Chest Press | `chest-press-machine` | `U+E020` |
+| Push-Up | `push-up` | `U+E04A` |
+| Dip | `dip` | `U+E028` |
+| Overhead Press | `overhead-press` | `U+E006` |
+| Dumbbell Shoulder Press | `dumbbell-shoulder-press` | `U+E02D` |
+| Arnold Press | `arnold-press` | `U+E015` |
+| Lateral Raise | `lateral-raise` | `U+E040` |
+| Front Raise | `front-raise` | `U+E030` |
+| Rear Delt Fly | `rear-delt-fly` | `U+E04B` |
+| Face Pull | `face-pull` | `U+E02E` |
+| Upright Row | `upright-row` | `U+E05D` |
+| Shrug | `shrug` | `U+E050` |
+| Deadlift | `deadlift` | `U+E004` |
+| Sumo Deadlift | `sumo-deadlift` | `U+E057` |
+| Romanian Deadlift | `romanian-deadlift` | `U+E04C` |
+| Trap Bar Deadlift | `trap-bar-deadlift` | `U+E05A` |
+| Pull-Up | `pull-up` | `U+E008` |
+| Chin-Up | `chin-up` | `U+E021` |
+| Lat Pulldown | `lat-pulldown` | `U+E03F` |
+| Barbell Row | `barbell-row` | `U+E018` |
+| Dumbbell Row | `dumbbell-row` | `U+E02C` |
+| Seated Cable Row | `seated-cable-row` | `U+E04E` |
+| T-Bar Row | `t-bar-row` | `U+E058` |
+| Inverted Row | `inverted-row` | `U+E03D` |
+| Back Extension | `back-extension` | `U+E016` |
+| Good Morning | `good-morning` | `U+E034` |
+| Barbell Curl | `barbell-curl` | `U+E017` |
+| Dumbbell Curl | `dumbbell-curl` | `U+E02A` |
+| Hammer Curl | `hammer-curl` | `U+E036` |
+| Preacher Curl | `preacher-curl` | `U+E049` |
+| Cable Curl | `cable-curl` | `U+E01F` |
+| Tricep Pushdown | `tricep-pushdown` | `U+E05B` |
+| Skull Crusher | `skull-crusher` | `U+E053` |
+| Overhead Tricep Extension | `overhead-tricep-extension` | `U+E047` |
+| Close-Grip Bench Press | `close-grip-bench-press` | `U+E024` |
+| Wrist Curl | `wrist-curl` | `U+E05E` |
+| Back Squat | `back-squat` | `U+E000` |
+| Front Squat | `front-squat` | `U+E031` |
+| Goblet Squat | `goblet-squat` | `U+E033` |
+| Bodyweight Squat | `bodyweight-squat` | `U+E019` |
+| Hack Squat | `hack-squat` | `U+E035` |
+| Leg Press | `leg-press` | `U+E043` |
+| Bulgarian Split Squat | `bulgarian-split-squat` | `U+E01B` |
+| Lunge | `lunge` | `U+E044` |
+| Step-Up | `step-up` | `U+E056` |
+| Leg Extension | `leg-extension` | `U+E042` |
+| Leg Curl | `leg-curl` | `U+E041` |
+| Hip Thrust | `hip-thrust` | `U+E03A` |
+| Glute Bridge | `glute-bridge` | `U+E032` |
+| Hip Abduction | `hip-abduction` | `U+E038` |
+| Hip Adduction | `hip-adduction` | `U+E039` |
+| Standing Calf Raise | `standing-calf-raise` | `U+E055` |
+| Seated Calf Raise | `seated-calf-raise` | `U+E04F` |
+| Kettlebell Swing | `kettlebell-swing` | `U+E03E` |
+| Turkish Get-Up | `turkish-get-up` | `U+E05C` |
+| Power Clean | `clean` | `U+E022` |
+| Clean and Jerk | `clean-and-jerk` | `U+E023` |
+| Snatch | `snatch` | `U+E054` |
+| Thruster | `thruster` | `U+E059` |
+| Farmer's Walk | `farmers-walk` | `U+E02F` |
+| Burpee | `burpee` | `U+E01C` |
+| Box Jump | `box-jump` | `U+E01A` |
+| Muscle-Up | `muscle-up` | `U+E046` |
+| Plank | `plank` | `U+E007` |
+| Side Plank | `side-plank` | `U+E051` |
+| Crunch | `crunch` | `U+E025` |
+| Sit-Up | `sit-up` | `U+E052` |
+| Hanging Leg Raise | `hanging-leg-raise` | `U+E037` |
+| Russian Twist | `russian-twist` | `U+E04D` |
+| Ab Wheel Rollout | `ab-wheel-rollout` | `U+E014` |
+| Cable Crunch | `cable-crunch` | `U+E01E` |
+| Mountain Climber | `mountain-climber` | `U+E045` |
+| Dead Bug | `dead-bug` | `U+E026` |
 
-**Fallbacks**: for exercises without their own icon (see the lookup order above)
+**Yoga** (3 of 70)
 
-| Use for | Name | Code point |
+| Name | Class / glyph name | Code point |
 |---|---|---|
-| generic cardio | `category-cardio` | `U+E00C` |
-| generic dance | `category-dance` | `U+E00D` |
-| stretching / mobility | `category-mobility` | `U+E00E` |
-| anything else | `category-other` | `U+E00F` |
-| generic sport | `category-sport` | `U+E010` |
-| generic lift | `category-strength` | `U+E011` |
-| generic yoga | `category-yoga` | `U+E012` |
-| your own exercise | `custom-exercise` | `U+E013` |
+| Downward-Facing Dog | `downward-dog` | `U+E005` |
+| Warrior II | `warrior-2` | `U+E00B` |
+| Crow Pose | `crow-pose` | `U+E002` |
+
+**Cardio** (3 of 14)
+
+| Name | Class / glyph name | Code point |
+|---|---|---|
+| Running | `running` | `U+E009` |
+| Cycling | `cycling` | `U+E003` |
+| Swimming | `swimming` | `U+E00A` |
+
+**Fallbacks** (8 of 8)
+
+| Name | Class / glyph name | Code point |
+|---|---|---|
+| Category strength | `category-strength` | `U+E011` |
+| Category cardio | `category-cardio` | `U+E00C` |
+| Category yoga | `category-yoga` | `U+E012` |
+| Category mobility | `category-mobility` | `U+E00E` |
+| Category sport | `category-sport` | `U+E010` |
+| Category dance | `category-dance` | `U+E00D` |
+| Category other | `category-other` | `U+E00F` |
+| Custom exercise | `custom-exercise` | `U+E013` |
+<!-- ICONS:END -->
 
 Check legibility at small sizes in [`contact-sheet-16.png`](contact-sheet-16.png) (24 and 16 px).
 

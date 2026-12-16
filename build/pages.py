@@ -74,7 +74,36 @@ def write(glyphmap):
             link = "" if inline else '<link rel="stylesheet" href="../dist/sayso-exercises.css">'
             html = html.replace("<!--ICONLINK-->", link).replace("SAMPLEHREF", names["sample.html"])
             (folder / out).write_text(html)
-    print("wrote dist/explorer.html, dist/sample.html, demo/index.html, demo/explorer.html")
+    readme(glyphmap)
+    print("wrote dist/explorer.html, dist/sample.html, demo/index.html, demo/explorer.html, README tables")
+
+
+def readme(glyphmap):
+    """Rewrite the generated parts of README.md: the status line and icon tables."""
+    import re
+    from catalog import CATALOG, FALLBACKS, groups
+    path = ROOT / "README.md"
+    text = path.read_text()
+    names = {e["id"]: e["name"] for e in CATALOG}
+    total = sum(len(ids) for _, ids in groups())
+    lines = []
+    for heading, ids in groups():
+        drawn = [i for i in ids if i in glyphmap]
+        if not drawn:
+            continue
+        lines += ["", f"**{heading.capitalize()}** ({len(drawn)} of {len(ids)})", "",
+                  "| Name | Class / glyph name | Code point |", "|---|---|---|"]
+        for i in drawn:
+            label = names.get(i, i.replace("-", " ").capitalize())
+            lines.append(f"| {label} | `{i}` | `U+{glyphmap[i]:04X}` |")
+    status = (f"> **Status: {len(glyphmap)} of {total} glyphs drawn.** The rest of the catalog "
+              "(yoga, cardio, mobility, sport, dance) and the common activities (padel, boxing, "
+              "tango…) are on the way. New icons get new code points; existing ones never change.")
+    text = re.sub(r"<!-- ICONS:START -->.*?<!-- ICONS:END -->",
+                  "<!-- ICONS:START -->" + "\n".join(lines) + "\n<!-- ICONS:END -->", text, flags=re.S)
+    text = re.sub(r"<!-- STATUS:START -->.*?<!-- STATUS:END -->",
+                  "<!-- STATUS:START -->\n" + status + "\n<!-- STATUS:END -->", text, flags=re.S)
+    path.write_text(text)
 
 
 if __name__ == "__main__":

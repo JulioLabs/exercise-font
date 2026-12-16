@@ -247,3 +247,7 @@ def custom_exercise():
     f, j = figure(hip, arms=((-62, -30),), legs=((-95, -90), (-85, -90)))
     plus = [("line", [(17.0, 4.6), (17.0, 11.4)]), ("line", [(13.6, 8.0), (20.4, 8.0)])]
     return f + plus
+
+
+# category files register into GLYPHS on import
+import glyphs_strength  # noqa: E402,F401

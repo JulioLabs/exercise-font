@@ -53,6 +53,7 @@ so a new drawing can't drift from them.
 | part | how |
 |---|---|
 | barbell | bar (11.2 long) + two plates (4 tall strokes, 1 in from the ends). Drawn across the picture even in side view: it is the reading everyone knows, and a side-on plate disc reads as a second head. Overhead and back-squat versions may use a longer bar so the plates clear the hands. |
+| barbell, end-on | a plate ring (Ø 6.8, hole 2.8). Only when a bar drawn across would cut through the figure in side view: front squat and power clean (bar racked at the front of the shoulders). |
 | dumbbell | 3.2 handle + two 3.6 bells, centred on the hand |
 | kettlebell | Ø 5.4 bell + a half-ring handle |
 | cable | a pulley (filled Ø 3) and a straight line to the handle |
@@ -61,6 +62,9 @@ so a new drawing can't drift from them.
 | mat / floor | one line at y = 21, x 3 → 21; used for floor and yoga work |
 | fixed bar | one horizontal line (pull-up bar) |
 | wheel | a ring (bikes); stroke 2, hole ≥ 4 |
+| box / step | top edge and two sides to the floor (box jump, step-up, calf raise) |
+| roller | a filled Ø 3 dot: a machine pad seen end-on (leg extension, leg curl) |
+| motion mark | a small chevron, used only where the movement itself is the identity and no pose can show it: shrug (up), calf raises (up), hip abduction (out) / adduction (in), close-grip bench (in), Russian twist (down to the side) |
 
 ## What to show
 

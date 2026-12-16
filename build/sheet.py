@@ -81,22 +81,22 @@ def sheet(sizes, out, cell_w, title):
 
 
 def zoom(ids):
+    """A preview grid: each glyph big (on the 24 grid), at 24 px and at 16 px."""
     gm = glyphmap()
-    ids = ids or list(gm)
-    S = 144
-    w = len(ids) * (S + 24 + 24 + 16 + 40) + 20
-    im = Image.new("RGB", (w, S + 60), GRAPHITE)
+    ids = [i for i in (ids or list(gm)) if i in gm]
+    S, cols = 120, 6
+    cw, ch = S + 70, S + 34
+    rows = (len(ids) + cols - 1) // cols
+    im = Image.new("RGB", (cols * cw + 20, rows * ch + 20), GRAPHITE)
     d = ImageDraw.Draw(im)
     lf = ImageFont.truetype(LABEL_FONT, 12)
-    x = 20
-    for gid in ids:
-        big = render_icon(gm[gid], S, CHALK, (0x2A, 0x2E, 0x35))
-        im.paste(big, (x, 20))
-        im.paste(render_icon(gm[gid], 24, CHALK, GRAPHITE), (x + S + 10, 20))
-        im.paste(render_icon(gm[gid], 16, CHALK, GRAPHITE), (x + S + 10, 54))
-        d.text((x, S + 28), gid, font=lf, fill=MUTED)
-        x += S + 24 + 24 + 16 + 40 - 30
-    out = Path(sys.argv[0]).resolve().parent.parent / ".zoom.png"
+    for n, gid in enumerate(ids):
+        x, y = 20 + (n % cols) * cw, 14 + (n // cols) * ch
+        im.paste(render_icon(gm[gid], S, CHALK, (0x2A, 0x2E, 0x35)), (x, y))
+        im.paste(render_icon(gm[gid], 24, CHALK, GRAPHITE), (x + S + 8, y))
+        im.paste(render_icon(gm[gid], 16, CHALK, GRAPHITE), (x + S + 8, y + 34))
+        d.text((x, y + S + 3), gid, font=lf, fill=MUTED)
+    out = ROOT / ".zoom.png"
     im.save(out)
     print(out)
 

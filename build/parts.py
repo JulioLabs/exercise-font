@@ -144,10 +144,29 @@ def dumbbell(c, angle=0, half=1.6, bell=1.8):
     return out
 
 
-def kettlebell(handle):
-    """A kettlebell hanging from `handle` (the hand position)."""
+def kettlebell(handle, up=False):
+    """A kettlebell held at `handle` (the hand), bell below; up=True puts the
+    bell above the hand (pressed overhead)."""
     x, y = handle
+    if up:
+        return [("arc", (x, y - 2.4), 2.4, 180, 360), ("dot", (x, y - 4.4), 2.7)]
     return [("arc", (x, y + 2.4), 2.4, 0, 180), ("dot", (x, y + 4.4), 2.7)]
+
+
+def chevron(c, angle, size=1.7):
+    """A motion mark: a small V pointing in `angle` (shrug up, squeeze in...)."""
+    tip = step(c, angle, size * 0.5)
+    return [("line", [step(tip, angle + 135, size), tip, step(tip, angle - 135, size)])]
+
+
+def box(x0, x1, top):
+    """A plyo box / step: top edge and two sides down to the floor."""
+    return [("line", [(x0, FLOOR), (x0, top), (x1, top), (x1, FLOOR)])]
+
+
+def roller(c):
+    """A machine pad seen end-on (leg extension / curl roller)."""
+    return [("dot", c, 1.5)]
 
 
 def bench(x0, x1, y, legs=None):

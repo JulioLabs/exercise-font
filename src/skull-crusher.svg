@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24">
+<g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M6.533 17L17.333 17"/>
+<path d="M8.333 17L8.333 21"/>
+<path d="M15.533 17L15.533 21"/>
+<path d="M16.533 14L12.133 14"/>
+<circle cx="9.533" cy="14" r="1.8" fill="currentColor" stroke="none"/>
+<path d="M12.133 14L11.836 10.613L8.649 9.759"/>
+<path d="M16.533 14L18.342 16.879L20.151 19.757"/>
+<path d="M3.849 9.759L13.449 9.759"/>
+<path d="M4.849 7.959L4.849 11.559"/>
+<path d="M12.449 7.959L12.449 11.559"/>
+</g>
+</svg>
