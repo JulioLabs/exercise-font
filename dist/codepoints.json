@@ -222,5 +222,15 @@
   "walking": "e0dc",
   "waltz": "e0dd",
   "wrestling": "e0de",
-  "zumba": "e0df"
+  "zumba": "e0df",
+  "aikido": "e0e0",
+  "capoeira": "e0e1",
+  "category-combat": "e0e2",
+  "fencing": "e0e3",
+  "jujitsu": "e0e4",
+  "kendo": "e0e5",
+  "krav-maga": "e0e6",
+  "kung-fu": "e0e7",
+  "punching-bag": "e0e8",
+  "sumo": "e0e9"
 }

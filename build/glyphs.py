@@ -230,6 +230,13 @@ def category_dance():
     return f
 
 
+@glyph("category-combat")
+def category_combat():
+    # a boxing glove: the fist, the thumb tucked against it, a laced cuff below
+    return [("dot", (13.0, 8.8), 5.4), ("dot", (7.4, 11.6), 2.4),
+            ("line", [(8.4, 17.0), (17.0, 17.0)]), ("line", [(8.4, 19.8), (17.0, 19.8)])]
+
+
 @glyph("category-other")
 def category_other():
     # a star jump: arms and legs spread (front view)

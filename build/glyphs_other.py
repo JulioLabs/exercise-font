@@ -539,6 +539,96 @@ def bjj():
     return mat() + bottom + top
 
 
+@glyph("jujitsu")
+def jujitsu():
+    # hip throw: the thrower bent forward, the partner going over, head first
+    thrower, j = figure((8.0, STAND + 0.6), torso=30, head=-30, arms=((60, 120),),
+                        legs=(("to", (10.6, FLOOR), 1), ("to", (5.0, FLOOR), -1)))
+    over, _ = figure((7.6, 5.0), torso=-6, head=-6, arms=((-110, -80),),
+                     legs=((165, 140),))
+    return thrower + over
+
+
+@glyph("aikido")
+def aikido():
+    # a wrist lock: one person leads the arm down in an arc, the other folds forward
+    tori, j = figure((6.6, STAND), torso=94, head=84, arms=(("to", (12.6, 14.4), 1),),
+                     legs=((-70, -96), (-110, -96)))
+    h = j["hands"][0]
+    uke, _ = figure((17.8, STAND), torso=150, head=200, arms=(("to", (h[0] + 0.6, h[1] - 0.6), -1),),
+                    legs=((-80, -94), (-100, -94)))
+    return tori + uke + [("arc", (12.0, 12.6), 5.6, 60, 120)]
+
+
+@glyph("kung-fu")
+def kung_fu():
+    # horse stance, front view: one palm pushed out to the side, the other fist at the hip
+    hip = (10.4, STAND + 2.6)
+    f, j = figure(hip, front=True, arms=((-120, 30), (0, 0)),
+                  legs=(("to", (4.6, FLOOR), 1), ("to", (16.2, FLOOR), -1)))
+    h = j["hands"][1]
+    return f + [("line", [(h[0], h[1] - 1.4), (h[0], h[1] + 1.4)])]
+
+
+@glyph("capoeira")
+def capoeira():
+    # au: a slow cartwheel, hands on the floor, legs split wide above
+    hip = (12.0, 9.0)
+    f, j = figure(hip, front=True, torso=-90, head=-90, arms=((-128, -112), (-52, -68)),
+                  legs=((140, 150), (40, 30)))
+    return f + [("line", [(5.0, FLOOR), (19.0, FLOOR)])]
+
+
+@glyph("krav-maga")
+def krav_maga():
+    # one forearm up to block, the other driving a palm strike, impact marks at the palm
+    hip = (9.4, STAND)
+    f, j = figure(hip, torso=86, head=78, arms=((60, 130), (0, 4)),
+                  legs=((-70, -96), (-112, -96)))
+    h = j["hands"][1]
+    return f + [("line", [step(h, a, 1.6), step(h, a, 2.8)]) for a in (40, 0, -40)]
+
+
+@glyph("kendo")
+def kendo():
+    # stepping in with the sword raised for a head strike
+    hip = (7.6, STAND)
+    f, j = figure(hip, torso=86, head=74, arms=((20, 40),),
+                  legs=((-66, -96), (-112, -96)))
+    h = j["hands"][0]
+    return f + [("line", [step(h, 215, 1.6), step(h, 35, 7.0)])]
+
+
+@glyph("fencing")
+def fencing():
+    # the lunge: front knee over the foot, sword arm straight, back arm curved up
+    hip = (8.6, STAND + 2.6)
+    f, j = figure(hip, torso=84, head=80, arms=((4, 4), (140, 70)),
+                  legs=(("to", (13.0, FLOOR), 1), ("to", (2.8, FLOOR), -1)))
+    h = j["hands"][0]
+    return f + [("line", [h, step(h, 0, 6.6)]), ("line", [(h[0] + 0.6, h[1] - 1.3), (h[0] + 0.6, h[1] + 1.3)])]
+
+
+@glyph("sumo")
+def sumo():
+    # front view: the low, wide stance, hands on the knees, the belt at the hips
+    hip = (12.0, FLOOR - SHIN - 1.0)
+    f, j = figure(hip, front=True, arms=(("to", (8.4, hip[1] + 0.6), 1), ("to", (15.6, hip[1] + 0.6), -1)),
+                  legs=((205, -112), (-25, -68)))
+    return f + [("line", [(9.4, hip[1] - 0.6), (14.6, hip[1] - 0.6)])]
+
+
+@glyph("punching-bag")
+def punching_bag():
+    # a heavy bag on a chain, a gloved punch landing on it
+    bag = [("line", [(17.6, 7.6), (17.6, 17.0)])] + [("dot", (17.6, y), 2.6) for y in (9.0, 11.4, 13.8, 16.0)]
+    chain = [("line", [(17.6, 2.4), (17.6, 6.4)])]
+    hip = (8.6, STAND)
+    f, j = figure(hip, torso=84, head=74, arms=(("to", (14.6, 11.0), -1), (-60, 100)),
+                  legs=((-70, -96), (-112, -96)))
+    return bag + chain + f + gloves(j)
+
+
 # ---- common: ball and racket sports -----------------------------------------------------------
 
 @glyph("soccer")

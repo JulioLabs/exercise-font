@@ -222,5 +222,15 @@
   "walking": 57564,
   "waltz": 57565,
   "wrestling": 57566,
-  "zumba": 57567
+  "zumba": 57567,
+  "aikido": 57568,
+  "capoeira": 57569,
+  "category-combat": 57570,
+  "fencing": 57571,
+  "jujitsu": 57572,
+  "kendo": 57573,
+  "krav-maga": 57574,
+  "kung-fu": 57575,
+  "punching-bag": 57576,
+  "sumo": 57577
 }

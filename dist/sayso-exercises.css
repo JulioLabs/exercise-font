@@ -236,3 +236,13 @@
 .sx-waltz::before { content: "\e0dd"; }
 .sx-wrestling::before { content: "\e0de"; }
 .sx-zumba::before { content: "\e0df"; }
+.sx-aikido::before { content: "\e0e0"; }
+.sx-capoeira::before { content: "\e0e1"; }
+.sx-category-combat::before { content: "\e0e2"; }
+.sx-fencing::before { content: "\e0e3"; }
+.sx-jujitsu::before { content: "\e0e4"; }
+.sx-kendo::before { content: "\e0e5"; }
+.sx-krav-maga::before { content: "\e0e6"; }
+.sx-kung-fu::before { content: "\e0e7"; }
+.sx-punching-bag::before { content: "\e0e8"; }
+.sx-sumo::before { content: "\e0e9"; }

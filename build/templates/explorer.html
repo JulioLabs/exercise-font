@@ -176,7 +176,7 @@ const DATA = /*DATA*/null;
 const COMMON = /*COMMON*/null;
 const GROUPS = [
   ["all", "All"], ["strength", "Strength"], ["yoga", "Yoga"], ["cardio", "Cardio"],
-  ["mobility", "Mobility"], ["sport", "Sport"], ["dance", "Dance"],
+  ["mobility", "Mobility"], ["sport", "Sport"], ["dance", "Dance"], ["combat", "Combat"],
   ["common", "Common activities"], ["fallback", "Fallbacks"]];
 const COLOURS = [
   ["chalk", "#F2F1EC"], ["lime", "#C8F53D"], ["strength", "#E0393E"], ["cardio", "#2F6FE0"],
@@ -304,7 +304,7 @@ function toast(t) { const el = $("#toast"); el.textContent = t; el.classList.add
 
 // ---- lookup: the order the app will use ----------------------------------
 const norm = s => s.toLowerCase().replace(/[’']/g, "").replace(/[^a-z0-9]+/g, " ").trim();
-const catalog = DATA.filter(d => !["common", "fallback"].includes(d.group));
+const catalog = DATA.filter(d => !["common", "combat", "fallback"].includes(d.group));
 function lookup(name, category) {
   const n = norm(name), slug = n.replace(/ /g, "-");
   const steps = [];
@@ -313,7 +313,7 @@ function lookup(name, category) {
   const words = Object.values(COMMON).flat().sort((a, b) => b.length - a.length);
   const w = words.find(id => (" " + n + " ").includes(" " + id.replace(/-/g, " ") + " "));
   steps.push({ label: "common-activity word", id: w });
-  const fb = "category-" + (["strength","cardio","yoga","mobility","sport","dance"].includes(category) ? category : "other");
+  const fb = "category-" + (["strength","cardio","yoga","mobility","sport","dance","combat"].includes(category) ? category : "other");
   steps.push({ label: "category fallback", id: fb });
   steps.push({ label: "custom exercise", id: "custom-exercise" });
   const hit = steps.find(s => s.id && byId[s.id] && byId[s.id].cp != null);

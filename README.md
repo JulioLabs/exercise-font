@@ -16,7 +16,7 @@ anything else that can load a TTF or WOFF2.
 - **Free to use.** The font is under the SIL Open Font License 1.1 and the code under MIT.
 
 <!-- STATUS:START -->
-> **Status: all 224 glyphs drawn.** The whole catalog, the common activities and the fallbacks. New icons get new code points; existing ones never change.
+> **Status: all 234 glyphs drawn.** The whole catalog, the common activities and the fallbacks. New icons get new code points; existing ones never change.
 <!-- STATUS:END -->
 
 ## Try the demo
@@ -70,9 +70,16 @@ font, so you can switch to the full font later without changing your markup.
 | Mobility | 5 | [`sayso-exercises-mobility.zip`](https://github.com/JulioLabs/exercise-font/releases/latest/download/sayso-exercises-mobility.zip) |
 | Sport | 30 | [`sayso-exercises-sport.zip`](https://github.com/JulioLabs/exercise-font/releases/latest/download/sayso-exercises-sport.zip) |
 | Dance | 15 | [`sayso-exercises-dance.zip`](https://github.com/JulioLabs/exercise-font/releases/latest/download/sayso-exercises-dance.zip) |
+| Combat | 21 | [`sayso-exercises-combat.zip`](https://github.com/JulioLabs/exercise-font/releases/latest/download/sayso-exercises-combat.zip) |
 
-Each category font includes the common activities of that kind (boxing and padel
-are in sport, tango in dance, meditation in yoga), that category's fallback icon
+Combat covers martial arts and fight sports: boxing, kickboxing, Muay Thai,
+karate, judo, jujitsu, Brazilian jiu-jitsu, taekwondo, MMA, wrestling, aikido,
+kung fu, capoeira, Krav Maga, kendo, fencing, sumo and the punching bag. The
+sport font still carries the nine combat icons it had in v0.2.0, so upgrading
+never takes an icon away.
+
+Each category font includes the common activities of that kind (padel is in sport,
+boxing in combat, tango in dance, meditation in yoga), that category's fallback icon
 and `custom-exercise`. Its family name is `SaysoExercises<Category>` (for example
 `SaysoExercisesYoga`). All of them use the `.sx` class, so load **one** category
 stylesheet per page; if you need icons from two categories, use the full font.
@@ -96,12 +103,12 @@ change size and colour, mirror icons, and copy ready-made snippets.
 
 ```html
 <link rel="stylesheet"
-      href="https://cdn.jsdelivr.net/gh/JulioLabs/exercise-font@v0.2.0/dist/sayso-exercises.css">
+      href="https://cdn.jsdelivr.net/gh/JulioLabs/exercise-font@v0.3.0/dist/sayso-exercises.css">
 
 <i class="sx sx-bench-press"></i> Bench press
 ```
 
-Pin the version tag (`@v0.2.0`) so an update never changes your page by surprise.
+Pin the version tag (`@v0.3.0`) so an update never changes your page by surprise.
 
 ### Self-hosted
 
@@ -398,7 +405,30 @@ each icon is.
 | Kizomba | `kizomba` | `U+E0BE` |
 | Bollywood Dance | `bollywood-dance` | `U+E0AA` |
 
-**Common activities** (33 of 33)
+**Combat** (18 of 18)
+
+| Name | Class / glyph name | Code point |
+|---|---|---|
+| Boxing | `boxing` | `U+E0AC` |
+| Kickboxing | `kickboxing` | `U+E0BD` |
+| Muay thai | `muay-thai` | `U+E0C3` |
+| Karate | `karate` | `U+E0BB` |
+| Judo | `judo` | `U+E0B9` |
+| Bjj | `bjj` | `U+E0A9` |
+| Taekwondo | `taekwondo` | `U+E0D5` |
+| Mma | `mma` | `U+E0C2` |
+| Wrestling | `wrestling` | `U+E0DE` |
+| Jujitsu | `jujitsu` | `U+E0E4` |
+| Aikido | `aikido` | `U+E0E0` |
+| Kung fu | `kung-fu` | `U+E0E7` |
+| Capoeira | `capoeira` | `U+E0E1` |
+| Krav maga | `krav-maga` | `U+E0E6` |
+| Kendo | `kendo` | `U+E0E5` |
+| Fencing | `fencing` | `U+E0E3` |
+| Sumo | `sumo` | `U+E0E9` |
+| Punching bag | `punching-bag` | `U+E0E8` |
+
+**Common activities** (24 of 24)
 
 | Name | Class / glyph name | Code point |
 |---|---|---|
@@ -412,15 +442,6 @@ each icon is.
 | Trek | `trek` | `U+E0DA` |
 | Spin bike | `spin-bike` | `U+E0CD` |
 | Tabata | `tabata` | `U+E0D3` |
-| Boxing | `boxing` | `U+E0AC` |
-| Kickboxing | `kickboxing` | `U+E0BD` |
-| Muay thai | `muay-thai` | `U+E0C3` |
-| Karate | `karate` | `U+E0BB` |
-| Judo | `judo` | `U+E0B9` |
-| Bjj | `bjj` | `U+E0A9` |
-| Taekwondo | `taekwondo` | `U+E0D5` |
-| Mma | `mma` | `U+E0C2` |
-| Wrestling | `wrestling` | `U+E0DE` |
 | Soccer | `soccer` | `U+E0CC` |
 | Futsal | `futsal` | `U+E0B4` |
 | Table tennis | `table-tennis` | `U+E0D4` |
@@ -436,7 +457,7 @@ each icon is.
 | Meditation | `meditation` | `U+E0C1` |
 | Breathing | `breathing` | `U+E0AD` |
 
-**Fallbacks** (8 of 8)
+**Fallbacks** (9 of 9)
 
 | Name | Class / glyph name | Code point |
 |---|---|---|
@@ -446,6 +467,7 @@ each icon is.
 | Category mobility | `category-mobility` | `U+E00E` |
 | Category sport | `category-sport` | `U+E010` |
 | Category dance | `category-dance` | `U+E00D` |
+| Category combat | `category-combat` | `U+E0E2` |
 | Category other | `category-other` | `U+E00F` |
 | Custom exercise | `custom-exercise` | `U+E013` |
 <!-- ICONS:END -->
