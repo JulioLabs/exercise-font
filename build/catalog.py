@@ -30,6 +30,16 @@ def groups():
     return out
 
 
+def categories():
+    """{category: [ids]} for the per-category fonts: the catalog entries, the common
+    activities of that kind, that category's fallback icon and custom-exercise."""
+    out = {}
+    for cat in ORDER:
+        ids = [e["id"] for e in CATALOG if e["category"] == cat] + COMMON.get(cat, [])
+        out[cat] = ids + [f"category-{cat}", "custom-exercise"]
+    return out
+
+
 def meta():
     """id -> {name, category, aliases, kind} for the explorer."""
     m = {}

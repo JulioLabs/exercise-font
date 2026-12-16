@@ -1,0 +1,23 @@
+{
+  "cycling": 57347,
+  "running": 57353,
+  "swimming": 57354,
+  "category-cardio": 57356,
+  "custom-exercise": 57363,
+  "assault-bike": 57506,
+  "elliptical": 57521,
+  "hiit": 57526,
+  "hiking": 57527,
+  "jump-rope": 57530,
+  "marathon": 57535,
+  "rowing": 57543,
+  "spin-bike": 57549,
+  "sprint": 57550,
+  "stair-climber": 57552,
+  "stationary-bike": 57553,
+  "tabata": 57555,
+  "treadmill": 57560,
+  "treadmill-walk": 57561,
+  "trek": 57562,
+  "walking": 57564
+}

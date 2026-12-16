@@ -16,7 +16,7 @@ anything else that can load a TTF or WOFF2.
 - **Free to use.** The font is under the SIL Open Font License 1.1 and the code under MIT.
 
 <!-- STATUS:START -->
-> **Status: 95 of 224 glyphs drawn.** The rest of the catalog (yoga, cardio, mobility, sport, dance) and the common activities (padel, boxing, tango…) are on the way. New icons get new code points; existing ones never change.
+> **Status: all 224 glyphs drawn.** The whole catalog, the common activities and the fallbacks. New icons get new code points; existing ones never change.
 <!-- STATUS:END -->
 
 ## Try the demo
@@ -55,6 +55,31 @@ font files attached. These links always point to the latest release:
 | [`codepoints.json`](https://github.com/JulioLabs/exercise-font/releases/latest/download/codepoints.json) | the same in hex, the permanent record |
 | [`sayso-exercises.zip`](https://github.com/JulioLabs/exercise-font/releases/latest/download/sayso-exercises.zip) | all of the above, the explorer and the licence |
 
+### One category only
+
+If you only need one kind of activity, take the font for that category. It is
+much smaller. Each zip holds the `.ttf`, `.woff2`, `.css`, a glyph map and the
+licence. The icons keep the **same code points and class names** as in the full
+font, so you can switch to the full font later without changing your markup.
+
+| Category | Icons | Download |
+|---|---|---|
+| Strength | 83 | [`sayso-exercises-strength.zip`](https://github.com/JulioLabs/exercise-font/releases/latest/download/sayso-exercises-strength.zip) |
+| Yoga | 74 | [`sayso-exercises-yoga.zip`](https://github.com/JulioLabs/exercise-font/releases/latest/download/sayso-exercises-yoga.zip) |
+| Cardio | 21 | [`sayso-exercises-cardio.zip`](https://github.com/JulioLabs/exercise-font/releases/latest/download/sayso-exercises-cardio.zip) |
+| Mobility | 5 | [`sayso-exercises-mobility.zip`](https://github.com/JulioLabs/exercise-font/releases/latest/download/sayso-exercises-mobility.zip) |
+| Sport | 30 | [`sayso-exercises-sport.zip`](https://github.com/JulioLabs/exercise-font/releases/latest/download/sayso-exercises-sport.zip) |
+| Dance | 15 | [`sayso-exercises-dance.zip`](https://github.com/JulioLabs/exercise-font/releases/latest/download/sayso-exercises-dance.zip) |
+
+Each category font includes the common activities of that kind (boxing and padel
+are in sport, tango in dance, meditation in yoga), that category's fallback icon
+and `custom-exercise`. Its family name is `SaysoExercises<Category>` (for example
+`SaysoExercisesYoga`). All of them use the `.sx` class, so load **one** category
+stylesheet per page; if you need icons from two categories, use the full font.
+They are also in the repo under
+[`dist/categories/`](dist/categories/), so the CDN link below works with
+`dist/categories/sayso-exercises-yoga.css` too.
+
 From a script:
 
 ```sh
@@ -71,12 +96,12 @@ change size and colour, mirror icons, and copy ready-made snippets.
 
 ```html
 <link rel="stylesheet"
-      href="https://cdn.jsdelivr.net/gh/JulioLabs/exercise-font@v0.1.0/dist/sayso-exercises.css">
+      href="https://cdn.jsdelivr.net/gh/JulioLabs/exercise-font@v0.2.0/dist/sayso-exercises.css">
 
 <i class="sx sx-bench-press"></i> Bench press
 ```
 
-Pin the version tag (`@v0.1.0`) so an update never changes your page by surprise.
+Pin the version tag (`@v0.2.0`) so an update never changes your page by surprise.
 
 ### Self-hosted
 
@@ -246,21 +271,170 @@ each icon is.
 | Mountain Climber | `mountain-climber` | `U+E045` |
 | Dead Bug | `dead-bug` | `U+E026` |
 
-**Yoga** (3 of 70)
+**Yoga** (70 of 70)
 
 | Name | Class / glyph name | Code point |
 |---|---|---|
+| Yoga | `yoga` | `U+E09E` |
+| Vinyasa Yoga | `vinyasa-yoga` | `U+E098` |
+| Hatha Yoga | `hatha-yoga` | `U+E078` |
+| Ashtanga Yoga | `ashtanga-yoga` | `U+E060` |
+| Yin Yoga | `yin-yoga` | `U+E09D` |
+| Restorative Yoga | `restorative-yoga` | `U+E08A` |
+| Power Yoga | `power-yoga` | `U+E088` |
+| Iyengar Yoga | `iyengar-yoga` | `U+E07D` |
+| Hot Yoga | `hot-yoga` | `U+E07C` |
+| Kundalini Yoga | `kundalini-yoga` | `U+E07F` |
+| Yoga Nidra | `yoga-nidra` | `U+E09F` |
+| Sun Salutation A | `sun-salutation-a` | `U+E092` |
+| Sun Salutation B | `sun-salutation-b` | `U+E093` |
+| Moon Salutation | `moon-salutation` | `U+E085` |
 | Downward-Facing Dog | `downward-dog` | `U+E005` |
+| Upward-Facing Dog | `upward-dog` | `U+E097` |
+| Cobra Pose | `cobra-pose` | `U+E06C` |
+| Child's Pose | `childs-pose` | `U+E06B` |
+| Mountain Pose | `mountain-pose` | `U+E086` |
+| Chair Pose | `chair-pose` | `U+E069` |
+| Warrior I | `warrior-1` | `U+E099` |
 | Warrior II | `warrior-2` | `U+E00B` |
+| Warrior III | `warrior-3` | `U+E09A` |
+| Reverse Warrior | `reverse-warrior` | `U+E08B` |
+| Triangle Pose | `triangle-pose` | `U+E096` |
+| Extended Side Angle | `extended-side-angle` | `U+E070` |
+| Half Moon Pose | `half-moon-pose` | `U+E075` |
+| Tree Pose | `tree-pose` | `U+E095` |
+| Eagle Pose | `eagle-pose` | `U+E06F` |
+| Dancer Pose | `dancer-pose` | `U+E06E` |
 | Crow Pose | `crow-pose` | `U+E002` |
+| Side Crow | `side-crow` | `U+E08F` |
+| Headstand | `headstand` | `U+E07A` |
+| Shoulder Stand | `shoulder-stand` | `U+E08E` |
+| Plow Pose | `plow-pose` | `U+E087` |
+| Forearm Stand | `forearm-stand` | `U+E072` |
+| Handstand (Yoga) | `handstand-yoga` | `U+E076` |
+| Wheel Pose | `wheel-pose` | `U+E09B` |
+| Bridge Pose | `bridge-pose` | `U+E066` |
+| Camel Pose | `camel-pose` | `U+E067` |
+| Bow Pose | `bow-pose` | `U+E065` |
+| Locust Pose | `locust-pose` | `U+E082` |
+| Pigeon Pose | `pigeon-pose` | `U+E0A1` |
+| Lizard Pose | `lizard-pose` | `U+E081` |
+| Low Lunge | `low-lunge` | `U+E084` |
+| High Lunge | `high-lunge` | `U+E07B` |
+| Standing Forward Fold | `forward-fold` | `U+E073` |
+| Seated Forward Fold | `seated-forward-fold` | `U+E08C` |
+| Wide-Legged Forward Fold | `wide-legged-forward-fold` | `U+E09C` |
+| Head-to-Knee Pose | `head-to-knee` | `U+E079` |
+| Bound Angle Pose | `bound-angle` | `U+E064` |
+| Happy Baby | `happy-baby` | `U+E077` |
+| Boat Pose | `boat-pose` | `U+E063` |
+| Plank Pose | `yoga-plank` | `U+E0A0` |
+| Chaturanga | `chaturanga` | `U+E06A` |
+| Side Plank Pose | `side-plank-pose` | `U+E090` |
+| Cat-Cow | `cat-cow` | `U+E068` |
+| Seated Twist | `seated-twist` | `U+E08D` |
+| Supine Twist | `supine-twist` | `U+E094` |
+| Lotus Pose | `lotus-pose` | `U+E083` |
+| Garland Pose | `garland-pose` | `U+E074` |
+| Legs Up the Wall | `legs-up-the-wall` | `U+E080` |
+| Fish Pose | `fish-pose` | `U+E071` |
+| Corpse Pose | `corpse-pose` | `U+E06D` |
+| Front Splits | `splits-yoga` | `U+E091` |
+| Pranayama | `pranayama` | `U+E089` |
+| Kapalbhati | `kapalbhati` | `U+E07E` |
+| Alternate Nostril Breathing | `alternate-nostril-breathing` | `U+E05F` |
+| Bhastrika | `bhastrika` | `U+E061` |
+| Bhramari | `bhramari` | `U+E062` |
 
-**Cardio** (3 of 14)
+**Cardio** (14 of 14)
 
 | Name | Class / glyph name | Code point |
 |---|---|---|
 | Running | `running` | `U+E009` |
+| Treadmill Run | `treadmill` | `U+E0D8` |
+| Treadmill Walk | `treadmill-walk` | `U+E0D9` |
+| Walking | `walking` | `U+E0DC` |
+| Hiking | `hiking` | `U+E0B7` |
 | Cycling | `cycling` | `U+E003` |
+| Stationary Bike | `stationary-bike` | `U+E0D1` |
+| Rowing | `rowing` | `U+E0C7` |
 | Swimming | `swimming` | `U+E00A` |
+| Elliptical | `elliptical` | `U+E0B1` |
+| Stair Climber | `stair-climber` | `U+E0D0` |
+| Jump Rope | `jump-rope` | `U+E0BA` |
+| HIIT | `hiit` | `U+E0B6` |
+| Air Bike | `assault-bike` | `U+E0A2` |
+
+**Mobility** (3 of 3)
+
+| Name | Class / glyph name | Code point |
+|---|---|---|
+| Stretching | `stretching` | `U+E0D2` |
+| Foam Rolling | `foam-rolling` | `U+E0B2` |
+| Pilates | `pilates` | `U+E0C6` |
+
+**Sport** (7 of 7)
+
+| Name | Class / glyph name | Code point |
+|---|---|---|
+| Basketball | `basketball` | `U+E0A7` |
+| Football | `football` | `U+E0B3` |
+| Tennis | `tennis` | `U+E0D7` |
+| Badminton | `badminton` | `U+E0A4` |
+| Cricket | `cricket` | `U+E0AF` |
+| Climbing | `climbing` | `U+E0AE` |
+| Martial Arts | `martial-arts` | `U+E0C0` |
+
+**Dance** (8 of 8)
+
+| Name | Class / glyph name | Code point |
+|---|---|---|
+| Bachata | `bachata` | `U+E0A3` |
+| Salsa | `salsa` | `U+E0C8` |
+| Zumba | `zumba` | `U+E0DF` |
+| Hip Hop Dance | `hip-hop-dance` | `U+E0B8` |
+| Ballet | `ballet` | `U+E0A5` |
+| Dance | `dance` | `U+E0B0` |
+| Kizomba | `kizomba` | `U+E0BE` |
+| Bollywood Dance | `bollywood-dance` | `U+E0AA` |
+
+**Common activities** (33 of 33)
+
+| Name | Class / glyph name | Code point |
+|---|---|---|
+| Tango | `tango` | `U+E0D6` |
+| Waltz | `waltz` | `U+E0DD` |
+| Kathak | `kathak` | `U+E0BC` |
+| Bhangra | `bhangra` | `U+E0A8` |
+| Barre | `barre` | `U+E0A6` |
+| Sprint | `sprint` | `U+E0CE` |
+| Marathon | `marathon` | `U+E0BF` |
+| Trek | `trek` | `U+E0DA` |
+| Spin bike | `spin-bike` | `U+E0CD` |
+| Tabata | `tabata` | `U+E0D3` |
+| Boxing | `boxing` | `U+E0AC` |
+| Kickboxing | `kickboxing` | `U+E0BD` |
+| Muay thai | `muay-thai` | `U+E0C3` |
+| Karate | `karate` | `U+E0BB` |
+| Judo | `judo` | `U+E0B9` |
+| Bjj | `bjj` | `U+E0A9` |
+| Taekwondo | `taekwondo` | `U+E0D5` |
+| Mma | `mma` | `U+E0C2` |
+| Wrestling | `wrestling` | `U+E0DE` |
+| Soccer | `soccer` | `U+E0CC` |
+| Futsal | `futsal` | `U+E0B4` |
+| Table tennis | `table-tennis` | `U+E0D4` |
+| Squash | `squash` | `U+E0CF` |
+| Padel | `padel` | `U+E0C4` |
+| Pickleball | `pickleball` | `U+E0C5` |
+| Volleyball | `volleyball` | `U+E0DB` |
+| Golf | `golf` | `U+E0B5` |
+| Bouldering | `bouldering` | `U+E0AB` |
+| Skateboarding | `skateboarding` | `U+E0C9` |
+| Skating | `skating` | `U+E0CA` |
+| Skiing | `skiing` | `U+E0CB` |
+| Meditation | `meditation` | `U+E0C1` |
+| Breathing | `breathing` | `U+E0AD` |
 
 **Fallbacks** (8 of 8)
 

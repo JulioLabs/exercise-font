@@ -96,9 +96,12 @@ def readme(glyphmap):
         for i in drawn:
             label = names.get(i, i.replace("-", " ").capitalize())
             lines.append(f"| {label} | `{i}` | `U+{glyphmap[i]:04X}` |")
-    status = (f"> **Status: {len(glyphmap)} of {total} glyphs drawn.** The rest of the catalog "
-              "(yoga, cardio, mobility, sport, dance) and the common activities (padel, boxing, "
-              "tango…) are on the way. New icons get new code points; existing ones never change.")
+    if len(glyphmap) >= total:
+        status = (f"> **Status: all {total} glyphs drawn.** The whole catalog, the common activities "
+                  "and the fallbacks. New icons get new code points; existing ones never change.")
+    else:
+        status = (f"> **Status: {len(glyphmap)} of {total} glyphs drawn.** The rest are on the way. "
+                  "New icons get new code points; existing ones never change.")
     text = re.sub(r"<!-- ICONS:START -->.*?<!-- ICONS:END -->",
                   "<!-- ICONS:START -->" + "\n".join(lines) + "\n<!-- ICONS:END -->", text, flags=re.S)
     text = re.sub(r"<!-- STATUS:START -->.*?<!-- STATUS:END -->",

@@ -251,3 +251,5 @@ def custom_exercise():
 
 # category files register into GLYPHS on import
 import glyphs_strength  # noqa: E402,F401
+import glyphs_yoga  # noqa: E402,F401
+import glyphs_other  # noqa: E402,F401
