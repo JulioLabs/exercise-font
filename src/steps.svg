@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24">
+<g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M10.182 12.666L10.214 13.736L10.085 14.77L9.801 15.715L9.377 16.524L8.833 17.156L8.197 17.58L7.502 17.774L6.781 17.728L6.071 17.446L5.408 16.941L4.825 16.238L4.35 15.373L4.009 14.388L3.818 13.334L3.786 12.264L3.915 11.23L4.199 10.285L4.623 9.476L5.167 8.844L5.803 8.42L6.498 8.226L7.219 8.272L7.929 8.554L8.592 9.059L9.175 9.762L9.65 10.627L9.991 11.612Z" fill="currentColor" stroke="none"/>
+<circle cx="7.36" cy="20.6" r="2.2" fill="currentColor" stroke="none"/>
+<path d="M2.8 17.8L11.2 17.8" stroke="#fff" stroke-width="1"/>
+<path d="M20.182 8.134L19.991 9.188L19.65 10.173L19.175 11.038L18.592 11.741L17.929 12.246L17.219 12.528L16.498 12.574L15.803 12.38L15.167 11.956L14.623 11.324L14.199 10.515L13.915 9.57L13.786 8.536L13.818 7.466L14.009 6.412L14.35 5.427L14.825 4.562L15.408 3.859L16.071 3.354L16.781 3.072L17.502 3.026L18.197 3.22L18.833 3.644L19.377 4.276L19.801 5.085L20.085 6.03L20.214 7.064Z" fill="currentColor" stroke="none"/>
+<circle cx="16.64" cy="15.4" r="2.2" fill="currentColor" stroke="none"/>
+<path d="M12.8 12.6L21.2 12.6" stroke="#fff" stroke-width="1"/>
+</g>
+</svg>

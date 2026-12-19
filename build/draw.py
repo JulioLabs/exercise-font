@@ -15,9 +15,13 @@ SRC = ROOT / "src"
 def bbox(els):
     xs, ys = [], []
     for e in els:
+        if e[0].startswith("cut"):          # removes ink, never adds any
+            continue
         if e[0] == "line":
             for x, y in e[1]:
                 xs += [x - 1, x + 1]; ys += [y - 1, y + 1]
+        elif e[0] == "fill":
+            xs += [x for x, _ in e[1]]; ys += [y for _, y in e[1]]
         elif e[0] == "arc":
             from math import cos, sin, radians
             (x, y), r, a0, a1 = e[1], e[2], e[3], e[4]
@@ -34,8 +38,8 @@ def bbox(els):
 def shift(els, dx):
     out = []
     for e in els:
-        if e[0] == "line":
-            out.append(("line", [(x + dx, y) for x, y in e[1]]))
+        if e[0] in ("line", "fill", "cutfill", "cut"):
+            out.append((e[0], [(x + dx, y) for x, y in e[1]]) + tuple(e[2:]))
         else:
             out.append((e[0], (e[1][0] + dx, e[1][1])) + tuple(e[2:]))
     return out
@@ -46,7 +50,13 @@ def n(v):
     return "0" if s in ("-0", "") else s
 
 
+def path_d(pts):
+    return "M" + n(pts[0][0]) + " " + n(pts[0][1]) + "".join(f"L{n(x)} {n(y)}" for x, y in pts[1:])
+
+
 def to_svg(els):
+    """Elements are painted in order. The cut kinds are drawn in white (CUT): the
+    outliner subtracts white shapes from everything painted before them."""
     from math import cos, sin, radians
     body = []
     for e in els:
@@ -56,6 +66,15 @@ def to_svg(els):
             d = "M" + n(pts[0][0]) + " " + n(pts[0][1]) + "".join(
                 f"L{n(x)} {n(y)}" for x, y in pts[1:])
             body.append(f'<path d="{d}"/>')
+        elif kind == "fill":
+            body.append(f'<path d="{path_d(e[1])}Z" fill="currentColor" stroke="none"/>')
+        elif kind == "cutfill":
+            body.append(f'<path d="{path_d(e[1])}Z" fill="#fff" stroke="none"/>')
+        elif kind == "cut":
+            body.append(f'<path d="{path_d(e[1])}" stroke="#fff" stroke-width="{n(e[2])}"/>')
+        elif kind == "cutdot":
+            (x, y), r = e[1], e[2]
+            body.append(f'<circle cx="{n(x)}" cy="{n(y)}" r="{n(r)}" fill="#fff" stroke="none"/>')
         elif kind == "dot":
             (x, y), r = e[1], e[2]
             body.append(f'<circle cx="{n(x)}" cy="{n(y)}" r="{n(r)}" fill="currentColor" stroke="none"/>')

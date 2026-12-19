@@ -5,17 +5,20 @@ Sayso workout log. The public repo is https://github.com/JulioLabs/exercise-font
 licensed under OFL 1.1 and the code under MIT. The original brief is
 `~/Work/sayso-exercise-icon-font-prompt.md`.
 
-## State (v0.3.1, 2026-12-16)
+## State (v0.4.0, 2026-12-19)
 
-- 234 glyphs, all drawn: 183 catalog exercises, 42 common activities, 9 fallbacks.
-- Font categories: strength, yoga, cardio, mobility, sport, dance and **combat**. Combat was
+- 276 glyphs, all drawn: 183 catalog exercises, 42 common activities, 41 habits, 10 fallbacks.
+- Font categories: strength, yoga, cardio, mobility, sport, dance, **combat** and **habits**. Combat was
   added in v0.3.0: boxing, judo, bjj, jujitsu, aikido, kung-fu, capoeira, krav-maga, kendo,
   fencing, sumo, punching-bag and others.
+- Habits (2026-12-19): 28 to build, 13 to quit. The ones to quit are named `no-*` and struck
+  through. The wording matches the Sayso app ("Not smoking", "No sugar").
 - Releases on GitHub:
   - v0.1.0: the first 12 glyphs.
   - v0.2.0: all categories, plus per-category fonts.
   - v0.3.0: the combat category.
   - v0.3.1: redrawn weak icons.
+  - v0.4.0: the habits category.
 - Still weak, worth another pass: good-morning, arnold-press, cat-cow, capoeira, hack-squat,
   cable-crunch.
 
@@ -33,7 +36,7 @@ licensed under OFL 1.1 and the code under MIT. The original brief is
 - **Drawings are original.** Do not copy other icon sets. Do not recreate existing brands.
 - **The sport font keeps** the 9 combat icons it had in v0.2.0 (`SPORT_KEEPS` in catalog.py),
   so no upgrade removes an icon.
-- Commit and push here only when the user asks. End commit messages with the Co-Authored-By line.
+- Commit, push, tag and release only when the user approves that step. End commit messages with the Co-Authored-By line.
 
 ## Setup
 
@@ -77,10 +80,16 @@ checks: no console errors, and `document.fonts.check('24px SaysoExercises')`.
   mobility, sport, dance, combat, common activities) each have their own helpers.
   `glyphs_other.py` has `ball`, `racket`, `paddle`, `gloves`, `stopwatch`, `mirror` and
   `couple` (two dancers or fighters).
+- `build/glyphs_habits.py`: habits, drawn as objects. `no(els)` adds the slash. Shape helpers:
+  `solid`, `outline`, `rect`, `bez`, `oval`, `heart`, `leaf`, `drop`.
+- Element kinds: `line`, `dot`, `ring`, `arc`, `fill` (polygon), and the cut-outs `cut` (line with
+  a width), `cutdot` and `cutfill`. Elements apply in order: a cut removes what came before it.
+  Cuts are white in `src/`, and `outline.py` subtracts white shapes.
 - `build/catalog.py`:
   - `CATALOG` comes from `data/exercises.json`, a copy from `~/Work/fitness-tracker`.
   - `COMMON` maps a kind to its common activities, including `"combat"`.
-  - Also: `FALLBACKS`, `ORDER` (catalog categories), `FONT_ORDER` (+ combat), `SPORT_KEEPS`,
+  - Also: `FALLBACKS`, `ORDER` (catalog categories), `FONT_ORDER` (+ combat, habits), `SPORT_KEEPS`,
+    `HABITS` (name, build/quit, aliases), `HABITS_ALSO`,
     `categories()` (ids per category font), `groups()` (contact-sheet sections), `meta()`
     (explorer data) and `NAMES` (display-name overrides).
 - When you script edits to glyph files, replace only from one `@glyph(` to the next. Helper

@@ -77,6 +77,16 @@ so a new drawing can't drift from them.
   `contact-sheet-16.png` for every batch. If two glyphs of one category look
   alike at 24 px, redraw one of them.
 
+## Habits
+
+- Habits are **objects, not figures**: a glass, a moon, a notebook. Solid shapes
+  with corners rounded by 1, or a 2-unit outline; details are cut out.
+- A habit to **quit** is named `no-*` and always struck through: one 2-unit slash from
+  top left to bottom right, with 1.2 units of clear space on each side (`no()` in
+  `build/glyphs_habits.py`). The slash is the only sign of "don't", so never use it
+  on a habit to build.
+- Keep the details that identify a struck-through object off that diagonal.
+
 ## Palette for review
 
 Graphite `#1C1F24` background, chalk `#F2F1EC`, lime `#C8F53D`; activity

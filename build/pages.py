@@ -81,10 +81,10 @@ def write(glyphmap):
 def readme(glyphmap):
     """Rewrite the generated parts of README.md: the status line and icon tables."""
     import re
-    from catalog import CATALOG, FALLBACKS, groups
+    from catalog import CATALOG, HABITS, groups
     path = ROOT / "README.md"
     text = path.read_text()
-    names = {e["id"]: e["name"] for e in CATALOG}
+    names = {e["id"]: e["name"] for e in CATALOG} | {i: h[0] for i, h in HABITS.items()}
     total = sum(len(ids) for _, ids in groups())
     lines = []
     for heading, ids in groups():
@@ -97,8 +97,8 @@ def readme(glyphmap):
             label = names.get(i, i.replace("-", " ").capitalize())
             lines.append(f"| {label} | `{i}` | `U+{glyphmap[i]:04X}` |")
     if len(glyphmap) >= total:
-        status = (f"> **Status: all {total} glyphs drawn.** The whole catalog, the common activities "
-                  "and the fallbacks. New icons get new code points; existing ones never change.")
+        status = (f"> **Status: all {total} glyphs drawn.** The whole catalog, the common activities, "
+                  "the habits and the fallbacks. New icons get new code points; existing ones never change.")
     else:
         status = (f"> **Status: {len(glyphmap)} of {total} glyphs drawn.** The rest are on the way. "
                   "New icons get new code points; existing ones never change.")

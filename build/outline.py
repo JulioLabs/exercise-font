@@ -1,7 +1,8 @@
 """Outline the stroke sources: src/<id>.svg -> svg/<id>.svg.
 
 Strokes become filled outlines (picosvg, skia-pathops), every shape of a glyph
-is merged into one path, coordinates are rounded to 1/100 unit. The output has
+is merged into one path (white shapes are cut out of what is already there),
+coordinates are rounded to 1/100 unit. The output has
 no strokes, no transforms, one <path>.
 
     python build/outline.py            # all
@@ -17,6 +18,7 @@ from picosvg.svg import SVG
 
 ROOT = Path(__file__).resolve().parent.parent
 SRC, OUT = ROOT / "src", ROOT / "svg"
+CUT = ("#fff", "#ffffff", "white")
 
 
 class _Round:
@@ -42,8 +44,8 @@ def outline(src: Path) -> str:
         p = pathops.Path(fillType=pathops.FillType.WINDING)
         parse_path(shape.as_path().d, p.getPen())
         p.simplify(fix_winding=True)
-        merged = p if merged is None else pathops.op(merged, p, pathops.PathOp.UNION,
-                                                     fix_winding=True)
+        op = pathops.PathOp.DIFFERENCE if shape.fill in CUT else pathops.PathOp.UNION
+        merged = p if merged is None else pathops.op(merged, p, op, fix_winding=True)
     svgpen = SVGPathPen(None, ntos=lambda v: ("%.2f" % v).rstrip("0").rstrip("."))
     merged.draw(_Round(svgpen))
     d = svgpen.getCommands()

@@ -260,3 +260,4 @@ def custom_exercise():
 import glyphs_strength  # noqa: E402,F401
 import glyphs_yoga  # noqa: E402,F401
 import glyphs_other  # noqa: E402,F401
+import glyphs_habits  # noqa: E402,F401

@@ -7,7 +7,7 @@ anything else that can load a TTF or WOFF2.
 
 ![The glyphs at 48 px](contact-sheet.png)
 
-- **One family.** Every icon is built from the same figure (head, torso, limbs)
+- **One family.** Every exercise icon is built from the same figure (head, torso, limbs)
   and the same equipment parts. The drawing rules are in [DESIGN.md](DESIGN.md).
 - **One colour.** Each glyph takes the colour of the surrounding text, so it
   works on dark and light backgrounds.
@@ -16,7 +16,7 @@ anything else that can load a TTF or WOFF2.
 - **Free to use.** The font is under the SIL Open Font License 1.1 and the code under MIT.
 
 <!-- STATUS:START -->
-> **Status: all 234 glyphs drawn.** The whole catalog, the common activities and the fallbacks. New icons get new code points; existing ones never change.
+> **Status: all 276 glyphs drawn.** The whole catalog, the common activities, the habits and the fallbacks. New icons get new code points; existing ones never change.
 <!-- STATUS:END -->
 
 ## Try the demo
@@ -71,12 +71,18 @@ font, so you can switch to the full font later without changing your markup.
 | Sport | 30 | [`sayso-exercises-sport.zip`](https://github.com/JulioLabs/exercise-font/releases/latest/download/sayso-exercises-sport.zip) |
 | Dance | 15 | [`sayso-exercises-dance.zip`](https://github.com/JulioLabs/exercise-font/releases/latest/download/sayso-exercises-dance.zip) |
 | Combat | 21 | [`sayso-exercises-combat.zip`](https://github.com/JulioLabs/exercise-font/releases/latest/download/sayso-exercises-combat.zip) |
+| Habits | 49 | [`sayso-exercises-habits.zip`](https://github.com/JulioLabs/exercise-font/releases/latest/download/sayso-exercises-habits.zip) |
 
 Combat covers martial arts and fight sports: boxing, kickboxing, Muay Thai,
 karate, judo, jujitsu, Brazilian jiu-jitsu, taekwondo, MMA, wrestling, aikido,
 kung fu, capoeira, Krav Maga, kendo, fencing, sumo and the punching bag. The
 sport font still carries the nine combat icons it had in v0.2.0, so upgrading
 never takes an icon away.
+
+Habits are things people tick off each day, drawn as objects: water, diet, sleep,
+journaling, reading, vitamins and more. Habits to **quit** are named `no-*` and
+are struck through: `no-smoking`, `no-alcohol`, `no-sugar`, `no-phone`… The habits
+font also has meditation, breathing, stretching, walking, running and yoga.
 
 Each category font includes the common activities of that kind (padel is in sport,
 boxing in combat, tango in dance, meditation in yoga), that category's fallback icon
@@ -103,12 +109,12 @@ change size and colour, mirror icons, and copy ready-made snippets.
 
 ```html
 <link rel="stylesheet"
-      href="https://cdn.jsdelivr.net/gh/JulioLabs/exercise-font@v0.3.1/dist/sayso-exercises.css">
+      href="https://cdn.jsdelivr.net/gh/JulioLabs/exercise-font@v0.4.0/dist/sayso-exercises.css">
 
 <i class="sx sx-bench-press"></i> Bench press
 ```
 
-Pin the version tag (`@v0.3.1`) so an update never changes your page by surprise.
+Pin the version tag (`@v0.4.0`) so an update never changes your page by surprise.
 
 ### Self-hosted
 
@@ -428,6 +434,52 @@ each icon is.
 | Sumo | `sumo` | `U+E0E9` |
 | Punching bag | `punching-bag` | `U+E0E8` |
 
+**Habits** (41 of 41)
+
+| Name | Class / glyph name | Code point |
+|---|---|---|
+| Drink water | `water` | `U+E111` |
+| Healthy diet | `diet` | `U+E0EF` |
+| Eat fruit | `fruit` | `U+E0F1` |
+| Eat vegetables | `vegetables` | `U+E10D` |
+| Cook at home | `cooking` | `U+E0EE` |
+| Fasting | `fasting` | `U+E0F0` |
+| Sleep | `sleep` | `U+E109` |
+| Wake up early | `wake-early` | `U+E10F` |
+| Make the bed | `make-bed` | `U+E0F5` |
+| Journaling | `journaling` | `U+E0F3` |
+| Reading | `reading` | `U+E106` |
+| Learning | `learning` | `U+E0F4` |
+| Plan the day | `plan-day` | `U+E105` |
+| Gratitude | `gratitude` | `U+E0F2` |
+| Vitamins | `vitamins` | `U+E10E` |
+| Medication | `medication` | `U+E0F6` |
+| Brush teeth | `brush-teeth` | `U+E0EA` |
+| Skincare | `skincare` | `U+E108` |
+| Cold shower | `cold-shower` | `U+E0ED` |
+| Get sunlight | `sunlight` | `U+E10B` |
+| Weigh in | `weigh-in` | `U+E113` |
+| Daily steps | `steps` | `U+E10A` |
+| Practise music | `music-practice` | `U+E0F7` |
+| Save money | `save-money` | `U+E107` |
+| Tidy up | `tidy-up` | `U+E10C` |
+| Call family | `call-family` | `U+E0EB` |
+| Walk the dog | `walk-dog` | `U+E110` |
+| Water the plants | `water-plants` | `U+E112` |
+| No smoking | `no-smoking` | `U+E0FF` |
+| No vaping | `no-vaping` | `U+E104` |
+| No alcohol | `no-alcohol` | `U+E0F8` |
+| No caffeine | `no-caffeine` | `U+E0F9` |
+| No sugar | `no-sugar` | `U+E102` |
+| No soda | `no-soda` | `U+E101` |
+| No junk food | `no-junk-food` | `U+E0FC` |
+| Less phone time | `no-phone` | `U+E0FD` |
+| No social media | `no-social-media` | `U+E100` |
+| No TV | `no-tv` | `U+E103` |
+| No gaming | `no-gaming` | `U+E0FB` |
+| No gambling | `no-gambling` | `U+E0FA` |
+| No impulse buying | `no-shopping` | `U+E0FE` |
+
 **Common activities** (24 of 24)
 
 | Name | Class / glyph name | Code point |
@@ -457,7 +509,7 @@ each icon is.
 | Meditation | `meditation` | `U+E0C1` |
 | Breathing | `breathing` | `U+E0AD` |
 
-**Fallbacks** (9 of 9)
+**Fallbacks** (10 of 10)
 
 | Name | Class / glyph name | Code point |
 |---|---|---|
@@ -468,6 +520,7 @@ each icon is.
 | Category sport | `category-sport` | `U+E010` |
 | Category dance | `category-dance` | `U+E00D` |
 | Category combat | `category-combat` | `U+E0E2` |
+| Category habits | `category-habits` | `U+E0EC` |
 | Category other | `category-other` | `U+E00F` |
 | Custom exercise | `custom-exercise` | `U+E013` |
 <!-- ICONS:END -->
